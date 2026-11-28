@@ -125,6 +125,9 @@ const stage1LwSettings = merge({
     thermometerBgUrl: "",
   },
   ultraFeedEnabled: true,
+  // Posts by approved members go straight to the Frontpage; each new member is still
+  // approved once. Set to false to have moderators frontpage every post again.
+  autoFrontpageAllPosts: true,
 }, sharedSettings);
 
 // sharedSettings wins the merge above, so keys it also sets (LessWrong's logo,

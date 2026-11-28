@@ -4,6 +4,8 @@ import React from 'react';
 import { Link } from '../../lib/reactRouterWrapper';
 import { userIsAdmin } from '../../lib/vulcan-users/permissions';
 import { useCurrentUser } from '../common/withUser';
+import { useForumType } from '../hooks/useForumType';
+import { brandThemeSetting } from '@/lib/instanceSettings';
 import { useRefreshDbSettings } from '../hooks/useRefreshDbSettings';
 import SingleColumnSection from "../common/SingleColumnSection";
 import AdminMetadata from "./AdminMetadata";
@@ -41,6 +43,7 @@ const styles = defineStyles("AdminHome", (theme: ThemeType) => ({
 const AdminHome = () => {
   const classes = useStyles(styles);
   const currentUser = useCurrentUser();
+  const { forumType } = useForumType();
   const {refreshDbSettings, isRefreshingDbSettings} = useRefreshDbSettings();
   
   if (!userIsAdmin(currentUser)) {
@@ -62,7 +65,7 @@ const AdminHome = () => {
         <li><Link className={classes.link} to="/admin/pangram">Pangram (paste text → AI-detection check)</Link></li>
         <li><Link className={classes.link} to="/moderatorComments">Moderator Comments</Link></li>
         <li><Link className={classes.link} to="/llmReplies">AI Replies</Link></li>
-        <li><Link className={classes.link} to="/moderation">Moderation Log</Link></li>
+        {!brandThemeSetting.get(forumType) && <li><Link className={classes.link} to="/moderation">Moderation Log</Link></li>}
         <li><Link className={classes.link} to={`/w/dashboard`}>Wikitags Dashboard</Link></li>
       </ul>
 

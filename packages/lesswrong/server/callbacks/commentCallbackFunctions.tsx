@@ -436,13 +436,13 @@ const utils = {
       const post = await loaders.Posts.load(comment.postId)
       if (post) {
         contentTitle = post.title
-        rejectedContentLink = `<a href="https://lesswrong.com/posts/${post._id}/${post.slug}?commentId=${comment._id}">comment on ${escapeHtml(post.title)}</a>`
+        rejectedContentLink = `<a href="${postGetAbsolutePageUrl(post, context.forumType)}?commentId=${comment._id}">comment on ${escapeHtml(post.title)}</a>`
       }
     }
   
     const commentUser = await loaders.Users.load(comment.userId)
   
-    let messageContents = getRejectionMessage(rejectedContentLink, comment.rejectedReason)
+    let messageContents = getRejectionMessage(rejectedContentLink, comment.rejectedReason, context)
     
     // Only email approved users who are not snoozed, to avoid drawing unapproved users back to the site.
     const noEmail = !userIsApproved(commentUser)

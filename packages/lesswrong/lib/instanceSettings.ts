@@ -371,6 +371,7 @@ export const hasGoogleDocImportSetting = new PublicInstanceSetting<boolean>('goo
 export const llmMentionsEnabledSetting = new PublicInstanceSetting<boolean>('llmMentions.enabled', false, "optional");
 
 export const recombeeEnabledSetting = new PublicInstanceSetting<boolean>('recombee.enabled', false, "optional");
+export const autoFrontpageAllPostsSetting = new PublicInstanceSetting<boolean>('autoFrontpageAllPosts', false, "optional");
 
 export const umamiScriptUrlSetting = new PublicInstanceSetting<string | null>('umami.scriptUrl', null, "optional");
 export const umamiWebsiteIdSetting = new PublicInstanceSetting<string | null>('umami.websiteId', null, "optional");

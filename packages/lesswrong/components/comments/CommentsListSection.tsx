@@ -1,4 +1,5 @@
 import { useForumType } from '@/components/hooks/useForumType';
+import { brandThemeSetting } from '@/lib/instanceSettings';
 import React, { useEffect, useMemo, useState } from 'react';
 import { registerComponent } from '../../lib/vulcan-lib/components';
 import { useCurrentTime } from '../../lib/utils/timeUtil';
@@ -126,6 +127,7 @@ const CommentsListSection = ({
 }) => {
   const classes = useStyles(styles);
   const currentUser = useCurrentUser();
+  const { forumType } = useForumType();
   const commentTree = useMemo(() => unflattenComments(comments), [comments]);
   const [restoreScrollPos, setRestoreScrollPos] = useState(-1);
 
@@ -211,13 +213,13 @@ const CommentsListSection = ({
         loading={loading}
       />
       <PostsPageCrosspostComments />
-      <Row justifyContent="flex-end">
+      {!brandThemeSetting.get(forumType) && <Row justifyContent="flex-end">
         <LWTooltip title="View deleted comments and banned users">
           <Link to="/moderation" className={classes.moderationLogLink}>
             <MetaInfo>Moderation Log</MetaInfo>
           </Link>
         </LWTooltip>
-      </Row>
+      </Row>}
     </div>
   );
 }
