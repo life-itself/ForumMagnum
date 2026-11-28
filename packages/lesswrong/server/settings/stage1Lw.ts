@@ -125,8 +125,9 @@ const stage1LwSettings = merge({
     thermometerBgUrl: "",
   },
   ultraFeedEnabled: true,
-  // Posts by approved members go straight to the Frontpage; each new member is still
-  // approved once. Set to false to have moderators frontpage every post again.
+  // New members are approved when they sign up, and their posts go straight to the
+  // Frontpage. Set these to false to bring back moderator approval if spam arrives.
+  autoApproveNewUsers: true,
   autoFrontpageAllPosts: true,
 }, sharedSettings);
 
