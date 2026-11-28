@@ -6,7 +6,7 @@ import { MOVED_POST_TO_DRAFT, REJECTED_POST } from "@/lib/collections/moderatorA
 import { Posts } from "@/server/collections/posts/collection";
 import { postStatuses } from "@/lib/collections/posts/constants";
 import { TOS_NOT_ACCEPTED_ERROR } from "../fmCrosspost/errors";
-import { isRecombeeRecommendablePost, postIsApproved, postIsPublic } from "@/lib/collections/posts/helpers";
+import { isRecombeeRecommendablePost, postGetAbsolutePageUrl, postIsApproved, postIsPublic } from "@/lib/collections/posts/helpers";
 import { getLatestContentsRevision } from "@/server/collections/revisions/helpers";
 import { subscriptionTypes } from "@/lib/collections/subscriptions/helpers";
 import { isAnyTest, isE2E } from "@/lib/executionEnvironment";
@@ -756,9 +756,9 @@ export async function sendRejectionPM({ post, currentUser, context }: {post: DbP
   const { Users, Posts } = context;
   const postUser = await Users.findOne({_id: post.userId});
 
-  const rejectedContentLink = `<span>post, <a href="https://lesswrong.com/posts/${post._id}/${post.slug}">${escapeHtml(post.title)}</a></span>`
+  const rejectedContentLink = `<span>post, <a href="${postGetAbsolutePageUrl(post, context.forumType)}">${escapeHtml(post.title)}</a></span>`
 
-  let messageContents = getRejectionMessage(rejectedContentLink, post.rejectedReason)
+  let messageContents = getRejectionMessage(rejectedContentLink, post.rejectedReason, context)
 
   const noEmail = !userIsApproved(postUser)
   const conversation = await startTeamInboxConversation({

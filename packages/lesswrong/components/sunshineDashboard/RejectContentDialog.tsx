@@ -19,7 +19,8 @@ import KeystrokeDisplay from './supermod/KeystrokeDisplay';
 import { useGlobalKeydown } from '../common/withGlobalKeydown';
 import { focusLexicalEditor } from '../editor/focusLexicalEditor';
 import { getDraftMessageHtml } from '@/lib/collections/messages/helpers';
-import { standardRejectionIntroHtml } from '@/lib/collections/moderationTemplates/rejectionIntro';
+import { getStandardRejectionIntroHtml } from '@/lib/collections/moderationTemplates/rejectionIntro';
+import { useForumType } from '@/components/hooks/useForumType';
 import dynamic from 'next/dynamic';
 
 // `loading` adds a Suspense boundary; without one, loading the editor blanks the page
@@ -317,6 +318,7 @@ const RejectContentDialog = ({rejectionTemplates, onClose, rejectContent, displa
   displayName?: string,
 }) => {
   const classes = useStyles(styles);
+  const { forumType } = useForumType();
   const { flash } = useMessages();
   const currentUser = useCurrentUser();
   const submittingRef = useRef(false);
@@ -635,7 +637,7 @@ const RejectContentDialog = ({rejectionTemplates, onClose, rejectContent, displa
     <div className={classNames(classes.editorContainer, { [classes.hideEditorContainer]: hideTextField })} ref={editorContainerRef}>
       <div className={classes.defaultIntroMessage}>
         <ContentStyles contentType='comment'>
-          <ContentItemBody dangerouslySetInnerHTML={{__html: standardRejectionIntroHtml}} />
+          <ContentItemBody dangerouslySetInnerHTML={{__html: getStandardRejectionIntroHtml(forumType)}} />
         </ContentStyles>
       </div>
 

@@ -4,6 +4,8 @@ import InputLabel from '@/lib/vendor/@material-ui/core/src/InputLabel';
 import { TooltipSpan } from '../common/FMTooltip';
 import { TypedFieldApi } from '@/components/tanstack-form-components/BaseAppForm';
 import { defineStyles, useStyles } from '../hooks/useStyles';
+import { useForumType } from '../hooks/useForumType';
+import { autoFrontpageAllPostsSetting } from '@/lib/instanceSettings';
 
 const styles = defineStyles('SubmitToFrontpageCheckbox', (theme: ThemeType) => ({
   submitToFrontpageWrapper: {
@@ -51,11 +53,13 @@ const styles = defineStyles('SubmitToFrontpageCheckbox', (theme: ThemeType) => (
   },
 }));
 
-const DefaultTooltip = () => {
+const DefaultTooltip = ({ autoFrontpage }: { autoFrontpage: boolean }) => {
   const classes = useStyles(styles);
   
   return <div className={classes.tooltip}>
-    <p>LW moderators will consider this post for frontpage</p>
+    <p>{autoFrontpage
+      ? "This post will appear on the Frontpage when it's published"
+      : "LW moderators will consider this post for frontpage"}</p>
     <p className={classes.guidelines}>Things to aim for:</p>
     <ul>
       <li className={classes.guidelines}>
@@ -77,6 +81,8 @@ export const SubmitToFrontpageCheckbox = ({ field, label, tooltip }: {
   tooltip?: string;
 }) => {
   const classes = useStyles(styles);
+  const { forumType } = useForumType();
+  const autoFrontpage = autoFrontpageAllPostsSetting.get(forumType);
 
   const handleClick = () => {
     field.handleChange(!field.state.value);
@@ -84,8 +90,8 @@ export const SubmitToFrontpageCheckbox = ({ field, label, tooltip }: {
 
   const displayedTooltip = tooltip
     ? <>{tooltip}</>
-    : <DefaultTooltip/>
-  const displayedLabel = label ?? 'Moderators may promote to Frontpage';
+    : <DefaultTooltip autoFrontpage={autoFrontpage}/>
+  const displayedLabel = label ?? (autoFrontpage ? 'Show on Frontpage' : 'Moderators may promote to Frontpage');
 
   return <div className={classes.submitToFrontpageWrapper}>
     <TooltipSpan title={displayedTooltip}>

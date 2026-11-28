@@ -9,9 +9,18 @@ import { unstable_cache } from 'next/cache';
 import ModerationPageContent, { type ActiveRateLimitDetails } from "./ModerationPageContent";
 import { sanitize } from "@/lib/utils/sanitize";
 import { assertRouteAttributes } from "@/lib/routeChecks/assertRouteAttributes";
-import { adminAccountSetting, type ForumTypeString } from "@/lib/instanceSettings";
+import { adminAccountSetting, brandThemeSetting, type ForumTypeString } from "@/lib/instanceSettings";
+import { notFound } from "next/navigation";
+
+// The Moderation Log describes LessWrong's own moderation; branded deployments don't publish one
+async function notFoundIfBranded(): Promise<ForumTypeString> {
+  const forumType = await getForumTypeForPage();
+  if (brandThemeSetting.get(forumType)) notFound();
+  return forumType;
+}
 
 export async function generateMetadata(): Promise<Metadata> {
+  await notFoundIfBranded();
   return merge({}, await getDefaultMetadata(), await getPageTitleFields('Moderation Log'), {
     robots: { index: false },
   });
@@ -30,7 +39,7 @@ export default async function Page({
 }: {
   searchParams?: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
-  const forumType = await getForumTypeForPage();
+  const forumType = await notFoundIfBranded();
   const defaultLimit = 20;
   const params = await searchParams;
 

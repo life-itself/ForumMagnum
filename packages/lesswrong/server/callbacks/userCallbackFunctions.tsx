@@ -2,7 +2,7 @@ import type { ForumTypeString } from '@/lib/instanceSettings';
 import React from "react";
 import Users from "@/server/collections/users/collection";
 import { isAnyTest } from "@/lib/executionEnvironment";
-import { forumTitleSetting, recombeeEnabledSetting } from '@/lib/instanceSettings';
+import { adminAccountSetting, autoApproveNewUsersSetting, forumTitleSetting, recombeeEnabledSetting } from '@/lib/instanceSettings';
 import { encodeIntlError } from "@/lib/vulcan-lib/utils";
 import { userIsAdminOrMod, userOwns } from "@/lib/vulcan-users/permissions";
 import { userFindOneByEmail } from "../commonQueries";
@@ -223,6 +223,13 @@ export async function makeFirstUserAdminAndApproved(user: CreateUserDataInput, c
     }
   }
   return user;
+}
+
+export function approveNewUserOnSignup(user: CreateUserDataInput, context: ResolverContext): CreateUserDataInput {
+  if (user.reviewedByUserId || !autoApproveNewUsersSetting.get(context)) return user;
+  const adminAccountId = adminAccountSetting.get(context)?._id;
+  if (!adminAccountId) throw new Error("autoApproveNewUsers requires the adminAccount setting");
+  return { ...user, reviewedByUserId: adminAccountId, reviewedAt: new Date() };
 }
 
 /* CREATE ASYNC */

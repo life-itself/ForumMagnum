@@ -7,7 +7,8 @@ import { focusLexicalEditorAtEnd } from '@/components/editor/focusLexicalEditor'
 import { useGlobalKeydown } from '@/components/common/withGlobalKeydown';
 import { useDialog } from '@/components/common/withDialog';
 import { useRejectContent } from '@/components/hooks/useRejectContent';
-import { standardRejectionIntroHtml, standardRejectionIntroPlaintext } from '@/lib/collections/moderationTemplates/rejectionIntro';
+import { getStandardRejectionIntroHtml, getStandardRejectionIntroPlaintext } from '@/lib/collections/moderationTemplates/rejectionIntro';
+import { useForumType } from '@/components/hooks/useForumType';
 import { getDraftMessageHtml } from '@/lib/collections/messages/helpers';
 import GroupedModerationTemplateList from '../GroupedModerationTemplateList';
 import ComposerKeydownWrapper from './ComposerKeydownWrapper';
@@ -189,6 +190,7 @@ const RejectContentEditor = ({ user, focusedContent, active, editorContainerRef,
   onEscape: () => void,
 }) => {
   const classes = useStyles(styles);
+  const { forumType } = useForumType();
   const { rejectContent } = useRejectContent();
   // Full message (intro + reasons), canonical once the editor is open
   const fullMessageRef = useRef('');
@@ -198,11 +200,11 @@ const RejectContentEditor = ({ user, focusedContent, active, editorContainerRef,
 
   const openEditor = useCallback(() => {
     if (editorOpen) return;
-    fullMessageRef.current = standardRejectionIntroHtml + joinTemplateHtml(addedTemplates);
+    fullMessageRef.current = getStandardRejectionIntroHtml(forumType) + joinTemplateHtml(addedTemplates);
     setEditorHtml(fullMessageRef.current);
     setLexicalEditorVersion(prev => prev + 1);
     setEditorOpen(true);
-  }, [editorOpen, setEditorOpen, addedTemplates]);
+  }, [editorOpen, setEditorOpen, addedTemplates, forumType]);
 
   // Focus once the editor has mounted after opening
   useEffect(() => {
@@ -300,7 +302,7 @@ const RejectContentEditor = ({ user, focusedContent, active, editorContainerRef,
 
   return <div className={classes.root}>
     {!editorOpen && <div className={classes.messagePreview} onClick={openEditor}>
-      <div className={classes.collapsedIntro}>{standardRejectionIntroPlaintext}</div>
+      <div className={classes.collapsedIntro}>{getStandardRejectionIntroPlaintext(forumType)}</div>
       {addedTemplates.map(template => <div key={template.templateId} className={classes.reasonLead}>{template.lead}</div>)}
       {/* Clicking the button shouldn't also open the hand-editing editor */}
       <div className={classes.previewRejectButton} onClick={(e) => e.stopPropagation()}>

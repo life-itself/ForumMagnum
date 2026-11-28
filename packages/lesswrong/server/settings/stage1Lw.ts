@@ -125,6 +125,10 @@ const stage1LwSettings = merge({
     thermometerBgUrl: "",
   },
   ultraFeedEnabled: true,
+  // New members are approved when they sign up, and their posts go straight to the
+  // Frontpage. Set these to false to bring back moderator approval if spam arrives.
+  autoApproveNewUsers: true,
+  autoFrontpageAllPosts: true,
 }, sharedSettings);
 
 // sharedSettings wins the merge above, so keys it also sets (LessWrong's logo,
