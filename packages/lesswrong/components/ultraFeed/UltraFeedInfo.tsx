@@ -4,6 +4,7 @@ import { Link } from '../../lib/reactRouterWrapper';
 import ContentStyles from '../common/ContentStyles';
 import { useForumType } from '../hooks/useForumType';
 import { brandThemeSetting, recombeeEnabledSetting, siteNameWithArticleSetting } from '@/lib/instanceSettings';
+import { breakpoints } from '@/lib/breakpoints';
 
 const styles = defineStyles("UltraFeedInfo", (theme: ThemeType) => ({
   settingGroup: {
@@ -16,7 +17,7 @@ const styles = defineStyles("UltraFeedInfo", (theme: ThemeType) => ({
     paddingRight: 32,
     paddingTop: 24,
     paddingBottom: 24,
-    [theme.breakpoints.down('sm')]: {
+    [breakpoints.down('sm')]: {
       paddingLeft: 16,
       paddingRight: 16,
       paddingTop: 16,

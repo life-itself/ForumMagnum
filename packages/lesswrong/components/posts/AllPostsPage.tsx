@@ -20,7 +20,8 @@ import AllPostsList from "./AllPostsList";
 import { defineStyles } from '@/components/hooks/defineStyles';
 import { useStyles } from '@/components/hooks/useStyles';
 import { useForumType } from '@/components/hooks/useForumType';
-import { allPostsDefaultTimeframeSetting } from '@/lib/instanceSettings';
+import { getAllPostsDefaults } from './allPostsQueryParams';
+import { returnIfValidNumber } from '@/lib/utils/typeGuardUtils';
 
 const styles = defineStyles("AllPostsPage", (theme: ThemeType) => ({
   title: {
@@ -65,7 +66,7 @@ const formatSort = (sorting: PostSortingMode) => {
   return isFriendlyUI() ? sort : `Sorted by ${sort}`;
 }
 
-const AllPostsPage = ({defaultHideSettings}: {defaultHideSettings?: boolean}) => {
+const AllPostsPage = () => {
   const classes = useStyles(styles);
   const currentUser = useCurrentUser();
   const updateCurrentUser = useUpdateCurrentUser();
@@ -73,7 +74,7 @@ const AllPostsPage = ({defaultHideSettings}: {defaultHideSettings?: boolean}) =>
   const {captureEvent} = useTracking();
   const {forumType} = useForumType();
 
-  const [showSettings, setShowSettings] = useState<boolean>(defaultHideSettings ? false : !!currentUser?.allPostsOpenSettings);
+  const [showSettings, setShowSettings] = useState<boolean>(!!currentUser?.allPostsOpenSettings);
 
   const toggleSettings = useCallback(() => {
     const newValue = !showSettings;
@@ -89,12 +90,13 @@ const AllPostsPage = ({defaultHideSettings}: {defaultHideSettings?: boolean}) =>
     }
   }, [showSettings, captureEvent, currentUser, updateCurrentUser]);
 
-  const currentTimeframe = query.timeframe || currentUser?.allPostsTimeframe || allPostsDefaultTimeframeSetting.get(forumType);
-  const currentSorting = (query.sortedBy   || currentUser?.allPostsSorting   || 'magic') as PostSortingMode;
-  const currentFilter = query.filter       || currentUser?.allPostsFilter    || 'all';
-  const currentShowLowKarma = (parseInt(query.karmaThreshold) === MAX_LOW_KARMA_THRESHOLD) ||
-    currentUser?.allPostsShowLowKarma || false;
-  const currentIncludeEvents = (query.includeEvents === 'true') || currentUser?.allPostsIncludeEvents || false;
+  const defaults = getAllPostsDefaults(currentUser, forumType);
+  const currentTimeframe = query.timeframe || defaults.timeframe;
+  const currentSorting = (query.sortedBy   || defaults.sortedBy) as PostSortingMode;
+  const currentFilter = query.filter       || defaults.filter;
+  const currentKarmaThreshold = returnIfValidNumber(query.karmaThreshold) ?? defaults.karmaThreshold;
+  const currentShowLowKarma = currentKarmaThreshold === MAX_LOW_KARMA_THRESHOLD;
+  const currentIncludeEvents = query.includeEvents ? query.includeEvents === 'true' : defaults.includeEvents;
   return (
     <>
       <AnalyticsContext pageContext="allPostsPage">

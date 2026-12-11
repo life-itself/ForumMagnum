@@ -18,7 +18,7 @@ import LWTooltip from '../common/LWTooltip';
 import { useInitiateConversation } from '../hooks/useInitiateConversation';
 import { useDialog } from '../common/withDialog';
 import { useAppendToEditor, AppendToEditorProvider } from '../editor/AppendToEditorContext';
-import { getHighlightedTemplateNames } from './supermod/templateHighlightRules';
+import { getHighlightedMessageTemplateIds, getHighlightedRejectionTemplateIds } from './supermod/highlightRules';
 import FormatDate from '../common/FormatDate';
 import GroupedModerationTemplateList from './GroupedModerationTemplateList';
 import CollapsibleSectionHeader from './supermod/CollapsibleSectionHeader';
@@ -247,24 +247,24 @@ interface SunshineUserMessagesProps {
   setSidebarTab: (tab: SelectedSidebarTab) => void;
   onRejectStart?: (content: ContentItem) => void;
   onRejectFailed?: (content: ContentItem) => void;
+  /** Set in the Inbox view, to the conversation the Moderator Inbox is showing */
+  inboxViewConversationId?: string;
 }
 
 type EmptySection = 'userMessages' | 'reject';
 
-const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedContent, sidebarTab, setSidebarTab, onRejectStart, onRejectFailed}: SunshineUserMessagesProps) => {
+const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedContent, sidebarTab, setSidebarTab, onRejectStart, onRejectFailed, inboxViewConversationId}: SunshineUserMessagesProps) => {
   const classes = useStyles(styles);
 
-  const highlightedMessageTemplateNames = useMemo(() => {
+  const highlightedMessageTemplateIds = useMemo(() => {
     if (!posts || !comments) return new Set<string>();
-    return getHighlightedTemplateNames(
-      {
-        user,
-        moderatorActions: user.moderatorActions ?? [],
-      },
-      posts,
-      comments
-    );
+    return getHighlightedMessageTemplateIds({ user, posts, comments });
   }, [user, posts, comments]);
+
+  const highlightedRejectionTemplateIds = useMemo(() => {
+    if (!focusedContent || !posts || !comments) return new Set<string>();
+    return getHighlightedRejectionTemplateIds(focusedContent, { user, posts, comments });
+  }, [focusedContent, user, posts, comments]);
 
   const [embeddedConversationId, setEmbeddedConversationId] = useState<string | undefined>();
   const [templateQueries, setTemplateQueries] = useState<TemplateQueryStrings | undefined>();
@@ -327,6 +327,8 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
     ? displayedConversations
     : displayedConversations.slice(0, COLLAPSED_CONVERSATION_COUNT);
   const hiddenConversationCount = displayedConversations.length - visibleConversations.length;
+  const inInboxView = inboxViewConversationId !== undefined;
+  const hasConversationBesidesInbox = displayedConversations.some(({ conversation }) => conversation._id !== inboxViewConversationId);
 
   useEffect(() => {
     if (!userMessagesActive) {
@@ -567,7 +569,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
     <GroupedModerationTemplateList
       collectionName="Messages"
       onTemplateClick={handleMessageTemplateClick}
-      highlightedTemplateNames={highlightedMessageTemplateNames}
+      highlightedTemplateIds={highlightedMessageTemplateIds}
       insertedTemplateIds={insertedMessageTemplateIds}
       onFocusComposer={handleFocusComposer}
       focusSearchToken={templateSearchToken}
@@ -578,8 +580,9 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
 
   return <div className={classes.root}>
     <ModerationSidebarSection
+      hidden={inInboxView && !hasConversationBesidesInbox}
       header={<CollapsibleSectionHeader
-        title="User Messages"
+        title="Conversations"
         expanded={userMessagesActive}
         minimal={userMessagesEmpty && !userMessagesActive}
         onToggle={() => toggleSection('userMessages', userMessagesActive, userMessagesEmpty)}
@@ -639,6 +642,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
     <ModerationSidebarSection
       fillsAvailableSpace={rejectTabActive}
       sharesAvailableSpace
+      hidden={inInboxView && !rejectTabActive}
       header={<CollapsibleSectionHeader
         title="Rejections"
         keystroke="R"
@@ -652,6 +656,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
           user={user}
           focusedContent={focusedContent}
           active={rejectTabActive}
+          highlightedTemplateIds={highlightedRejectionTemplateIds}
           showCollapsedActions={!actionSectionExpanded}
           onRejectStart={handleContentRejectStart}
           onRejected={handleContentRejected}
@@ -666,6 +671,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
     <ModerationSidebarSection
       fillsAvailableSpace={dmTabActive}
       sharesAvailableSpace
+      hidden={inInboxView && !dmTabActive}
       header={<CollapsibleSectionHeader
         title="Send Message"
         keystroke="Shift+M"
@@ -677,7 +683,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
         <GroupedModerationTemplateList
           collectionName="Messages"
           onTemplateClick={handleMessageTemplateClick}
-          highlightedTemplateNames={highlightedMessageTemplateNames}
+          highlightedTemplateIds={highlightedMessageTemplateIds}
           insertedTemplateIds={insertedMessageTemplateIds}
           onlyHighlighted
           active={false}
@@ -686,7 +692,7 @@ const SunshineUserMessagesInner = ({user, currentUser, posts, comments, focusedC
       <div className={classNames({ [classes.hiddenTabContent]: !dmTabActive })}>
         {dmTabContents}
       </div>
-      {!actionSectionExpanded && highlightedMessageTemplateNames.size > 0 && (
+      {!actionSectionExpanded && highlightedMessageTemplateIds.size > 0 && (
         <div className={classes.collapsedSendButton}>
           <ComposerSubmitButton
             label="Send Message"

@@ -383,1679 +383,1717 @@ const _363=_o2(_2,_360,_351,_o5(_7,[_361,_o6(_8,_o3(_3,"participants"),_68),_o6(
 const _364=_o3(_3,"ConversationsListWithReadStatus")
 const _365=_o4(_25,_360)
 const _366=_o2(_2,_364,_351,_o5(_7,[_365,_o4(_8,_o3(_3,"hasUnreadMessages"))]))
-const _367=_o3(_3,"TeamInboxConversation")
-const _368=_o2(_2,_367,_351,_o5(_7,[_365,_o4(_8,_o3(_3,"awaitingModeratorReply")),_o4(_8,_o3(_3,"moderatorReplyWaitingSince"))]))
-const _369=_o3(_3,"RejectionAppealsUserInfo")
-const _370=_o4(_5,_o3(_3,"RejectionAppeal"))
-const _371=_o3(_3,"commentId")
-const _372=_o4(_8,_371)
-const _373=_o2(_2,_369,_370,_o5(_7,[_10,_48,_158,_372,_358,_88]))
-const _374=_o3(_3,"AutomatedContentEvaluationsFragment")
-const _375=_o4(_8,_o3(_3,"pangramApiVersion"))
-const _376=_o4(_8,_o3(_3,"pangramScore"))
-const _377=_o4(_8,_o3(_3,"pangramMaxScore"))
-const _378=_o4(_8,_o3(_3,"pangramPrediction"))
-const _379=_o3(_3,"pangramWindowScores")
-const _380=_o3(_3,"text")
+const _367=_o3(_3,"ModeratorActionDisplay")
+const _368=_o2(_2,_367,_o4(_5,_o3(_3,"ModeratorAction")),_o5(_7,[_10,_69,_20,_269,_83,_48,_288]))
+const _369=_o3(_3,"UserRateLimitDisplay")
+const _370=_o4(_5,_o3(_3,"UserRateLimit"))
+const _371=_o4(_8,_o3(_3,"actionsPerInterval"))
+const _372=_o4(_8,_o3(_3,"intervalUnit"))
+const _373=_o4(_8,_o3(_3,"intervalLength"))
+const _374=_o2(_2,_369,_370,_o5(_7,[_10,_69,_20,_269,_371,_372,_373,_48,_288,_o4(_8,_o3(_3,"liftAtAverageKarma")),_o4(_8,_o3(_3,"liftAverageKarmaCount"))]))
+const _375=_o3(_3,"SunshineUsersList")
+const _376=_o3(_3,"email")
+const _377=_o4(_8,_376)
+const _378=_o4(_8,_o3(_3,"emails"))
+const _379=_o4(_8,_o3(_3,"error"))
+const _380=_o3(_3,"sourceUserId")
 const _381=_o4(_8,_380)
-const _382=_o4(_8,_o3(_3,"startIndex"))
-const _383=_o4(_8,_o3(_3,"endIndex"))
-const _384=_o3(_3,"label")
-const _385=_o4(_8,_384)
-const _386=_o2(_2,_374,_o4(_5,_o3(_3,"AutomatedContentEvaluation")),_o5(_7,[_10,_96,_o6(_8,_o3(_3,"sentenceScores"),_o5(_7,[_o4(_8,_o3(_3,"sentence")),_96])),_o4(_8,_o3(_3,"aiChoice")),_o4(_8,_o3(_3,"aiReasoning")),_o4(_8,_o3(_3,"aiCoT")),_375,_376,_o4(_8,_o3(_3,"pangramFractionAi")),_o4(_8,_o3(_3,"pangramFractionAiAssisted")),_o4(_8,_o3(_3,"pangramFractionHuman")),_377,_378,_o6(_8,_379,_o5(_7,[_381,_96,_382,_383,_385,_o4(_8,_o3(_3,"confidence")),_71]))]))
-const _387=_o3(_3,"ModeratorActionDisplay")
-const _388=_o2(_2,_387,_o4(_5,_o3(_3,"ModeratorAction")),_o5(_7,[_10,_69,_20,_269,_83,_48,_288]))
-const _389=_o3(_3,"TagRelBasicInfo")
-const _390=_o4(_5,_o3(_3,"TagRel"))
-const _391=_o2(_2,_389,_390,_o5(_7,[_10,_96,_27,_95,_124,_94,_160,_158,_o4(_8,_o3(_3,"autoApplied"))]))
-const _392=_o3(_3,"TagPreviewFragment")
-const _393=_o3(_3,"parentTag")
-const _394=_o6(_8,_393,_166)
-const _395=_o3(_3,"subTags")
-const _396=_o6(_8,_395,_166)
-const _397=_o3(_3,"description")
-const _398=_o5(_7,[_10,_70])
-const _399=_o4(_8,_o3(_3,"canVoteOnRels"))
-const _400=_o4(_8,_o3(_3,"authorOnly"))
-const _401=_o2(_2,_392,_146,_o5(_7,[_165,_99,_394,_396,_o6(_8,_397,_398),_399,_400,_151]))
-const _402=_o3(_3,"TagRelMinimumFragment")
-const _403=_o4(_25,_389)
-const _404=_o5(_7,[_o4(_25,_392)])
-const _405=_o6(_8,_161,_404)
-const _406=_o4(_8,_o3(_3,"currentUserCanVote"))
-const _407=_o2(_2,_402,_390,_o5(_7,[_403,_405,_152,_153,_406]))
-const _408=_o3(_3,"SunshinePostsList")
-const _409=_o4(_8,_o3(_3,"autoFrontpage"))
-const _410=_o5(_7,[_o4(_25,_374)])
-const _411=_o6(_8,_o3(_3,"automatedContentEvaluations"),_410)
-const _412=_o3(_3,"moderationGuidelines")
-const _413=_o5(_7,[_10,_170])
-const _414=_o6(_8,_412,_413)
-const _415=_o3(_3,"biography")
-const _416=_o6(_8,_415,_238)
-const _417=_o5(_7,[_o4(_25,_387)])
-const _418=_o6(_8,_o3(_3,"moderatorActions"),_417)
-const _419=_o3(_3,"tagRels")
-const _420=_o5(_7,[_o4(_25,_402)])
-const _421=_o2(_2,_408,_6,_o5(_7,[_190,_152,_153,_176,_193,_179,_409,_o6(_8,_36,_o5(_7,[_10,_170,_70,_71,_192])),_411,_414,_o6(_8,_30,_o5(_7,[_67,_416,_51,_126,_137,_139,_414,_148,_418])),_o6(_8,_o3(_3,"frontpageClassification"),_o5(_7,[_o4(_8,_o3(_3,"isFrontpage")),_o4(_8,_o3(_3,"probability"))])),_o6(_8,_419,_420)]))
-const _422=_o3(_3,"SunshineCommentsList")
-const _423=_o2(_2,_422,_156,_o5(_7,[_216,_411]))
-const _424=_o3(_3,"RejectionAppealsModerationInfo")
-const _425=_o4(_25,_369)
-const _426=_o4(_8,_o3(_3,"explanation"))
-const _427=_o4(_8,_o3(_3,"reasonIds"))
-const _428=_o5(_7,[_o4(_25,_408)])
-const _429=_o5(_7,[_o4(_25,_422)])
-const _430=_o3(_3,"conversation")
-const _431=_o4(_25,_367)
-const _432=_o5(_7,[_431])
-const _433=_o2(_2,_424,_370,_o5(_7,[_425,_426,_427,_o6(_8,_206,_428),_o6(_8,_215,_429),_o6(_8,_430,_432)]))
-const _434=_o3(_3,"DoneTeamInboxConversation")
-const _435=_o5(_7,[_o4(_25,_424)])
-const _436=_o2(_2,_434,_351,_o5(_7,[_431,_o6(_8,_o3(_3,"rejectionAppeal"),_435)]))
-const _437=_o3(_3,"ElicitQuestionFragment")
-const _438=_o4(_8,_o3(_3,"notes"))
-const _439=_o4(_8,_o3(_3,"resolution"))
-const _440=_o4(_8,_o3(_3,"resolvesBy"))
-const _441=_o2(_2,_437,_o4(_5,_o3(_3,"ElicitQuestion")),_o5(_7,[_10,_14,_438,_439,_440]))
-const _442=_o3(_3,"FieldChangeFragment")
-const _443=_o3(_3,"fieldName")
-const _444=_o4(_8,_443)
-const _445=_o2(_2,_442,_o4(_5,_o3(_3,"FieldChange")),_o5(_7,[_10,_48,_20,_o4(_8,_o3(_3,"changeGroup")),_287,_444,_o4(_8,_o3(_3,"oldValue")),_o4(_8,_o3(_3,"newValue"))]))
-const _446=_o3(_3,"email")
-const _447=_o4(_8,_446)
-const _448=_o3(_3,"JargonTerms")
-const _449=_o4(_5,_o3(_3,"JargonTerm"))
-const _450=_o4(_8,_o3(_3,"term"))
-const _451=_o4(_8,_o3(_3,"humansAndOrAIEdited"))
-const _452=_o3(_3,"approved")
-const _453=_o4(_8,_452)
-const _454=_o4(_8,_o3(_3,"altTerms"))
-const _455=_o2(_2,_448,_449,_o5(_7,[_10,_158,_450,_279,_451,_453,_55,_454]))
-const _456=_o3(_3,"LlmConversationsFragment")
-const _457=_o4(_5,_o3(_3,"LlmConversation"))
-const _458=_o2(_2,_456,_457,_o5(_7,[_10,_20,_14,_48,_o4(_8,_o3(_3,"lastUpdatedAt")),_55]))
-const _459=_o3(_3,"LlmConversationsViewingPageFragment")
-const _460=_o4(_25,_456)
-const _461=_o2(_2,_459,_457,_o5(_7,[_460,_o4(_8,_o3(_3,"totalCharacterCount")),_69]))
-const _462=_o3(_3,"LlmMessagesFragment")
-const _463=_o4(_8,_o3(_3,"content"))
-const _464=_o2(_2,_462,_o4(_5,_o3(_3,"LlmMessage")),_o5(_7,[_10,_20,_358,_o4(_8,_o3(_3,"role")),_463,_48]))
-const _465=_o3(_3,"LlmConversationsWithMessagesFragment")
-const _466=_o3(_3,"messages")
-const _467=_o2(_2,_465,_457,_o5(_7,[_460,_o6(_8,_466,_o5(_7,[_o4(_25,_462)]))]))
-const _468=_o3(_3,"LlmRunTranscriptEntryFragment")
-const _469=_o4(_8,_o3(_3,"toolName"))
-const _470="query"
-const _471=_o3(_3,_470)
-const _472=_o2(_2,_468,_o4(_5,_o3(_3,"LlmRunTranscriptEntry")),_o5(_7,[_10,_269,_381,_o4(_8,_o3(_3,"toolCallId")),_469,_o4(_8,_471),_87,_14]))
-const _473=_o3(_3,"LlmRunPageFragment")
-const _474=_o4(_8,_o3(_3,"modelName"))
-const _475=_o4(_8,_o3(_3,"systemPrompt"))
-const _476=_o3(_3,"response")
-const _477=_o4(_8,_o3(_3,"error"))
-const _478=_o2(_2,_473,_o4(_5,_o3(_3,"LlmRun")),_o5(_7,[_10,_48,_88,_474,_348,_o4(_8,_o3(_3,"triggerCommentId")),_o4(_8,_o3(_3,"replyCommentId")),_475,_o4(_8,_o3(_3,"contextMessage")),_o6(_8,_o3(_3,"transcriptEntries"),_o5(_7,[_o4(_25,_468)])),_o4(_8,_476),_477]))
-const _479=_o3(_3,"localGroupsBase")
-const _480=_o4(_5,_o3(_3,"Localgroup"))
-const _481=_o4(_8,_o3(_3,"isOnline"))
-const _482=_o4(_8,_o3(_3,"mongoLocation"))
-const _483=_o2(_2,_479,_480,_o5(_7,[_10,_48,_132,_o6(_8,_o3(_3,"organizers"),_68),_o4(_8,_o3(_3,"lastActivity")),_131,_o4(_8,_o3(_3,"nameInAnotherLanguage")),_481,_101,_102,_482,_115,_o4(_8,_o3(_3,"categories")),_112,_109,_o4(_8,_o3(_3,"facebookPageLink")),_110,_o4(_8,_o3(_3,"slackLink")),_111,_241,_o4(_8,_o3(_3,"inactive")),_55]))
-const _484=_o3(_3,"localGroupsHomeFragment")
-const _485=_o4(_25,_479)
-const _486=_o2(_2,_484,_480,_o5(_7,[_485,_239]))
-const _487=_o3(_3,"localGroupsEdit")
-const _488=_o2(_2,_487,_480,_o5(_7,[_485,_279]))
-const _489=_o3(_3,"localGroupsIsOnline")
-const _490=_o2(_2,_489,_480,_o5(_7,[_10,_131,_481]))
-const _491=_o3(_3,"newEventFragment")
-const _492=_o4(_5,_o3(_3,"LWEvent"))
-const _493=_o4(_8,_o3(_3,"important"))
-const _494=_o4(_8,_o3(_3,"properties"))
-const _495=_o4(_8,_o3(_3,"intercom"))
-const _496=_o2(_2,_491,_492,_o5(_7,[_10,_48,_20,_131,_493,_494,_495]))
-const _497=_o3(_3,"lastEventFragment")
-const _498=_o2(_2,_497,_492,_o5(_7,[_10,_48,_287,_20,_131,_493,_494,_495]))
-const _499=_o3(_3,"emailHistoryFragment")
-const _500=_o2(_2,_499,_492,_o5(_7,[_10,_48,_20,_131,_494]))
-const _501=_o3(_3,"WithVoteMessage")
-const _502=_o5(_7,[_326,_10,_96,_27,_95,_124,_94,_152,_153])
-const _503=_o2(_2,_501,_356,_502)
-const _504=_o3(_3,"ModerationTemplateFragment")
-const _505=_o4(_8,_o3(_3,"order"))
-const _506=_o2(_2,_504,_o4(_5,_o3(_3,"ModerationTemplate")),_o5(_7,[_10,_131,_225,_505,_o4(_8,_o3(_3,"groupLabel")),_55,_279]))
-const _507=_o3(_3,"MultiDocumentMinimumInfo")
-const _508=_o4(_5,_o3(_3,"MultiDocument"))
-const _509=_o3(_3,"parentDocumentId")
-const _510=_o4(_8,_o3(_3,"oldSlugs"))
-const _511=_o4(_8,_o3(_3,"tabTitle"))
-const _512=_o4(_8,_o3(_3,"tabSubtitle"))
-const _513=_o4(_8,_o3(_3,"legacyData"))
-const _514=_o2(_2,_507,_508,_o5(_7,[_10,_o4(_8,_509),_225,_444,_20,_12,_510,_14,_511,_512,_o4(_8,_o3(_3,"preview")),_o4(_8,_o3(_3,"index")),_55,_48,_513,_27,_95,_96,_124,_125,_94,_152,_153]))
-const _515=_o3(_3,"WithVoteMultiDocument")
-const _516=_o4(_25,_507)
-const _517=_o5(_7,[_516])
-const _518=_o2(_2,_515,_508,_517)
-const _519=_o3(_3,"NotificationsList")
-const _520=_o4(_8,_o3(_3,"documentType"))
-const _521=_o4(_8,_o3(_3,"link"))
-const _522=_o3(_3,"message")
-const _523=_o4(_8,_522)
-const _524=_o2(_2,_519,_o4(_5,_o3(_3,"Notification")),_o5(_7,[_10,_287,_520,_55,_20,_48,_521,_523,_269,_o4(_8,_o3(_3,"viewed")),_o4(_8,_o3(_3,"extraData"))]))
-const _525=_o3(_3,"PetrovDayActionInfo")
-const _526=_o2(_2,_525,_o4(_5,_o3(_3,"PetrovDayAction")),_o5(_7,[_10,_48,_20,_o4(_8,_o3(_3,"actionType")),_271]))
-const _527=_o3(_3,"PodcastEpisodeCreateFragment")
-const _528=_o4(_5,_o3(_3,"PodcastEpisode"))
-const _529=_o4(_8,_o3(_3,"schemaVersion"))
-const _530=_o4(_8,_o3(_3,"podcastId"))
-const _531=_o2(_2,_527,_528,_o5(_7,[_10,_529,_48,_513,_530,_14,_196,_197]))
-const _532=_o3(_3,"PodcastEpisodeFull")
-const _533=_o2(_2,_532,_528,_o5(_7,[_10,_530,_14,_196,_197]))
-const _534=_o3(_3,"PodcastSelect")
-const _535=_o2(_2,_534,_o4(_5,_o3(_3,"Podcast")),_232)
-const _536=_o3(_3,"SplashArtCoordinates")
-const _537=_o4(_5,_o3(_3,"SplashArtCoordinate"))
-const _538=_o3(_3,"reviewWinnerArtId")
-const _539=_o2(_2,_536,_537,_o5(_7,[_10,_o4(_8,_538),_o4(_8,_o3(_3,"leftXPct")),_o4(_8,_o3(_3,"leftYPct")),_o4(_8,_o3(_3,"leftHeightPct")),_o4(_8,_o3(_3,"leftWidthPct")),_o4(_8,_o3(_3,"leftFlipped")),_o4(_8,_o3(_3,"middleXPct")),_o4(_8,_o3(_3,"middleYPct")),_o4(_8,_o3(_3,"middleHeightPct")),_o4(_8,_o3(_3,"middleWidthPct")),_o4(_8,_o3(_3,"middleFlipped")),_o4(_8,_o3(_3,"rightXPct")),_o4(_8,_o3(_3,"rightYPct")),_o4(_8,_o3(_3,"rightHeightPct")),_o4(_8,_o3(_3,"rightWidthPct")),_o4(_8,_o3(_3,"rightFlipped"))]))
-const _540=_o3(_3,"SplashArtCoordinatesEdit")
-const _541=_o4(_25,_536)
-const _542=_o2(_2,_540,_537,_o5(_7,[_541,_48]))
-const _543=_o3(_3,"ReviewWinnerTopPostsPage")
-const _544=_o4(_5,_o3(_3,"ReviewWinner"))
-const _545=_o4(_8,_o3(_3,"category"))
-const _546=_o4(_8,_o3(_3,"reviewYear"))
-const _547=_o4(_8,_o3(_3,"reviewRanking"))
-const _548=_o3(_3,"reviewWinnerArt")
-const _549=_o4(_8,_o3(_3,"splashArtImageUrl"))
-const _550=_o5(_7,[_o4(_25,_540)])
-const _551=_o6(_8,_o3(_3,"activeSplashArtCoordinates"),_550)
-const _552=_o2(_2,_543,_544,_o5(_7,[_10,_545,_242,_546,_547,_o6(_8,_548,_o5(_7,[_549,_551]))]))
-const _553=_o3(_3,"PostsTopItemInfo")
-const _554=_o3(_3,"reviewWinner")
-const _555=_o6(_8,_554,_o5(_7,[_o4(_25,_543)]))
-const _556=_o2(_2,_553,_6,_o5(_7,[_26,_99,_33,_555]))
-const _557=_o3(_3,"PostsListWithVotesAndSequence")
-const _558=_o3(_3,"canonicalSequence")
-const _559=_o5(_7,[_257])
-const _560=_o2(_2,_557,_6,_o5(_7,[_207,_o6(_8,_558,_559)]))
-const _561=_o3(_3,"RSSFeedMinimumInfo")
-const _562=_o4(_5,_o3(_3,"RSSFeed"))
-const _563=_o4(_8,_o3(_3,"ownedByUser"))
-const _564=_o4(_8,_o3(_3,"displayFullContent"))
-const _565=_o4(_8,_o3(_3,"nickname"))
-const _566=_o4(_8,_o3(_3,"importAsDraft"))
-const _567=_o2(_2,_561,_562,_o5(_7,[_10,_20,_69,_48,_563,_564,_565,_87,_566]))
-const _568=_o3(_3,"PostsDetails")
-const _569=_o4(_8,_o3(_3,"canonicalSource"))
-const _570=_o4(_8,_o3(_3,"noIndex"))
-const _571=_o6(_8,_42,_o5(_7,[_10,_381,_43]))
-const _572=_o5(_7,[_o4(_25,_561)])
-const _573=_o4(_8,_o3(_3,"sourcePostId"))
-const _574=_o2(_2,_568,_6,_o5(_7,[_190,_569,_570,_o4(_8,_o3(_3,"viewCount")),_o6(_8,_187,_404),_571,_92,_o4(_8,_o3(_3,"commentSortOrder")),_o4(_8,_o3(_3,"sideCommentVisibility")),_o4(_8,_o3(_3,"collectionTitle")),_o4(_8,_o3(_3,"canonicalPrevPostSlug")),_o4(_8,_o3(_3,"canonicalNextPostSlug")),_o4(_8,_o3(_3,"canonicalSequenceId")),_o4(_8,_o3(_3,"canonicalBookId")),_o6(_8,_558,_232),_o6(_8,_o3(_3,"canonicalBook"),_232),_233,_137,_126,_152,_153,_176,_o4(_8,_o3(_3,"feedLink")),_o6(_8,_o3(_3,"feed"),_572),_o6(_8,_o3(_3,"sourcePostRelations"),_o5(_7,[_10,_573,_o6(_8,_o3(_3,"sourcePost"),_208),_505])),_o6(_8,_o3(_3,"targetPostRelations"),_o5(_7,[_10,_573,_o4(_8,_o3(_3,"targetPostId")),_o6(_8,_o3(_3,"targetPost"),_208),_505])),_o4(_8,_o3(_3,"rsvps")),_o4(_8,_o3(_3,"activateRSVPs")),_193]))
-const _575=_o3(_3,"UltraFeedPostFragment")
-const _576=_o4(_25,_568)
-const _577=_o2(_2,_575,_6,_o5(_7,[_576,_207,_o6(_8,_36,_o5(_7,[_10,_170,_70,_71,_37,_192])),_409,_134]))
-const _578=_o3(_3,"PostsReviewVotingList")
-const _579=_o3(_3,"qualitativeScore")
-const _580=_o4(_8,_579)
-const _581=_o4(_8,_o3(_3,"quadraticScore"))
-const _582=_o5(_7,[_10,_580,_581])
-const _583=_o2(_2,_578,_6,_o5(_7,[_207,_o4(_8,_o3(_3,"reviewVoteScoreAllKarma")),_o4(_8,_o3(_3,"reviewVotesAllKarma")),_o4(_8,_o3(_3,"reviewVoteScoreHighKarma")),_o4(_8,_o3(_3,"reviewVotesHighKarma")),_o4(_8,_o3(_3,"reviewVoteScoreAF")),_o4(_8,_o3(_3,"reviewVotesAF")),_o6(_8,_o3(_3,"currentUserReviewVote"),_582)]))
-const _584=_o3(_3,"PostsModerationGuidelines")
-const _585=_o2(_2,_584,_6,_o5(_7,[_26,_89,_o6(_8,_30,_o5(_7,[_10,_31,_126])),_126,_o6(_8,_412,_o5(_7,[_10,_170,_272]))]))
-const _586=_o3(_3,"MarkdownPostsList")
-const _587=_o2(_2,_586,_6,_o5(_7,[_190,_o6(_8,_36,_o5(_7,[_10,_o4(_8,_o3(_3,"agentMarkdownExcerpt"))])),_176,_193]))
-const _588=_o3(_3,"CurationNoticesFragment")
-const _589=_o2(_2,_588,_o4(_5,_o3(_3,"CurationNotice")),_o5(_7,[_10,_48,_20,_69,_372,_o6(_8,_215,_186),_158,_309,_55,_279]))
-const _590=_o3(_3,"SunshineCurationPostsList")
-const _591=_o3(_3,"curationNotices")
-const _592=_o5(_7,[_o4(_25,_588)])
-const _593=_o2(_2,_590,_6,_o5(_7,[_201,_o6(_8,_591,_592)]))
-const _594=_o3(_3,"SunshineCurationPostsListItem")
-const _595=_o2(_2,_594,_6,_o5(_7,[_10,_14,_28,_27,_118,_33,_o6(_8,_591,_o5(_7,[_10,_33]))]))
-const _596=_o3(_3,"WithVoteTagRel")
-const _597=_o2(_2,_596,_390,_502)
-const _598=_o3(_3,"tagRel")
-const _599="Argument"
-const _600="Variable"
-const _601=_o4(_600,_159)
-const _602=_o8(_599,_159,_601)
-const _603=_o5(_7,[_o4(_25,_596)])
-const _604=_o7(_8,_598,[_602],_603)
-const _605=_o3(_3,"PostsListTagWithVotes")
-const _606=_o2(_2,_605,_6,_o5(_7,[_207,_604]))
-const _607=_o3(_3,"PostsExpandedHighlight")
-const _608=_o2(_2,_607,_6,_o5(_7,[_10,_o6(_8,_36,_o5(_7,[_10,_170,_71]))]))
-const _609=_o3(_3,"PostsPlaintextDescription")
-const _610=_o5(_7,[_10,_37])
-const _611=_o2(_2,_609,_6,_o5(_7,[_10,_o6(_8,_36,_610)]))
-const _612=_o3(_3,"RevisionMetadata")
-const _613=_o2(_2,_612,_229,_o5(_7,[_10,_192,_267,_268,_20,_96,_27,_95,_94,_152,_153]))
-const _614=_o3(_3,"PostsRevision")
-const _615=_o4(_600,_191)
-const _616=_o8(_599,_191,_615)
-const _617=[_616]
-const _618=_o3(_3,"revisions")
-const _619=_o4(_25,_612)
-const _620=_o6(_8,_618,_o5(_7,[_619]))
-const _621=_o2(_2,_614,_6,_o5(_7,[_576,_192,_o7(_8,_36,_617,_238),_620]))
-const _622=_o3(_3,"PostSequenceNavigation")
-const _623=_o3(_3,"sequence")
-const _624=_o4(_600,_250)
-const _625=_o8(_599,_250,_624)
-const _626=[_625]
-const _627=_o3(_3,"prevOrNext")
-const _628="StringValue"
-const _629=_o5(_7,[_10])
-const _630=_o3(_3,"nextPost")
-const _631=_o2(_2,_622,_6,_o5(_7,[_o7(_8,_623,_626,_559),_o7(_8,_o3(_3,"prevPost"),_626,_o5(_7,[_207,_o7(_8,_623,[_625,_o8(_599,_627,_o9(_628,"prev",false))],_629)])),_o7(_8,_630,_626,_o5(_7,[_207,_o7(_8,_623,[_625,_o8(_599,_627,_o9(_628,"next",false))],_629)]))]))
-const _632=_o3(_3,"ReviewWinnerArtImages")
-const _633=_o2(_2,_632,_o4(_5,_o3(_3,"ReviewWinnerArt")),_o5(_7,[_10,_48,_158,_o4(_8,_o3(_3,"splashArtImagePrompt")),_549,_o4(_8,_o3(_3,"midjourneyJobId")),_o4(_8,_o3(_3,"midjourneyImageIndex")),_o4(_8,_o3(_3,"upscaledImageUrl")),_551]))
-const _634=_o3(_3,"ReviewWinnerAll")
-const _635=_o5(_7,[_o4(_25,_632)])
-const _636=_o4(_8,_o3(_3,"competitorCount"))
-const _637=_o2(_2,_634,_544,_o5(_7,[_10,_545,_242,_158,_546,_547,_o6(_8,_548,_635),_636]))
-const _638=_o3(_3,"JargonTermsPost")
-const _639=_o2(_2,_638,_449,_o5(_7,[_10,_450,_451,_453,_55,_454,_239]))
-const _640=_o3(_3,"PostsWithNavigationAndRevision")
-const _641=_o4(_25,_614)
-const _642=_o4(_25,_622)
-const _643=_o6(_8,_554,_o5(_7,[_o4(_25,_634)]))
-const _644=_o6(_8,_o3(_3,"glossary"),_o5(_7,[_o4(_25,_638)]))
-const _645=_o2(_2,_640,_6,_o5(_7,[_641,_642,_o6(_8,_183,_238),_o10(_8,_o3(_3,"tableOfContentsRevision"),_617),_643,_202,_644]))
-const _646=_o3(_3,"PostsPage")
-const _647=_o4(_8,_o3(_3,"sideComments"))
-const _648=_o4(_8,_o3(_3,"myEditorAccess"))
-const _649=_o2(_2,_646,_6,_o5(_7,[_576,_192,_239,_647,_648]))
-const _650=_o3(_3,"PostsWithNavigation")
-const _651=_o4(_25,_646)
-const _652=_o3(_3,"tableOfContents")
-const _653=_o4(_8,_652)
-const _654=_o2(_2,_650,_6,_o5(_7,[_651,_642,_653,_643,_202,_644]))
-const _655=_o3(_3,"PostsEdit")
-const _656=_o6(_8,_412,_278)
-const _657=_o4(_8,_o3(_3,"imageId"))
-const _658=_o2(_2,_655,_6,_o5(_7,[_576,_647,_648,_192,_21,_o4(_8,_o3(_3,"readTimeMinutesOverride")),_193,_o4(_8,_o3(_3,"hideFromRecentDiscussions")),_o4(_8,_o3(_3,"hideFromPopularComments")),_656,_o6(_8,_183,_278),_653,_o4(_8,_o3(_3,"subforumTagId")),_o4(_8,_o3(_3,"socialPreviewImageId")),_o6(_8,_o3(_3,"socialPreview"),_o5(_7,[_657,_381])),_o6(_8,_42,_o5(_7,[_10,_657,_381])),_o6(_8,_30,_o5(_7,[_67,_126,_137,_139])),_o6(_8,_o3(_3,"usersSharedWith"),_68),_143,_o4(_8,_o3(_3,"generateDraftJargon"))]))
-const _659=_o3(_3,"PostsEditQueryFragment")
-const _660=_o4(_25,_655)
-const _661=_o7(_8,_36,_617,_278)
-const _662=_o2(_2,_659,_6,_o5(_7,[_660,_661]))
-const _663=_o3(_3,"PostsEditMutationFragment")
-const _664=_o2(_2,_663,_6,_o5(_7,[_660,_279]))
-const _665=_o3(_3,"PostsRevisionsList")
-const _666=_o2(_2,_665,_6,_o5(_7,[_10,_620]))
-const _667=_o3(_3,"PostsRecentDiscussion")
-const _668=_o3(_3,"recentComments")
-const _669=_o3(_3,"commentsLimit")
-const _670=_o4(_600,_669)
-const _671=_o3(_3,"maxAgeHours")
-const _672=_o4(_600,_671)
-const _673=_o8(_599,_671,_672)
-const _674=_o4(_600,_17)
-const _675=_o8(_599,_17,_674)
-const _676=[_o8(_599,_669,_670),_673,_675]
-const _677=_o2(_2,_667,_6,_o5(_7,[_207,_o7(_8,_668,_676,_186)]))
-const _678=_o3(_3,"CommentsListWithTopLevelComment")
-const _679=_o3(_3,"topLevelComment")
-const _680=_o2(_2,_678,_156,_o5(_7,[_185,_o6(_8,_679,_186)]))
-const _681=_o3(_3,"ShortformRecentDiscussion")
-const _682=_o5(_7,[_o4(_25,_678)])
-const _683=_o2(_2,_681,_6,_o5(_7,[_207,_o7(_8,_668,_676,_682)]))
-const _684=_o3(_3,"WithVotePost")
-const _685=_o2(_2,_684,_6,_327)
-const _686=_o3(_3,"HighlightWithHash")
-const _687=_o3(_3,"hash")
-const _688=_o4(_600,_687)
-const _689=_o8(_599,_687,_688)
-const _690=_o5(_7,[_10,_o10(_8,_o3(_3,"htmlHighlightStartingAtHash"),[_689])])
-const _691=_o2(_2,_686,_6,_o5(_7,[_10,_o6(_8,_36,_690)]))
-const _692=_o3(_3,"PostWithDialogueMessage")
-const _693=_o3(_3,"dialogueMessageId")
-const _694=_o4(_600,_693)
-const _695=_o2(_2,_692,_6,_o5(_7,[_10,_o10(_8,_o3(_3,"dialogueMessageContents"),[_o8(_599,_693,_694)])]))
-const _696=_o3(_3,"RevisionHTML")
-const _697=_o2(_2,_696,_229,_413)
-const _698=_o3(_3,"SuggestAlignmentPost")
-const _699=_o2(_2,_698,_6,_o5(_7,[_201,_340]))
-const _700=_o3(_3,"AiDigestEmailPost")
-const _701=_o2(_2,_700,_6,_o5(_7,[_10,_12,_14,_28,_33,_35,_44,_o6(_8,_36,_o5(_7,[_37,_71]))]))
-const _702=_o3(_3,"UserRateLimitDisplay")
-const _703=_o4(_5,_o3(_3,"UserRateLimit"))
-const _704=_o4(_8,_o3(_3,"actionsPerInterval"))
-const _705=_o4(_8,_o3(_3,"intervalUnit"))
-const _706=_o4(_8,_o3(_3,"intervalLength"))
-const _707=_o2(_2,_702,_703,_o5(_7,[_10,_69,_20,_269,_704,_705,_706,_48,_288,_o4(_8,_o3(_3,"liftAtAverageKarma")),_o4(_8,_o3(_3,"liftAverageKarmaCount"))]))
-const _708=_o3(_3,"SunshineUsersList")
-const _709=_o4(_8,_o3(_3,"emails"))
-const _710=_o3(_3,"sourceUserId")
-const _711=_o4(_8,_710)
-const _712=_o4(_8,_o3(_3,"shortformFeedId"))
-const _713=_o4(_8,_o3(_3,"mapLocation"))
-const _714=_o4(_8,_o3(_3,"mapMarkerText"))
-const _715=_o4(_8,_o3(_3,"htmlMapMarkerText"))
-const _716=_o4(_8,_o3(_3,"postingDisabled"))
-const _717=_o4(_8,_o3(_3,"commentingOnOtherUsersDisabled"))
-const _718=_o4(_8,_o3(_3,"conversationsDisabled"))
-const _719=_o4(_8,_o3(_3,"nullifyVotes"))
-const _720=_o4(_8,_o3(_3,"deleteContent"))
-const _721=_o4(_8,_o3(_3,"reviewGroup"))
-const _722=_o4(_8,_o3(_3,"voteReceivedCount"))
-const _723=_o4(_8,_o3(_3,"lastNotificationsCheck"))
-const _724=_o3(_3,"userRateLimits")
-const _725=_o5(_7,[_o4(_25,_702)])
-const _726=_o2(_2,_708,_47,_o5(_7,[_67,_52,_56,_111,_48,_447,_709,_o6(_8,_o3(_3,"mailgunValidation"),_o5(_7,[_447,_88,_o4(_8,_o3(_3,"validatedAt")),_o4(_8,_o3(_3,"httpStatus")),_477,_o4(_8,_o3(_3,"isValid")),_o4(_8,_o3(_3,"risk")),_o4(_8,_o3(_3,"reason")),_o4(_8,_o3(_3,"didYouMean")),_o4(_8,_o3(_3,"isDisposableAddress")),_o4(_8,_o3(_3,"isRoleAddress")),_711])),_58,_o4(_8,_o3(_3,"maxCommentCount")),_57,_o4(_8,_o3(_3,"maxPostCount")),_712,_94,_o4(_8,_o3(_3,"smallUpvoteCount")),_o4(_8,_o3(_3,"bigUpvoteCount")),_o4(_8,_o3(_3,"smallDownvoteCount")),_o4(_8,_o3(_3,"bigDownvoteCount")),_141,_61,_o4(_8,_o3(_3,"reviewedAt")),_o4(_8,_o3(_3,"signUpReCaptchaRating")),_713,_714,_715,_148,_o4(_8,_o3(_3,"sunshineNotes")),_o4(_8,_o3(_3,"sunshineFlagged")),_716,_142,_717,_718,_o4(_8,_o3(_3,"votingDisabled")),_o4(_8,_o3(_3,"snoozedUntilContentCount")),_719,_720,_418,_721,_o4(_8,_o3(_3,"pendingPostCount")),_o4(_8,_o3(_3,"pendingCommentCount")),_o4(_8,_o3(_3,"oldestPendingContentAt")),_o4(_8,_o3(_3,"usersContactedBeforeReview")),_722,_o4(_8,_o3(_3,"smallUpvoteReceivedCount")),_o4(_8,_o3(_3,"bigUpvoteReceivedCount")),_o4(_8,_o3(_3,"smallDownvoteReceivedCount")),_o4(_8,_o3(_3,"bigDownvoteReceivedCount")),_o4(_8,_o3(_3,"recentKarmaInfo")),_723,_o4(_8,_o3(_3,"lastRemovedFromReviewQueueAt")),_o4(_8,_o3(_3,"rejectedContentCount")),_o6(_8,_724,_725)]))
-const _727=_o3(_3,"UnclaimedReportsList")
-const _728=_o5(_7,[_201])
-const _729=_o6(_8,_206,_728)
-const _730=_o4(_25,_708)
-const _731=_o5(_7,[_730])
-const _732=_o4(_8,_o3(_3,"closedAt"))
-const _733=_o4(_8,_o3(_3,"claimedUserId"))
-const _734=_o4(_8,_397)
-const _735=_o4(_8,_o3(_3,"markedAsSpam"))
-const _736=_o2(_2,_727,_o4(_5,_o3(_3,"Report")),_o5(_7,[_10,_20,_69,_372,_o6(_8,_215,_o5(_7,[_185,_309,_212])),_158,_729,_o6(_8,_o3(_3,"reportedUser"),_731),_732,_48,_733,_o6(_8,_o3(_3,"claimedUser"),_o5(_7,[_10,_31,_50,_12])),_521,_734,_o4(_8,_o3(_3,"reportedAsSpam")),_735]))
-const _737=_o3(_3,"reviewVoteFragment")
-const _738=_o4(_5,_o3(_3,"ReviewVote"))
-const _739=_o3(_3,"year")
-const _740=_o4(_8,_739)
-const _741=_o3(_3,"dummy")
-const _742=_o2(_2,_737,_738,_o5(_7,[_10,_48,_20,_158,_580,_581,_o4(_8,_215),_740,_o4(_8,_741),_o4(_8,_o3(_3,"reactions"))]))
-const _743=_o3(_3,"reviewAdminDashboard")
-const _744=_o2(_2,_743,_738,_o5(_7,[_10,_48,_20,_o6(_8,_30,_o5(_7,[_10,_31,_52]))]))
-const _745=_o3(_3,"ReviewWinnerAnnouncement")
-const _746=_o2(_2,_745,_544,_o5(_7,[_10,_545,_242,_546,_547,_636,_158,_o6(_8,_206,_o5(_7,[_10,_14,_12]))]))
-const _747=_o3(_3,"RevisionMetadataWithChangeMetrics")
-const _748=_o4(_8,_o3(_3,"changeMetrics"))
-const _749=_o2(_2,_747,_229,_o5(_7,[_619,_748,_69]))
-const _750=_o3(_3,"RevisionHistoryEntry")
-const _751=_o2(_2,_750,_229,_o5(_7,[_619,_287,_225,_748,_513,_o4(_8,_o3(_3,"skipAttributions")),_69]))
-const _752=_o3(_3,"RevisionHistorySummaryEdit")
-const _753=_o4(_25,_750)
-const _754=_o2(_2,_752,_229,_o5(_7,[_753,_o6(_8,_o3(_3,"summary"),_o5(_7,[_516,_o6(_8,_393,_o5(_7,[_10,_131])),_o6(_8,_o3(_3,"parentLens"),_o5(_7,[_10,_14,_511,_512]))]))]))
-const _755=_o3(_3,"TagDetailsFragment")
-const _756=_o2(_2,_755,_146,_o5(_7,[_165,_248,_510,_99,_o4(_8,_o3(_3,"defaultOrder")),_61,_o4(_8,_o3(_3,"wikiGrade")),_o4(_8,_o3(_3,"subforumModeratorIds")),_o6(_8,_o3(_3,"subforumModerators"),_68),_414,_241,_o4(_8,_o3(_3,"squareImageId")),_o4(_8,_o3(_3,"lesswrongWikiImportSlug")),_o4(_8,_o3(_3,"lesswrongWikiImportRevision")),_o6(_8,_623,_559)]))
-const _757=_o3(_3,"TagFragment")
-const _758=_o4(_25,_755)
-const _759=_o2(_2,_757,_146,_o5(_7,[_758,_394,_396,_o6(_8,_397,_o5(_7,[_10,_170,_70,_37,_192,_267])),_399,_400]))
-const _760=_o3(_3,"MultiDocumentContentDisplay")
-const _761=_o4(_8,_o3(_3,"textLastUpdatedAt"))
-const _762=_o2(_2,_760,_508,_o5(_7,[_516,_653,_761,_279]))
-const _763=_o3(_3,"TagHistoryFragment")
-const _764=_o4(_25,_757)
-const _765=_o4(_25,_760)
-const _766=_o5(_7,[_765])
-const _767=_o2(_2,_763,_146,_o5(_7,[_764,_761,_653,_69,_o6(_8,_o3(_3,"lensesIncludingDeleted"),_766)]))
-const _768=_o3(_3,"ArbitalLinkedPagesFragment")
-const _769=_o5(_7,[_10,_131,_12])
-const _770=_o2(_2,_768,_o4(_5,_o3(_3,"ArbitalLinkedPages")),_o5(_7,[_o6(_8,_o3(_3,"faster"),_769),_o6(_8,_o3(_3,"slower"),_769),_o6(_8,_o3(_3,"moreTechnical"),_769),_o6(_8,_o3(_3,"lessTechnical"),_769),_o6(_8,_o3(_3,"requirements"),_769),_o6(_8,_o3(_3,"teaches"),_769),_o6(_8,_o3(_3,"parents"),_769),_o6(_8,_o3(_3,"children"),_769)]))
-const _771=_o3(_3,"MultiDocumentEdit")
-const _772=_o6(_8,_o3(_3,"arbitalLinkedPages"),_o5(_7,[_o4(_25,_768)]))
-const _773=_o6(_8,_o3(_3,"summaries"),_766)
-const _774=_o2(_2,_771,_508,_o5(_7,[_765,_772,_773,_761]))
-const _775=_o3(_3,"MultiDocumentParentDocument")
-const _776=_o4(_25,_771)
-const _777=_o5(_7,[_o4(_25,_763)])
-const _778=_o2(_2,_775,_508,_o5(_7,[_776,_o6(_8,_393,_777)]))
-const _779=_o3(_3,"RevisionTagFragment")
-const _780=_o6(_8,_161,_777)
-const _781=_o3(_3,"lens")
-const _782=_o5(_7,[_o4(_25,_775)])
-const _783=_o2(_2,_779,_229,_o5(_7,[_753,_780,_o6(_8,_781,_782)]))
-const _784=_o3(_3,"TagRecentDiscussion")
-const _785=_o3(_3,"tagCommentsLimit")
-const _786=_o4(_600,_785)
-const _787=_o2(_2,_784,_146,_o5(_7,[_764,_97,_o7(_8,_668,[_o8(_599,_785,_786),_673,_675],_186)]))
-const _788=_o3(_3,"RecentDiscussionRevisionTagFragment")
-const _789=_o5(_7,[_o4(_25,_784)])
-const _790=_o2(_2,_788,_229,_o5(_7,[_753,_o6(_8,_161,_789)]))
-const _791=_o3(_3,"WithVoteRevision")
-const _792=_o2(_2,_791,_229,_o5(_7,[_326,_10,_152,_153,_27,_95,_96,_94]))
-const _793=_o3(_3,"newRSSFeedFragment")
-const _794=_o2(_2,_793,_562,_o5(_7,[_10,_20,_48,_563,_564,_565,_87,_88,_566]))
-const _795=_o3(_3,"SequenceContinueReadingFragment")
-const _796=_o2(_2,_795,_64,_o5(_7,[_10,_14,_240,_66]))
-const _797=_o3(_3,"SequencesEdit")
-const _798=_o2(_2,_797,_64,_o5(_7,[_257,_279]))
-const _799=_o3(_3,"SpotlightMinimumInfo")
-const _800=_o4(_5,_o3(_3,"Spotlight"))
-const _801=_o4(_8,_o3(_3,"customTitle"))
-const _802=_o4(_8,_o3(_3,"customSubtitle"))
-const _803=_o2(_2,_799,_800,_o5(_7,[_10,_287,_520,_o4(_8,_o3(_3,"spotlightImageId")),_o4(_8,_o3(_3,"spotlightDarkImageId")),_o4(_8,_o3(_3,"spotlightSplashImageUrl")),_15,_90,_o4(_8,_o3(_3,"position")),_o4(_8,_o3(_3,"lastPromotedAt")),_801,_802,_o4(_8,_o3(_3,"subtitleUrl")),_o4(_8,_o3(_3,"headerTitle")),_o4(_8,_o3(_3,"headerTitleLeftColor")),_o4(_8,_o3(_3,"headerTitleRightColor")),_o4(_8,_o3(_3,"duration")),_o4(_8,_o3(_3,"showAuthor")),_o4(_8,_o3(_3,"imageFade")),_o4(_8,_o3(_3,"imageFadeColor"))]))
-const _804=_o4(_25,_799)
-const _805=_o3(_3,"SpotlightEditQueryFragment")
-const _806=_o6(_8,_397,_278)
-const _807=_o2(_2,_805,_800,_o5(_7,[_804,_806]))
-const _808=_o3(_3,"SubscriptionState")
-const _809=_o4(_5,_o3(_3,"Subscription"))
-const _810=_o2(_2,_808,_809,_o5(_7,[_10,_20,_48,_o4(_8,_o3(_3,"state")),_287,_225,_55,_269]))
-const _811=_o3(_3,"MembersOfGroupFragment")
-const _812=_o2(_2,_811,_809,_o5(_7,[_69]))
-const _813=_o3(_3,"TagFlagFragment")
-const _814=_o4(_5,_o3(_3,"TagFlag"))
-const _815=_o2(_2,_813,_814,_o5(_7,[_10,_48,_131,_12,_505,_55,_o6(_8,_36,_o5(_7,[_170,_70,_37]))]))
-const _816=_o3(_3,"TagFlagEditFragment")
-const _817=_o4(_25,_813)
-const _818=_o2(_2,_816,_814,_o5(_7,[_817,_279]))
-const _819=_o3(_3,"TagRelHistoryFragment")
-const _820=_o2(_2,_819,_390,_o5(_7,[_403,_48,_69,_729]))
-const _821=_o3(_3,"TagRelCreationFragment")
-const _822=_o2(_2,_821,_390,_o5(_7,[_403,_405,_o6(_8,_206,_o5(_7,[_201,_92,_604])),_152,_153]))
-const _823=_o3(_3,"TagCreationHistoryFragment")
-const _824=_o6(_8,_397,_o5(_7,[_170]))
-const _825=_o2(_2,_823,_146,_o5(_7,[_764,_69,_824]))
-const _826=_o3(_3,"TagSectionPreviewFragment")
-const _827=_o2(_2,_826,_146,_o5(_7,[_165,_99,_394,_396,_o6(_8,_397,_690),_399,_400]))
-const _828=_o3(_3,"TagWithFlagsFragment")
-const _829=_o4(_8,_o3(_3,"tagFlagsIds"))
-const _830=_o3(_3,"tagFlags")
-const _831=_o5(_7,[_817])
-const _832=_o6(_8,_830,_831)
-const _833=_o2(_2,_828,_146,_o5(_7,[_764,_829,_832]))
-const _834=_o3(_3,"TagPageFragment")
-const _835=_o4(_25,_828)
-const _836=_o4(_8,_o3(_3,"postsDefaultSortOrder"))
-const _837=_o6(_8,_o3(_3,"subforumIntroPost"),_208)
-const _838=_o3(_3,"subforumWelcomeText")
-const _839=_o6(_8,_838,_413)
-const _840=_o3(_3,"contributors")
-const _841=_o3(_3,"limit")
-const _842=_o4(_600,_o3(_3,"contributorsLimit"))
-const _843=_o8(_599,_841,_842)
-const _844=_o4(_8,_o3(_3,"totalCount"))
-const _845=_o4(_8,_o3(_3,"contributionScore"))
-const _846=_o4(_8,_o3(_3,"currentAttributionCharCount"))
-const _847=_o5(_7,[_844,_o6(_8,_840,_o5(_7,[_69,_845,_846,_o4(_8,_o3(_3,"numCommits")),_94]))])
-const _848=_o7(_8,_840,[_843],_847)
-const _849=_o2(_2,_834,_146,_o5(_7,[_835,_653,_836,_837,_839,_848,_399,_400,_133,_761]))
-const _850=_o3(_3,"MultiDocumentWithContributors")
-const _851=_o2(_2,_850,_508,_o5(_7,[_776,_o6(_8,_840,_o5(_7,[_844,_o6(_8,_840,_o5(_7,[_69,_846]))]))]))
-const _852=_o3(_3,"TagPageArbitalContentFragment")
-const _853=_o3(_3,"lenses")
-const _854=_o2(_2,_852,_146,_o5(_7,[_o6(_8,_853,_o5(_7,[_o4(_25,_850)])),_772]))
-const _855=_o3(_3,"TagPageWithArbitalContentFragment")
-const _856=_o4(_25,_834)
-const _857=_o4(_25,_852)
-const _858=_o2(_2,_855,_146,_o5(_7,[_856,_857]))
-const _859=_o3(_3,"AllTagsPageFragment")
-const _860=_o2(_2,_859,_146,_o5(_7,[_835,_653]))
-const _861=_o3(_3,"TagRevisionFragment")
-const _862=_o2(_2,_861,_146,_o5(_7,[_758,_394,_396,_99,_o7(_8,_397,_617,_o5(_7,[_10,_192,_170,_70,_37,_267,_69]))]))
-const _863=_o3(_3,"TagWithFlagsAndRevisionFragment")
-const _864=_o2(_2,_863,_146,_o5(_7,[_o4(_25,_861),_829,_832]))
-const _865=_o3(_3,"TagPageWithRevisionFragment")
-const _866=_o10(_8,_652,_617)
-const _867=_o2(_2,_865,_146,_o5(_7,[_o4(_25,_863),_866,_761,_836,_837,_839,_o7(_8,_840,[_843,_616],_847),_399,_400,_133]))
-const _868=_o3(_3,"TagPageRevisionWithArbitalContentFragment")
-const _869=_o4(_25,_865)
-const _870=_o2(_2,_868,_146,_o5(_7,[_869,_857]))
-const _871=_o3(_3,"TagFullContributorsList")
-const _872=_o2(_2,_871,_146,_o5(_7,[_o6(_8,_840,_847)]))
-const _873=_o3(_3,"TagEditFragment")
-const _874=_o2(_2,_873,_146,_o5(_7,[_758,_o4(_8,_o3(_3,"isPostType")),_o4(_8,_o3(_3,"parentTagId")),_394,_o4(_8,_o3(_3,"subforumIntroPostId")),_829,_836,_o4(_8,_o3(_3,"introSequenceId")),_399,_o4(_8,_o3(_3,"removalResistant")),_400,_806,_o6(_8,_838,_278),_656]))
-const _875=_o3(_3,"SunshineTagFragment")
-const _876=_o2(_2,_875,_146,_o5(_7,[_764,_69]))
-const _877=_o3(_3,"ExplorePageTagFragment")
-const _878=_o2(_2,_877,_146,_o5(_7,[_764,_848,_513]))
-const _879=_o3(_3,"ConceptItemFragment")
-const _880=_o3(_3,"coreTagId")
-const _881=_o2(_2,_879,_146,_o5(_7,[_10,_147,_131,_12,_510,_57,_27,_o6(_8,_397,_o5(_7,[_10,_71])),_149,_151,_o4(_8,_880),_o4(_8,_o3(_3,"maxScore")),_o6(_8,_o3(_3,"usersWhoLiked"),_o5(_7,[_20,_31]))]))
-const _882=_o3(_3,"MultiDocumentRevision")
-const _883=_o2(_2,_882,_508,_o5(_7,[_516,_661,_866]))
-const _884=_o3(_3,"MultiDocumentWithContributorsRevision")
-const _885=_o2(_2,_884,_508,_o5(_7,[_o4(_25,_882),_o7(_8,_840,_617,_o5(_7,[_844,_o6(_8,_840,_o5(_7,[_69,_846,_845]))])),_772,_761]))
-const _886=_o3(_3,"TagPageWithArbitalContentAndLensRevisionFragment")
-const _887=_o3(_3,"lensSlug")
-const _888=_o4(_600,_887)
-const _889=_o2(_2,_886,_146,_o5(_7,[_856,_772,_o7(_8,_853,[_o8(_599,_887,_888),_616],_o5(_7,[_o4(_25,_884)]))]))
-const _890=_o3(_3,"WithVoteTag")
-const _891=_o2(_2,_890,_146,_166)
-const _892=_o3(_3,"TypoSuggestionsDefaultFragment")
-const _893=_o4(_8,_o3(_3,"quote"))
-const _894=_o2(_2,_892,_o4(_5,_o3(_3,"TypoSuggestion")),_o5(_7,[_10,_48,_287,_225,_444,_o4(_8,_o3(_3,"voteId")),_o6(_8,_o3(_3,"reactor"),_68),_o4(_8,_o3(_3,"authorId")),_o6(_8,_o3(_3,"author"),_68),_893,_o4(_8,_o3(_3,"llmCanonicalQuote")),_o4(_8,_o3(_3,"proposedReplacement")),_o4(_8,_o3(_3,"narrowedQuote")),_o4(_8,_o3(_3,"narrowedReplacement")),_426,_o4(_8,_o3(_3,"llmVerdict")),_88,_o4(_8,_o3(_3,"resolvedByUserId")),_o4(_8,_o3(_3,"appliedRevisionId")),_o4(_8,_o3(_3,"resolvedAt"))]))
-const _895=_o3(_3,"UserMostValuablePostInfo")
-const _896=_o2(_2,_895,_o4(_5,_o3(_3,"UserMostValuablePost")),_o5(_7,[_10,_20,_158,_55]))
-const _897=_o3(_3,"UserRateLimitMutationFragment")
-const _898=_o2(_2,_897,_703,_o5(_7,[_10,_529,_48,_513,_20,_269,_705,_706,_704,_288]))
-const _899=_o3(_3,"UsersCurrentCommentRateLimit")
-const _900=_o4(_600,_157)
-const _901=_o8(_599,_157,_900)
-const _902=[_901]
-const _903=_o2(_2,_899,_47,_o5(_7,[_10,_o10(_8,_o3(_3,"rateLimitNextAbleToComment"),_902)]))
-const _904=_o3(_3,"UsersCurrentPostRateLimit")
-const _905=_o3(_3,"eventForm")
-const _906=_o4(_600,_905)
-const _907=_o2(_2,_904,_47,_o5(_7,[_10,_o10(_8,_o3(_3,"rateLimitNextAbleToPost"),[_o8(_599,_905,_906)])]))
-const _908=_o3(_3,"UserKarmaChanges")
-const _909=_o3(_3,"karmaChanges")
-const _910=_o4(_8,_o3(_3,"totalChange"))
-const _911=_o4(_8,_o3(_3,"updateFrequency"))
-const _912=_o3(_3,"startDate")
-const _913=_o4(_8,_912)
-const _914=_o3(_3,"endDate")
-const _915=_o4(_8,_914)
-const _916=_o4(_8,_o3(_3,"nextBatchDate"))
-const _917=_o4(_8,_o3(_3,"scoreChange"))
-const _918=_o6(_8,_o3(_3,"addedReacts"),_o5(_7,[_o4(_8,_o3(_3,"reactionType")),_20,_893]))
-const _919=_o3(_3,"comments")
-const _920=_o4(_8,_o3(_3,"postTitle"))
-const _921=_o4(_8,_o3(_3,"postSlug"))
-const _922=_o3(_3,"tagSlug")
-const _923=_o4(_8,_922)
-const _924=_o4(_8,_o3(_3,"tagName"))
-const _925=_o3(_3,"tagRevisions")
-const _926=_o2(_2,_908,_47,_o5(_7,[_10,_o6(_8,_909,_o5(_7,[_910,_911,_913,_915,_916,_o6(_8,_254,_o5(_7,[_10,_917,_158,_14,_12,_918,_225])),_o6(_8,_919,_o5(_7,[_10,_917,_372,_734,_158,_920,_921,_923,_924,_167,_918,_225])),_o6(_8,_925,_o5(_7,[_10,_917,_160,_923,_924,_918,_225]))]))]))
-const _927=_o3(_3,"UserAltAccountsFragment")
-const _928=_o3(_3,"userIds")
-const _929=_o4(_8,_928)
-const _930=_o6(_8,_o3(_3,"associatedClientIds"),_o5(_7,[_290,_291,_292,_929]))
-const _931=_o2(_2,_927,_47,_o5(_7,[_730,_930,_o4(_8,_o3(_3,"IPs"))]))
-const _932=_o3(_3,"UserClientIdsInfo")
-const _933=_o2(_2,_932,_47,_o5(_7,[_10,_12,_930,_o4(_8,_o3(_3,"altAccountsDetected"))]))
-const _934=_o3(_3,"UsersMapEntry")
-const _935=_o4(_8,_o3(_3,"fullName"))
-const _936=_o3(_3,"lat")
-const _937=_o4(_8,_936)
-const _938=_o3(_3,"lng")
-const _939=_o4(_8,_938)
-const _940=_o4(_8,_o3(_3,"mapLocationSet"))
-const _941=_o2(_2,_934,_47,_o5(_7,[_10,_31,_50,_935,_12,_o6(_8,_o3(_3,"mapLocationLatLng"),_o5(_7,[_937,_939])),_940,_715]))
-const _942=_o3(_3,"UsersProfile")
-const _943=_o4(_8,_o3(_3,"organizerOfGroupIds"))
-const _944=_o4(_8,_o3(_3,"linkedinProfileURL"))
-const _945=_o4(_8,_o3(_3,"facebookProfileURL"))
-const _946=_o4(_8,_o3(_3,"blueskyProfileURL"))
-const _947=_o4(_8,_o3(_3,"twitterProfileURL"))
-const _948=_o4(_8,_o3(_3,"githubProfileURL"))
-const _949=_o6(_8,_412,_238)
-const _950=_o4(_8,_o3(_3,"petrovPressedButtonDate"))
-const _951=_o4(_8,_o3(_3,"petrovOptOut"))
-const _952=_o4(_8,_o3(_3,"sortDraftsBy"))
-const _953=_o4(_8,_o3(_3,"paymentEmail"))
-const _954=_o4(_8,_o3(_3,"paymentInfo"))
-const _955=_o2(_2,_942,_47,_o5(_7,[_67,_o4(_8,_o3(_3,"coauthoredPostCount")),_935,_o4(_8,_o3(_3,"previousDisplayName")),_510,_140,_416,_943,_111,_944,_945,_946,_947,_948,_o4(_8,_o3(_3,"afSequenceCount")),_o4(_8,_o3(_3,"afSequenceDraftCount")),_o4(_8,_o3(_3,"sequenceDraftCount")),_126,_949,_137,_101,_102,_713,_940,_714,_715,_482,_712,_950,_951,_952,_447,_709,_141,_720,_150,_953,_954,_716,_142,_717,_718,_o4(_8,_o3(_3,"pinnedPostIds")),_o4(_8,_o3(_3,"hideProfileTopPosts")),_722]))
-const _956=_o3(_3,"UsersCurrent")
-const _957=_o4(_8,_o3(_3,"beta"))
-const _958=_o4(_8,_o3(_3,"hideIntercom"))
-const _959=_o4(_8,_o3(_3,"hailboxOptIn"))
-const _960=_o4(_8,_o3(_3,"hideCommunitySection"))
-const _961=_o4(_8,_o3(_3,"currentFrontpageFilter"))
-const _962=_o4(_8,_o3(_3,"noKibitz"))
-const _963=_o4(_8,_o3(_3,"showHideKarmaOption"))
-const _964=_o4(_8,_o3(_3,"markDownPostEditor"))
-const _965=_o4(_8,_o3(_3,"hideElicitPredictions"))
-const _966=_o4(_8,_o3(_3,"hideAFNonMemberInitialWarning"))
-const _967=_o4(_8,_o3(_3,"commentSorting"))
-const _968=_o4(_8,_o3(_3,"hideFrontpageMap"))
-const _969=_o4(_8,_o3(_3,"emailSubscribedToCurated"))
-const _970=_o4(_8,_o3(_3,"emailSubscribedToAiDigest"))
-const _971=_o4(_8,_o3(_3,"unsubscribeFromAll"))
-const _972=_o4(_8,_o3(_3,"whenConfirmationEmailSent"))
-const _973=_o4(_8,_o3(_3,"noCollapseCommentsFrontpage"))
-const _974=_o4(_8,_o3(_3,"noCollapseCommentsPosts"))
-const _975=_o4(_8,_o3(_3,"noSingleLineComments"))
-const _976=_o4(_8,_o3(_3,"showCommunityInRecentDiscussion"))
-const _977=_o4(_8,_o3(_3,"karmaChangeNotifierSettings"))
-const _978=_o4(_8,_o3(_3,"karmaChangeLastOpened"))
-const _979=_o4(_8,_o3(_3,"theme"))
-const _980=_o4(_8,_o3(_3,"hideFrontpageBookAd"))
-const _981=_o3(_3,"abTestKey")
-const _982=_o4(_8,_o3(_3,"notificationSubforumUnread"))
-const _983=_o4(_8,_o3(_3,"notificationRepliesToMyComments"))
-const _984=_o4(_8,_o3(_3,"hideFrontpageBook2020Ad"))
-const _985=_o2(_2,_956,_47,_o5(_7,[_67,_510,_140,_943,_126,_949,_137,_101,_102,_713,_940,_714,_482,_712,_952,_447,_709,_141,_720,_953,_954,_716,_142,_717,_718,_o4(_8,_o3(_3,"usernameUnset")),_o4(_8,_o3(_3,"taggingDashboardCollapsed")),_957,_o4(_8,_o3(_3,"acceptedTos")),_o4(_8,_o3(_3,"pageUrl")),_o4(_8,_o3(_3,"isReviewed")),_719,_958,_959,_o4(_8,_o3(_3,"hideNavigationSidebar")),_960,_o4(_8,_o3(_3,"hasContinueReading")),_o6(_8,_o3(_3,"expandedFrontpageSections"),_o5(_7,[_o4(_8,_o3(_3,"community")),_o4(_8,_o3(_3,"recommendations")),_o4(_8,_o3(_3,"quickTakes")),_o4(_8,_o3(_3,"quickTakesCommunity")),_o4(_8,_o3(_3,"popularComments"))])),_961,_o4(_8,_o3(_3,"frontpageSelectedTab")),_o4(_8,_o3(_3,"frontpageFilterSettings")),_o4(_8,_o3(_3,"ultraFeedSettings")),_o4(_8,_o3(_3,"hideFrontpageFilterSettingsDesktop")),_o4(_8,_o3(_3,"allPostsTimeframe")),_o4(_8,_o3(_3,"allPostsSorting")),_o4(_8,_o3(_3,"allPostsFilter")),_o4(_8,_o3(_3,"allPostsShowLowKarma")),_o4(_8,_o3(_3,"allPostsIncludeEvents")),_o4(_8,_o3(_3,"allPostsOpenSettings")),_o4(_8,_o3(_3,"draftsListSorting")),_o4(_8,_o3(_3,"draftsListShowArchived")),_o4(_8,_o3(_3,"draftsListShowShared")),_723,_137,_138,_126,_962,_963,_964,_965,_966,_967,_101,_102,_482,_713,_940,_714,_715,_o4(_8,_o3(_3,"nearbyEventsNotifications")),_o4(_8,_o3(_3,"nearbyEventsNotificationsLocation")),_o4(_8,_o3(_3,"nearbyEventsNotificationsRadius")),_o4(_8,_o3(_3,"nearbyPeopleNotificationThreshold")),_968,_969,_970,_971,_972,_o4(_8,_o3(_3,"hideSubscribePoke")),_o4(_8,_o3(_3,"hideMeetupsPoke")),_o4(_8,_o3(_3,"hideHomeRHS")),_973,_974,_975,_976,_977,_978,_712,_o4(_8,_o3(_3,"viewUnreviewedComments")),_o4(_8,_o3(_3,"recommendationSettings")),_979,_o4(_8,_o3(_3,"hasAnyBookmarks")),_o6(_8,_o3(_3,"hiddenPostsMetadata"),_o5(_7,[_158])),_o4(_8,_o3(_3,"auto_subscribe_to_my_posts")),_o4(_8,_o3(_3,"auto_subscribe_to_my_comments")),_o4(_8,_o3(_3,"autoSubscribeAsOrganizer")),_o4(_8,_o3(_3,"noExpandUnreadCommentsReview")),_980,_o4(_8,_981),_o4(_8,_o3(_3,"abTestOverrides")),_952,_o4(_8,_o3(_3,"reactPaletteStyle")),_950,_o4(_8,_o3(_3,"petrovLaunchCodeDate")),_951,_o4(_8,_o3(_3,"lastUsedTimezone")),_o4(_8,_o3(_3,"acknowledgedNewUserGuidelines")),_982,_983,_o4(_8,_o3(_3,"subforumPreferredLayout")),_984,_o4(_8,_o3(_3,"showDialoguesList")),_o4(_8,_o3(_3,"showMyDialogues")),_o4(_8,_o3(_3,"showMatches")),_o4(_8,_o3(_3,"showRecommendedPartners")),_o4(_8,_o3(_3,"hideActiveDialogueUsers")),_o4(_8,_o3(_3,"hideSunshineSidebar")),_o4(_8,_o3(_3,"postGlossariesPinned")),_o4(_8,_o3(_3,"generateJargonForDrafts")),_o4(_8,_o3(_3,"generateJargonForPublishedPosts")),_o4(_8,_o3(_3,"claudeLinkedAt"))]))
-const _986=_o3(_3,"UsersEdit")
-const _987=_o4(_25,_942)
-const _988=_o4(_25,_956)
-const _989=_o6(_8,_415,_278)
-const _990=_o4(_8,_o3(_3,"associatedOAuthServices"))
-const _991=_o4(_8,_o3(_3,"reviewForAlignmentForumUserId"))
-const _992=_o4(_8,_o3(_3,"afApplicationText"))
-const _993=_o4(_8,_o3(_3,"afSubmittedApplication"))
-const _994=_o2(_2,_986,_47,_o5(_7,[_987,_988,_989,_656,_964,_965,_966,_958,_959,_967,_961,_974,_973,_975,_960,_976,_957,_979,_447,_972,_969,_970,_971,_139,_o4(_8,_o3(_3,"collapseModerationGuidelines")),_137,_138,_962,_963,_719,_720,_141,_990,_50,_31,_935,_482,_102,_101,_713,_o4(_8,_o3(_3,"hideFromPeopleDirectory")),_61,_991,_140,_992,_993,_978,_977,_o4(_8,_o3(_3,"notificationShortformContent")),_o4(_8,_o3(_3,"notificationCommentsOnSubscribedPost")),_983,_o4(_8,_o3(_3,"notificationRepliesToSubscribedComments")),_o4(_8,_o3(_3,"notificationSubscribedUserPost")),_o4(_8,_o3(_3,"notificationSubscribedUserComment")),_o4(_8,_o3(_3,"notificationSubscribedTagPost")),_o4(_8,_o3(_3,"notificationSubscribedSequencePost")),_o4(_8,_o3(_3,"notificationPostsInGroups")),_o4(_8,_o3(_3,"notificationPrivateMessage")),_o4(_8,_o3(_3,"notificationSharedWithMe")),_o4(_8,_o3(_3,"notificationAlignmentSubmissionApproved")),_o4(_8,_o3(_3,"notificationEventInRadius")),_o4(_8,_o3(_3,"notificationRSVPs")),_o4(_8,_o3(_3,"notificationCommentsOnDraft")),_o4(_8,_o3(_3,"notificationPostsNominatedReview")),_o4(_8,_o3(_3,"notificationGroupAdministration")),_982,_o4(_8,_o3(_3,"notificationNewMention")),_o4(_8,_o3(_3,"notificationTypoSuggestions")),_o4(_8,_o3(_3,"notificationNewDialogueChecks")),_o4(_8,_o3(_3,"notificationYourTurnMatchForm")),_o4(_8,_o3(_3,"notificationDialogueMessages")),_o4(_8,_o3(_3,"notificationPublishedDialogueMessages")),_968,_o4(_8,_o3(_3,"hideTaggingProgressBar")),_980,_984,_55,_o4(_8,_o3(_3,"permanentDeletionRequestedAt")),_o4(_8,_o3(_3,"twitterProfileURLAdmin"))]))
-const _995=_o5(_7,[_485])
-const _996=_o3(_3,"UsersCrosspostInfo")
-const _997=_o2(_2,_996,_47,_o5(_7,[_10,_50,_12,_o4(_8,_o3(_3,"fmCrosspostUserId"))]))
-const _998=_o3(_3,"SuggestAlignmentUser")
-const _999=_o2(_2,_998,_47,_o5(_7,[_67,_53,_59,_60,_991,_140,_992,_993]))
-const _1000=_o3(_3,"UsersMergeSearchResult")
-const _1001=_o2(_2,_1000,_47,_o5(_7,[_67,_447,_709,_990]))
-const _1002=_o3(_3,"TagRelVotes")
-const _1003=_o4(_5,_o3(_3,"Vote"))
-const _1004=_o3(_3,"voteType")
-const _1005=_o4(_8,_1004)
-const _1006=_o4(_8,_o3(_3,"power"))
-const _1007=_o4(_8,_o3(_3,"votedAt"))
-const _1008=_o4(_8,_o3(_3,"isUnvote"))
-const _1009=_o2(_2,_1002,_1003,_o5(_7,[_10,_20,_1005,_1006,_287,_1007,_1008,_o6(_8,_598,_603)]))
-const _1010=_o3(_3,"TagRelFragment")
-const _1011=_o2(_2,_1010,_390,_o5(_7,[_403,_405,_729,_152,_153,_406]))
-const _1012=_o3(_3,"TagVotingActivity")
-const _1013=_o5(_7,[_o4(_25,_1010)])
-const _1014=_o2(_2,_1012,_1003,_o5(_7,[_o4(_25,_1002),_o6(_8,_598,_1013)]))
-const _1015=_o3(_3,"UserVotes")
-const _1016=_o2(_2,_1015,_1003,_o5(_7,[_10,_20,_1005,_1006,_o4(_8,_o3(_3,"cancelled")),_287,_1007,_1008,_225]))
-const _1017=_o3(_3,"UserVotesWithDocument")
-const _1018=_o4(_25,_1015)
-const _1019=_o2(_2,_1017,_1003,_o5(_7,[_1018,_218,_209]))
-const _1020=_o3(_3,"FeedPostFragment")
-const _1021=_o4(_8,_o3(_3,"postMetaInfo"))
-const _1022=_o2(_2,_1020,_o4(_5,_o3(_3,"FeedPost")),_o5(_7,[_10,_1021,_209]))
-const _1023=_o3(_3,"FeedCommentThreadFragment")
-const _1024=_o2(_2,_1023,_o4(_5,_o3(_3,"FeedCommentThread")),_o5(_7,[_10,_o4(_8,_o3(_3,"commentMetaInfos")),_o4(_8,_o3(_3,"postSources")),_1021,_209,_o6(_8,_919,_226)]))
-const _1025=_o3(_3,"SpotlightDisplay")
-const _1026=_o2(_2,_1025,_800,_o5(_7,[_804,_o6(_8,_206,_o5(_7,[_10,_12,_14,_69,_o6(_8,_o3(_3,"reviews"),_629)])),_o6(_8,_623,_o5(_7,[_10,_14,_69])),_o6(_8,_161,_o5(_7,[_10,_131,_12,_69])),_824]))
-const _1027=_o3(_3,"FeedSpotlightFragment")
-const _1028=_o3(_3,"spotlight")
-const _1029=_o5(_7,[_o4(_25,_1025)])
-const _1030=_o6(_8,_1028,_1029)
-const _1031=_o2(_2,_1027,_o4(_5,_o3(_3,"FeedSpotlightItem")),_o5(_7,[_10,_1030,_209,_o6(_8,_o3(_3,"spotlightMetaInfo"),_o5(_7,[_o4(_8,_o3(_3,"sources")),_o4(_8,_o3(_3,"servedEventId")),_o4(_8,_o3(_3,"rankingMetadata"))]))]))
-const _1032=_o3(_3,"FeedSubscriptionSuggestionsFragment")
-const _1033=_o2(_2,_1032,_o4(_5,_o3(_3,"FeedSubscriptionSuggestions")),_o5(_7,[_10,_o6(_8,_o3(_3,"suggestedUsers"),_68)]))
-const _1034=_o3(_3,"FeedMarkerFragment")
-const _1035=_o2(_2,_1034,_o4(_5,_o3(_3,"FeedMarker")),_o5(_7,[_10,_o4(_8,_o3(_3,"markerType")),_o4(_8,_o3(_3,"timestamp"))]))
-const _1036="OperationDefinition"
-const _1037="mutation"
-const _1038="VariableDefinition"
-const _1039=_o4(_600,_380)
-const _1040="NonNullType"
-const _1041=_o4(_5,_o3(_3,"String"))
-const _1042=_o13(_1040,_1041)
-const _1043=_o3(_3,"model")
-const _1044=_o4(_600,_1043)
-const _1045=_o4(_600,_286)
-const _1046=_o12(_1038,_1045,_1042)
-const _1047=[_1046]
-const _1048=_o3(_3,"collection")
-const _1049=_o3(_3,"input")
-const _1050="ObjectValue"
-const _1051="ObjectField"
-const _1052=_o3(_3,"selector")
-const _1053=_o14(_1050,[_o8(_1051,_286,_1045)])
-const _1054=_o8(_1051,_1052,_1053)
-const _1055=_o8(_599,_1049,_o14(_1050,[_1054]))
-const _1056=[_1055]
-const _1057=_o3(_3,"result")
-const _1058=_o6(_8,_36,_o5(_7,[_343,_37]))
-const _1059=_o6(_8,_254,_162)
-const _1060=_o4(_600,_o3(_3,"defaultLimit"))
-const _1061=_o4(_5,_o3(_3,"Int"))
-const _1062=_o4(_600,_o3(_3,"nearbyLimit"))
-const _1063=_o4(_600,_936)
-const _1064=_o4(_5,_o3(_3,"Float"))
-const _1065=_o4(_600,_938)
-const _1066=_o4(_600,_o3(_3,"hasCoordinates"))
-const _1067=_o4(_5,_o3(_3,"Boolean"))
-const _1068=_o13(_1040,_1067)
-const _1069=_o3(_3,"events")
-const _1070="BooleanValue"
-const _1071=_o3(_1070,false)
-const _1072=_o8(_1051,_103,_1071)
-const _1073=_o8(_599,_841,_1060)
-const _1074=_o3(_3,"results")
-const _1075=_o6(_8,_30,_o5(_7,[_12,_31]))
-const _1076=_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_12,_14,_101,_107,_108,_104,_106,_1075]))])
-const _1077=_o3(_3,"globalEvents")
-const _1078=_o14(_1050,[])
-const _1079="Directive"
-const _1080=_o3(_3,"include")
-const _1081=_o3(_3,"if")
-const _1082=_o4(_600,_o3(_3,"recentLimit"))
-const _1083=_o4(_600,_o3(_3,"latestLimit"))
-const _1084=_o3(_3,"currentSpotlight")
-const _1085=_o3(_3,"curated")
-const _1086="IntValue"
-const _1087=_o8(_599,_841,_o3(_1086,"3"))
-const _1088=_o5(_7,[_o4(_25,_586)])
-const _1089=_o5(_7,[_o6(_8,_1074,_1088)])
-const _1090="new"
-const _1091=_o4(_600,_371)
-const _1092=_o12(_1038,_1091,_1042)
-const _1093=_o4(_600,_o3(_3,"webLinks"))
-const _1094=_o14(_1050,[_o8(_1051,_9,_1091)])
-const _1095=[_o8(_599,_1052,_1094)]
-const _1096=_o4(_25,_342)
-const _1097=_o4(_600,_9)
-const _1098=_o12(_1038,_1097,_1042)
-const _1099=[_1098]
-const _1100=[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1097)]))]
-const _1101=_o4(_600,_841)
-const _1102=_o12(_1038,_1101,_1061)
-const _1103=[_1098,_1102]
-const _1104=_o14(_1050,[_o8(_1051,_157,_1097)])
-const _1105=_o8(_599,_841,_1101)
-const _1106=_o5(_7,[_o6(_8,_1074,_o5(_7,[_1096]))])
-const _1107=_o4(_600,_1052)
-const _1108=_o4(_5,_o3(_3,"PostSelector"))
-const _1109=_o12(_1038,_1107,_1108)
-const _1110=[_1109,_1102]
-const _1111=_o8(_599,_1052,_1107)
-const _1112=[_1111,_1105]
-const _1113=_o3(_3,"id")
-const _1114=_o4(_600,_1113)
-const _1115=_o12(_1038,_1114,_1042)
-const _1116=_o4(_600,_o3(_3,"chapterLimit"))
-const _1117=_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1114)]))
-const _1118=_o4(_600,_11)
-const _1119=_o12(_1038,_1118,_1042)
-const _1120=[_1119]
-const _1121=_o3(_3,"tagBySlug")
-const _1122=_o14(_1050,[_o8(_1051,_11,_1118)])
-const _1123=_o8(_599,_841,_o3(_1086,"1"))
-const _1124=_o12(_1038,_601,_1042)
-const _1125=_o3(_3,"usersProfile")
-const _1126=_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1125,_1122)]))
-const _1127=_o4(_600,_19)
-const _1128=_o12(_1038,_1127,_1042)
-const _1129=_o4(_600,_o3(_3,"postsLimit"))
-const _1130=_o3(_3,"userPosts")
-const _1131=_o8(_1051,_19,_1127)
-const _1132=_o3(_3,"sortedBy")
-const _1133=_o3(_1070,true)
-const _1134=_o8(_1051,_o3(_3,"excludeEvents"),_1133)
-const _1135=_o9(_628,_1090,false)
-const _1136=_o8(_1051,_1132,_1135)
-const _1137=_o12(_1038,_670,_1061)
-const _1138=_o3(_3,"profileComments")
-const _1139=_o3(_3,"sortBy")
-const _1140=_o4(_600,_224)
-const _1141=_o12(_1038,_1045,_1041)
-const _1142=_o4(_600,_93)
-const _1143=[_o12(_1038,_1140,_1041),_1141,_o12(_1038,_1142,_1041)]
-const _1144=_o8(_599,_224,_1140)
-const _1145=_o8(_599,_286,_1045)
-const _1146=_o8(_599,_93,_1142)
-const _1147=_o3(_3,"token")
-const _1148=_o5(_7,[_o4(_8,_1147)])
-const _1149=_o5(_7,[_o7(_8,_o3(_3,"HocuspocusAuth"),[_1144,_1145,_1146],_1148)])
-const _1150=_o4(_600,_116)
-const _1151=_o3(_3,"localgroup")
-const _1152=_o3(_3,"commentIds")
-const _1153=_o4(_600,_1152)
-const _1154="ListType"
-const _1155=_o13(_1154,_1042)
-const _1156=_o13(_1040,_1155)
-const _1157=_o3(_3,"default")
-const _1158=_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1157,_o14(_1050,[_o8(_1051,_1152,_1153)]))]))
-const _1159=_o6(_8,_1074,_o5(_7,[_312]))
-const _1160=_o12(_1038,_900,_1041)
-const _1161=_o12(_1038,_1091,_1041)
-const _1162=_o8(_599,_371,_1091)
-const _1163=_o5(_7,[_425])
-const _1164=_o4(_600,_270)
-const _1165=_o8(_599,_270,_1164)
-const _1166=[_1165]
-const _1167=_o13(_1040,_1061)
-const _1168=_o12(_1038,_1101,_1167)
-const _1169=[_1128,_1168]
-const _1170=_o8(_599,_19,_1127)
-const _1171=[_1170,_1105]
-const _1172=_o4(_8,_o3(_3,"date"))
-const _1173=_o3(_3,"enableTotal")
-const _1174=_o4(_600,_1173)
-const _1175=_o12(_1038,_1174,_1067)
-const _1176=[_o12(_1038,_1107,_o4(_5,_o3(_3,"UserSelector"))),_1102,_1175]
-const _1177=[_1111,_1105,_o8(_599,_1173,_1174)]
-const _1178=_o5(_7,[_987])
-const _1179=_o5(_7,[_o7(_8,_293,_1177,_o5(_7,[_o6(_8,_1074,_1178),_844]))])
-const _1180=[_1109,_1102,_1175]
-const _1181=_o12(_1038,_1107,_o4(_5,_o3(_3,"CommentSelector")))
-const _1182=[_1181,_1102,_1175]
-const _1183=_o6(_8,_1074,_217)
-const _1184=_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_1183,_844]))])
-const _1185=_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_311)])),_844]))])
-const _1186=[_o12(_1038,_1107,_o4(_5,_o3(_3,"SequenceSelector"))),_1102,_1175]
-const _1187=_o5(_7,[_o4(_25,_795)])
-const _1188=[_o12(_1038,_1107,_o4(_5,_o3(_3,"RevisionSelector"))),_1102,_1175]
-const _1189=_o5(_7,[_o4(_25,_779)])
-const _1190=_o5(_7,[_o6(_8,_1074,_1189),_844])
-const _1191=_o5(_7,[_o7(_8,_618,_1177,_1190)])
-const _1192=_o3(_3,"SearchSynonyms")
-const _1193=_o3(_3,"UpdateSearchSynonyms")
-const _1194=_o3(_3,"synonyms")
-const _1195=_o4(_600,_1194)
-const _1196=_o4(_5,_o3(_3,"SelectorInput"))
-const _1197=_o12(_1038,_1107,_o13(_1040,_1196))
-const _1198=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateCurationNoticeDataInput"))))]
-const _1199=[_1111,_1165]
-const _1200=_o5(_7,[_o6(_8,_270,_592)])
-const _1201=_o5(_7,[_o7(_8,_o3(_3,"updateCurationNotice"),_1199,_1200)])
-const _1202=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdatePostDataInput"))))]
-const _1203=_o3(_3,"updatePost")
-const _1204=_o5(_7,[_o7(_8,_1203,_1199,_o5(_7,[_o6(_8,_270,_728)]))])
-const _1205=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateCommentDataInput"))))]
-const _1206=_o3(_3,"createComment")
-const _1207=_o5(_7,[_o6(_8,_270,_186)])
-const _1208=_o5(_7,[_o7(_8,_1206,_1166,_1207)])
-const _1209=_o6(_8,_1074,_592)
-const _1210=_o4(_600,_1049)
-const _1211=[_o8(_599,_1049,_1210)]
-const _1212=[_o12(_1038,_1210,_o13(_1040,_o4(_5,_o3(_3,"AdminSendTestEmailInput"))))]
-const _1213=_o3(_3,"adminSendTestEmail")
-const _1214=_o4(_8,_o3(_3,"ok"))
-const _1215=_o3(_3,"runId")
-const _1216=_o3(_3,"userIsAuthor")
-const _1217=_o4(_600,_1216)
-const _1218=_o3(_3,"publicId")
-const _1219=_o4(_8,_1218)
-const _1220=_o3(_3,"verified")
-const _1221=_o4(_8,_1220)
-const _1222=_o3(_3,"autoReviewPassed")
-const _1223=_o4(_8,_1222)
-const _1224=_o4(_8,_o3(_3,"autoReviewMessage"))
-const _1225=_o4(_8,_o3(_3,"source"))
-const _1226=_o3(_3,"designId")
-const _1227=_o4(_600,_1226)
-const _1228=_o4(_600,_1220)
-const _1229=_o4(_600,_1222)
-const _1230=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateCommentDataInput"))))]
-const _1231=_o3(_3,"updateComment")
-const _1232=_o4(_600,_252)
-const _1233=_o12(_1038,_1232,_1155)
-const _1234=_o12(_1038,_1153,_1155)
-const _1235=_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1157,_o14(_1050,[_o8(_1051,_o3(_3,"exactPostIds"),_1232)]))]))
-const _1236=_o8(_599,_841,_o3(_1086,"20"))
-const _1237=_o8(_599,_1173,_1071)
-const _1238=_o7(_8,_254,[_1235,_1236,_1237],_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_700)]))]))
-const _1239=_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_346)]))])
-const _1240=[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1127)]))]
-const _1241=_o5(_7,[_10,_o4(_8,_o3(_3,"aiDigestPersonalInstructions"))])
-const _1242=_o3(_3,"aiDigestIssues")
-const _1243=_o3(_3,"recipientIssues")
-const _1244=_o3(_3,"recipientId")
-const _1245=_o5(_7,[_o6(_8,_1074,_o5(_7,[_79]))])
-const _1246=_o3(_3,"issueId")
-const _1247=_o4(_600,_1246)
-const _1248=[_o12(_1038,_1247,_1042)]
-const _1249=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateUserDataInput"))))]
-const _1250=_o3(_3,"updateUser")
-const _1251=_o4(_600,_76)
-const _1252=_o12(_1038,_1251,_1067)
-const _1253=_o3(_3,"GenerateAiDigestIssues")
-const _1254=_o8(_599,_76,_1251)
-const _1255=_o3(_3,"days")
-const _1256=_o4(_600,_1255)
-const _1257=_o12(_1038,_1256,_1167)
-const _1258=_o3(_3,"ClearAiDigestRecommendationHistory")
-const _1259=_o8(_599,_1255,_1256)
-const _1260=_o5(_7,[_o4(_25,_339)])
-const _1261=_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_1260),_844]))])
-const _1262=_o3(_3,"setPostSuggestedForAlignment")
-const _1263=_o12(_1038,_900,_1042)
-const _1264=_o3(_3,"suggested")
-const _1265=_o4(_600,_1264)
-const _1266=_o12(_1038,_1265,_1068)
-const _1267=[_1263,_1266]
-const _1268=_o8(_599,_1264,_1265)
-const _1269=[_901,_1268]
-const _1270=_o5(_7,[_o4(_25,_698)])
-const _1271=_o3(_3,"setCommentSuggestedForAlignment")
-const _1272=_o3(_3,"alignmentPost")
-const _1273=_o12(_1038,_674,_1067)
-const _1274=_o6(_8,_1074,_68)
-const _1275=_o5(_7,[_o7(_8,_293,_1177,_o5(_7,[_1274,_844]))])
-const _1276=[_1141]
-const _1277=_o5(_7,[_651])
-const _1278=_o5(_7,[_o6(_8,_1057,_1277)])
-const _1279=_o5(_7,[_o7(_8,_206,_1056,_1278)])
-const _1280=[_o12(_1038,_1107,_o4(_5,_o3(_3,"BookmarkSelector"))),_1102,_1175]
-const _1281=_o3(_3,"bookmarks")
-const _1282=_o3(_3,"filter")
-const _1283=_o4(_600,_1282)
-const _1284=_o3(_3,"sort")
-const _1285=_o4(_600,_1284)
-const _1286=[_1102,_o12(_1038,_1283,_o4(_5,_o3(_3,"PostReviewFilter"))),_o12(_1038,_1285,_o4(_5,_o3(_3,"PostReviewSort")))]
-const _1287=_o8(_599,_1282,_1283)
-const _1288=[_1105,_1287,_o8(_599,_1284,_1285)]
-const _1289=[_o12(_1038,_1107,_o4(_5,_o3(_3,"VoteSelector"))),_1102,_1175]
-const _1290=_o3(_3,"votes")
-const _1291=_o5(_7,[_988])
-const _1292=_o5(_7,[_o7(_8,_1250,_1199,_o5(_7,[_o6(_8,_270,_1291)]))])
-const _1293=_o4(_600,_471)
-const _1294=_o12(_1038,_1293,_1042)
-const _1295=_o3(_3,"scoreBias")
-const _1296=_o4(_600,_1295)
-const _1297=_o12(_1038,_1296,_1064)
-const _1298=_o8(_599,_471,_1293)
-const _1299=_o8(_599,_1295,_1296)
-const _1300=_o5(_7,[_o6(_8,_1057,_186)])
-const _1301=_o5(_7,[_o7(_8,_215,_1056,_1300)])
-const _1302=_o5(_7,[_o7(_8,_1231,_1199,_1207)])
-const _1303=_o5(_7,[_o4(_25,_318)])
-const _1304=_o5(_7,[_o6(_8,_1057,_1303)])
-const _1305=_o5(_7,[_o7(_8,_215,_1056,_1304)])
-const _1306=_o14(_1050,[_o8(_1051,_9,_1045)])
-const _1307=[_o8(_599,_1052,_1306)]
-const _1308=_o5(_7,[_o4(_25,_315)])
-const _1309=_o5(_7,[_o4(_25,_321)])
-const _1310=[_o12(_1038,_1107,_o4(_5,_o3(_3,"LWEventSelector"))),_1102,_1175]
-const _1311=_o3(_3,"lWEvents")
-const _1312=[_o8(_599,_1052,_1053)]
-const _1313=_o3(_3,"TagModerationGuidelines")
-const _1314=_o5(_7,[_764])
-const _1315=_o6(_8,_1057,_1314)
-const _1316=_o5(_7,[_o7(_8,_1203,_1199,_o5(_7,[_o6(_8,_270,_1277)]))])
-const _1317=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateTagDataInput"))))]
-const _1318=_o3(_3,"updateTag")
-const _1319=_o5(_7,[_835])
-const _1320=_o5(_7,[_o6(_8,_270,_1319)])
-const _1321=_o5(_7,[_o7(_8,_1318,_1199,_1320)])
-const _1322=_o12(_1038,_615,_1041)
-const _1323=_o5(_7,[_o4(_25,_659)])
-const _1324=_o5(_7,[_o6(_8,_1057,_1323)])
-const _1325=_o5(_7,[_o4(_25,_873)])
-const _1326=_o5(_7,[_o6(_8,_1057,_1325)])
-const _1327=_o5(_7,[_o6(_8,_1057,_217)])
-const _1328=_o5(_7,[_o7(_8,_215,_1056,_1327)])
-const _1329=_o3(_3,"PopularComments")
-const _1330=[_1102]
-const _1331=[_1105]
-const _1332=_o5(_7,[_1183])
-const _1333=[_1092]
-const _1334=_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_186),_844]))])
-const _1335=_o4(_600,_1218)
-const _1336=[_o12(_1038,_1335,_1042)]
-const _1337=_o3(_3,"homePageDesignByPublicId")
-const _1338=[_o8(_599,_1218,_1335)]
-const _1339=_o5(_7,[_10,_1219,_170,_14])
-const _1340=[_1233]
-const _1341=_o8(_599,_841,_o3(_1086,"50"))
-const _1342=[_1235,_1341]
-const _1343=_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_152]))])
-const _1344=[_1234]
-const _1345=_o4(_600,_1004)
-const _1346=_o12(_1038,_1345,_1041)
-const _1347=[_1141,_1346]
-const _1348=_o3(_3,"performVotePost")
-const _1349=_o8(_599,_1004,_1345)
-const _1350=[_1145,_1349]
-const _1351="document"
-const _1352=_o3(_3,_1351)
-const _1353=_o4(_8,_o3(_3,"showVotingPatternWarning"))
-const _1354=_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_684)])),_1353])
-const _1355=_o3(_3,"performVoteComment")
-const _1356=_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_325)])),_1353])
-const _1357=_o12(_1038,_688,_1041)
-const _1358=[_1141,_1357]
-const _1359=_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_686)]))]))])
-const _1360=_o3(_3,"AllTagsActivityFeed")
-const _1361=_o3(_3,"cutoff")
-const _1362=_o4(_600,_1361)
-const _1363=_o4(_5,_o3(_3,"Date"))
-const _1364=_o12(_1038,_1362,_1363)
-const _1365=_o3(_3,"offset")
-const _1366=_o4(_600,_1365)
-const _1367=_o12(_1038,_1366,_1061)
-const _1368=_o8(_599,_1361,_1362)
-const _1369=_o8(_599,_1365,_1366)
-const _1370=_o4(_8,_1361)
-const _1371=_o4(_8,_o3(_3,"endOffset"))
-const _1372=_o3(_3,"tagCreated")
-const _1373=_o3(_3,"tagRevision")
-const _1374=_o3(_3,"tagDiscussionComment")
-const _1375=_o3(_3,"TagHistoryFeed")
-const _1376=_o3(_3,"options")
-const _1377=_o4(_600,_1376)
-const _1378=_o4(_5,_o3(_3,"JSON"))
-const _1379=_o5(_7,[_753])
-const _1380=_o5(_7,[_o4(_25,_442)])
-const _1381=_o3(_3,"RecentDiscussionFeed")
-const _1382=_o12(_1038,_672,_1061)
-const _1383=_o5(_7,[_o4(_25,_667)])
-const _1384=_o3(_3,"UltraFeed")
-const _1385=_o3(_3,"sessionId")
-const _1386=_o4(_600,_1385)
-const _1387=_o3(_3,"settings")
-const _1388=_o4(_600,_1387)
-const _1389=_o12(_1038,_1388,_1378)
-const _1390=_o3(_3,"filterSettings")
-const _1391=_o4(_600,_1390)
-const _1392=_o8(_599,_1387,_1388)
-const _1393=_o8(_599,_1390,_1391)
-const _1394=_o6(_8,_o3(_3,"feedCommentThread"),_o5(_7,[_o4(_25,_1023)]))
-const _1395=_o6(_8,_o3(_3,"feedPost"),_o5(_7,[_o4(_25,_1020)]))
-const _1396=_o6(_8,_o3(_3,"feedSubscriptionSuggestions"),_o5(_7,[_o4(_25,_1032)]))
-const _1397=_o6(_8,_o3(_3,"feedMarker"),_o5(_7,[_o4(_25,_1034)]))
-const _1398=_o3(_3,"UltraFeedSubscriptions")
-const _1399=_o3(_3,"UserContentFeed")
-const _1400=_o4(_600,_1139)
-const _1401=_o12(_1038,_1400,_1041)
-const _1402=_o8(_599,_1139,_1400)
-const _1403=_o3(_3,"ElicitBlockData")
-const _1404=_o3(_3,"questionId")
-const _1405=_o4(_600,_1404)
-const _1406=_o12(_1038,_1405,_1041)
-const _1407=_o8(_599,_1404,_1405)
-const _1408=_o3(_3,"prediction")
-const _1409=_o5(_7,[_10,_14,_438,_440,_439,_o6(_8,_o3(_3,"predictions"),_o5(_7,[_10,_o4(_8,_o3(_3,"predictionId")),_o4(_8,_1408),_48,_438,_o4(_8,_o3(_3,"sourceUrl")),_o4(_8,_o3(_3,"sourceId")),_o4(_8,_o3(_3,"binaryQuestionId")),_o6(_8,_o3(_3,"creator"),_o5(_7,[_10,_31,_711,_o6(_8,_o3(_3,"lwUser"),_68)]))]))])
-const _1410=_o4(_600,_1408)
-const _1411=_o4(_600,_o3(_3,"widgetId"))
-const _1412=_o3(_3,"RecentlyActiveDialogues")
-const _1413=_o6(_8,_1074,_208)
-const _1414=_o5(_7,[_1413])
-const _1415=_o3(_3,"MyDialogues")
-const _1416=_o5(_7,[_o6(_8,_1057,_208)])
-const _1417=_o5(_7,[_o7(_8,_206,_1056,_1416)])
-const _1418=_o5(_7,[_576])
-const _1419=_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_1418)]))])
-const _1420=_o3(_3,"lockThread")
-const _1421=_o3(_3,"until")
-const _1422=_o4(_600,_1421)
-const _1423=_o3(_3,"unlockThread")
-const _1424=_o3(_3,"alignmentComment")
-const _1425=_o3(_3,"moderateComment")
-const _1426=_o4(_600,_54)
-const _1427=_o4(_600,_174)
-const _1428=_o4(_600,_172)
-const _1429=[_1263]
-const _1430=[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_900)]))]
-const _1431=_o6(_8,_36,_413)
-const _1432=_o3(_3,"moderationTemplate")
-const _1433=[_1111]
-const _1434=_o5(_7,[_o4(_25,_504)])
-const _1435=_o5(_7,[_o6(_8,_1057,_1434)])
-const _1436=_o3(_3,"unlistLlmPost")
-const _1437=_o3(_3,"modCommentHtml")
-const _1438=_o4(_600,_1437)
-const _1439=_o3(_3,"markAsReadOrUnread")
-const _1440=_o4(_600,_98)
-const _1441=_o5(_7,[_660])
-const _1442=_o5(_7,[_o6(_8,_270,_1441)])
-const _1443=_o5(_7,[_o7(_8,_1203,_1199,_1442)])
-const _1444=_o3(_3,"setPostSuggestedForCuration")
-const _1445=_o3(_3,"setIsHidden")
-const _1446=_o3(_3,"isHidden")
-const _1447=_o4(_600,_1446)
-const _1448=_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_308),_844]))])
-const _1449=_o3(_3,"sendNewDialogueMessageNotification")
-const _1450=_o3(_3,"dialogueHtml")
-const _1451=_o4(_600,_1450)
-const _1452=_o5(_7,[_o7(_8,_618,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_747)])),_844]))])
-const _1453=_o3(_3,"revision")
-const _1454=_o3(_3,"revertPostToRevision")
-const _1455=_o3(_3,"revisionId")
-const _1456=_o4(_600,_1455)
-const _1457=_o5(_7,[_o6(_8,_1057,_68)])
-const _1458=_o5(_7,[_o7(_8,_30,_1056,_1457)])
-const _1459=_o3(_3,"revertToRevisionId")
-const _1460=_o4(_600,_1459)
-const _1461=_o12(_1038,_842,_1061)
-const _1462=_o5(_7,[_856])
-const _1463=_o3(_3,"LlmModelOptions")
-const _1464=_o4(_600,_1352)
-const _1465=_o3(_3,"targetFormat")
-const _1466=_o4(_600,_1465)
-const _1467=_o8(_599,_1352,_1464)
-const _1468=_o8(_599,_1465,_1466)
-const _1469=_o3(_3,"unlinkCrossposter")
-const _1470=[_o12(_1038,_1107,_o4(_5,_o3(_3,"LocalgroupSelector"))),_1102,_1175]
-const _1471=_o3(_3,"localgroups")
-const _1472=_o5(_7,[_o6(_8,_1057,_559)])
-const _1473=_o5(_7,[_o7(_8,_161,_1056,_o5(_7,[_o6(_8,_1057,_166)]))])
-const _1474=_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_1178)]))])
-const _1475=_o12(_1038,_1127,_1041)
-const _1476=_o13(_1154,_1041)
-const _1477=_o12(_1038,_1232,_1476)
-const _1478=_o3(_3,"desc")
-const _1479=_o4(_600,_1478)
-const _1480=_o8(_599,_252,_1232)
-const _1481=_o4(_8,_o3(_3,"views"))
-const _1482=_o4(_8,_o3(_3,"reads"))
-const _1483=_o4(_8,_919)
-const _1484=_o4(_600,_912)
-const _1485=_o12(_1038,_1484,_1363)
-const _1486=_o4(_600,_914)
-const _1487=_o12(_1038,_1486,_1363)
-const _1488=_o8(_599,_912,_1484)
-const _1489=_o8(_599,_914,_1486)
-const _1490=_o5(_7,[_205])
-const _1491=_o3(_3,"reviewVotesForPostAndUser")
-const _1492=_o3(_3,"reviewVotes")
-const _1493=_o8(_1051,_157,_900)
-const _1494=_o3(_3,"UserExpandFrontpageSection")
-const _1495=_o3(_3,"section")
-const _1496=_o4(_600,_1495)
-const _1497=_o3(_3,"expanded")
-const _1498=_o4(_600,_1497)
-const _1499=_o12(_1038,_1107,_o4(_5,_o3(_3,"TagSelector")))
-const _1500=[_1499,_1102,_1175]
-const _1501=_o6(_8,_1074,_166)
-const _1502=_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_1501,_844]))])
-const _1503=_o3(_3,"initiateConversation")
-const _1504=_o4(_600,_352)
-const _1505=_o4(_600,_353)
-const _1506=_o5(_7,[_361])
-const _1507=_o3(_3,"markConversationRead")
-const _1508=_o4(_600,_357)
-const _1509=_o12(_1038,_1508,_1042)
-const _1510=[_1509]
-const _1511=_o8(_599,_357,_1508)
-const _1512=[_1511]
-const _1513=[_o12(_1038,_1107,_o4(_5,_o3(_3,"SubscriptionSelector"))),_1102,_1175]
-const _1514=_o3(_3,"subscriptions")
-const _1515=_o5(_7,[_o4(_25,_808)])
-const _1516=_o5(_7,[_o7(_8,_1514,_1177,_o5(_7,[_o6(_8,_1074,_1515),_844]))])
-const _1517=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateSubscriptionDataInput"))))]
-const _1518=_o5(_7,[_o7(_8,_o3(_3,"createSubscription"),_1166,_o5(_7,[_o6(_8,_270,_1515)]))])
-const _1519=_o4(_8,_o3(_3,"uniqueClientViews"))
-const _1520=_o5(_7,[_o6(_8,_1057,_728)])
-const _1521=_o5(_7,[_o7(_8,_206,_1056,_1520)])
-const _1522=_o5(_7,[_o6(_8,_1074,_428),_844])
-const _1523=_o5(_7,[_o7(_8,_254,_1177,_1522)])
-const _1524=[_1160]
-const _1525=_o3(_3,"markPostCommentsRead")
-const _1526=_o3(_3,"RefreshDbSettings")
-const _1527=[_o12(_1038,_1107,_o4(_5,_o3(_3,"ModerationTemplateSelector"))),_1102,_1175]
-const _1528=_o5(_7,[_o7(_8,_o3(_3,"moderationTemplates"),_1177,_o5(_7,[_o6(_8,_1074,_1434),_844]))])
-const _1529=_o5(_7,[_o7(_8,_1231,_1199,_o5(_7,[_o6(_8,_270,_217)]))])
-const _1530=[_o12(_1038,_1107,_o4(_5,_o3(_3,"MultiDocumentSelector"))),_1102,_1175]
-const _1531=_o3(_3,"multiDocuments")
-const _1532=_o3(_3,"jargonTerms")
-const _1533=_o5(_7,[_o4(_25,_448)])
-const _1534=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateJargonTermDataInput"))))]
-const _1535=_o5(_7,[_o6(_8,_270,_1533)])
-const _1536=_o5(_7,[_o7(_8,_o3(_3,"updateJargonTerm"),_1199,_1535)])
-const _1537=_o3(_3,"getNewJargonTerms")
-const _1538=_o3(_3,"glossaryPrompt")
-const _1539=_o4(_600,_1538)
-const _1540=_o3(_3,"examplePost")
-const _1541=_o4(_600,_1540)
-const _1542=_o3(_3,"exampleTerm")
-const _1543=_o4(_600,_1542)
-const _1544=_o3(_3,"exampleAltTerm")
-const _1545=_o4(_600,_1544)
-const _1546=_o3(_3,"exampleDefinition")
-const _1547=_o4(_600,_1546)
-const _1548=[_1109,_1102,_1175,_1322]
-const _1549=[_1168]
-const _1550=_o5(_7,[_1413,_844])
-const _1551=_o5(_7,[_o7(_8,_254,_1177,_1550)])
-const _1552=[_o12(_1038,_1107,_o4(_5,_o3(_3,"LlmConversationSelector"))),_1102,_1175]
-const _1553=_o3(_3,"llmConversations")
-const _1554=_o5(_7,[_460])
-const _1555=_o5(_7,[_o7(_8,_o3(_3,"llmConversation"),_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_465)]))]))])
-const _1556=_o4(_600,_1215)
-const _1557=_o4(_600,_739)
-const _1558=_o12(_1038,_1557,_1167)
-const _1559=_o8(_599,_739,_1557)
-const _1560=_o4(_600,_86)
-const _1561=_o12(_1038,_1560,_1042)
-const _1562=_o3(_3,"forceRefetch")
-const _1563=_o4(_600,_1562)
-const _1564=[_1561,_o12(_1038,_1563,_1067)]
-const _1565=_o3(_3,"crossSiteLinkPreview")
-const _1566=_o8(_599,_86,_1560)
-const _1567=_o8(_599,_1562,_1563)
-const _1568=_o3(_3,"includeDebug")
-const _1569=_o4(_8,_o3(_3,"imageWidth"))
-const _1570=_o4(_8,_o3(_3,"imageHeight"))
-const _1571=_o4(_8,_o3(_3,"fetchedAt"))
-const _1572=_o4(_8,_o3(_3,"nextRefreshAt"))
-const _1573=_o3(_3,"allowNull")
-const _1574=_o4(_600,_1573)
-const _1575=[_1141,_o12(_1038,_1574,_1067)]
-const _1576=[_o8(_599,_1049,_o14(_1050,[_1054,_o8(_1051,_1573,_1574)]))]
-const _1577=_o4(_600,_o3(_3,"arbitalSlug"))
-const _1578=_o5(_7,[_1274])
-const _1579=_o5(_7,[_o4(_25,_484)])
-const _1580=_o5(_7,[_o7(_8,_1471,_1177,_o5(_7,[_o6(_8,_1074,_1579),_844]))])
-const _1581=_o6(_8,_1074,_728)
-const _1582=_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_1581,_844]))])
-const _1583=_o5(_7,[_o6(_8,_270,_1579)])
-const _1584=[_1055,_o8(_599,_1573,_1133)]
-const _1585=_o5(_7,[_o6(_8,_1057,_1579)])
-const _1586=_o5(_7,[_o4(_25,_986)])
-const _1587=_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_1586)]))])
-const _1588=[_o12(_1038,_1107,_o4(_5,_o3(_3,"MessageSelector"))),_1102,_1175]
-const _1589=_o5(_7,[_o7(_8,_466,_1177,_o5(_7,[_o6(_8,_1074,_362),_844]))])
-const _1590=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateConversationDataInput"))))]
-const _1591=_o3(_3,"updateConversation")
-const _1592=_o5(_7,[_365])
-const _1593=_o5(_7,[_o7(_8,_1591,_1199,_o5(_7,[_o6(_8,_270,_1592)]))])
-const _1594=[_o12(_1038,_1107,_o4(_5,_o3(_3,"ConversationSelector"))),_1102,_1175]
-const _1595=_o3(_3,"conversations")
-const _1596=_o5(_7,[_o4(_25,_364)])
-const _1597=_o3(_3,"GetUserBySlug")
-const _1598=_o8(_599,_11,_1118)
-const _1599=[_1598]
-const _1600=_o5(_7,[_o7(_8,_1597,_1599,_68)])
-const _1601=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateModerationTemplateDataInput"))))]
-const _1602=_o5(_7,[_o6(_8,_270,_1434)])
-const _1603=_o5(_7,[_o7(_8,_o3(_3,"updateModerationTemplate"),_1199,_1602)])
-const _1604=_o3(_3,"userSlug")
-const _1605=_o4(_600,_1604)
-const _1606=_o12(_1038,_1605,_1042)
-const _1607=_o3(_3,"count")
-const _1608=_o4(_600,_1607)
-const _1609=_o12(_1038,_1608,_1061)
-const _1610=_o8(_599,_1604,_1605)
-const _1611=_o8(_599,_1607,_1608)
-const _1612=_o5(_7,[_o6(_8,_1074,_629)])
-const _1613=_o4(_600,_1244)
-const _1614=_o5(_7,[_o4(_8,_o3(_3,"to")),_75,_170,_381])
-const _1615=_o3(_3,"prompt")
-const _1616=_o3(_3,"notificationIds")
-const _1617=_o4(_600,_1616)
-const _1618=_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_908)]))]))])
-const _1619=_o5(_7,[_o7(_8,_598,_1056,_o5(_7,[_o6(_8,_1057,_1013)]))])
-const _1620=_o3(_3,"suggestionId")
-const _1621=_o4(_600,_1620)
-const _1622=_o5(_7,[_o4(_25,_892)])
-const _1623=_o12(_1038,_1621,_1042)
-const _1624=_o3(_3,"mode")
-const _1625=_o4(_600,_1624)
-const _1626=_o8(_599,_1620,_1621)
-const _1627=_o5(_7,[_o7(_8,_1250,_1199,_o5(_7,[_o6(_8,_270,_1586)]))])
-const _1628=_o3(_3,"getClaudeAccessLink")
-const _1629=_o3(_3,"fileUrl")
-const _1630=_o4(_600,_1629)
-const _1631=_o4(_600,_443)
-const _1632=_o12(_1038,_1631,_1042)
-const _1633=_o13(_1040,_1378)
-const _1634=_o8(_599,_443,_1631)
-const _1635=_o3(_3,"importUrlAsDraftPost")
-const _1636=_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_607)]))]))])
-const _1637=[_1102,_1389]
-const _1638=[_1105,_1392]
-const _1639=_o5(_7,[_o6(_8,_1074,_o5(_7,[_209,_o4(_8,_o3(_3,"scenario")),_o4(_8,_o3(_3,"recommId")),_o4(_8,_o3(_3,"generatedAt")),_o4(_8,_1085),_o4(_8,_o3(_3,"stickied"))]))])
-const _1640=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreatePostDataInput"))))]
-const _1641=_o3(_3,"createPost")
-const _1642=_o5(_7,[_o7(_8,_1641,_1166,_1442)])
-const _1643=_o5(_7,[_o4(_25,_663)])
-const _1644=_o5(_7,[_o6(_8,_270,_1643)])
-const _1645=_o5(_7,[_o4(_25,_895)])
-const _1646=_o5(_7,[_o6(_8,_270,_1645)])
-const _1647=_o5(_7,[_o7(_8,_618,_1177,_o5(_7,[_o6(_8,_1074,_1379),_844]))])
-const _1648=_o12(_1038,_624,_1041)
-const _1649=[_1141,_1648]
-const _1650=_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_650)]))])
-const _1651=_o3(_3,"dialogueId")
-const _1652=_o4(_600,_1651)
-const _1653=_o4(_600,_o3(_3,"unreadCount"))
-const _1654=_o3(_3,"FrontpagePostScoreBreakdown")
-const _1655=_o3(_3,"activityFactorOverride")
-const _1656=_o4(_600,_1655)
-const _1657=_o5(_7,[_385,_o4(_8,_o3(_3,"value"))])
-const _1658=[_1141,_1322]
-const _1659=_o5(_7,[_o7(_8,_206,_1056,_1324)])
-const _1660=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateSplashArtCoordinateDataInput"))))]
-const _1661=_o3(_3,"createSplashArtCoordinate")
-const _1662=_o5(_7,[_o7(_8,_1661,_1166,_o5(_7,[_o6(_8,_270,_550)]))])
-const _1663=_o4(_600,_538)
-const _1664=[_o12(_1038,_1663,_1042)]
-const _1665=[_o8(_599,_538,_1663)]
-const _1666=_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_1303),_844]))])
-const _1667=_o3(_3,"flipSplashArtImage")
-const _1668=[_o12(_1038,_1107,_o4(_5,_o3(_3,"ReviewWinnerArtSelector"))),_1102,_1175]
-const _1669=_o5(_7,[_o7(_8,_o3(_3,"reviewWinnerArts"),_1177,_o5(_7,[_o6(_8,_1074,_635),_844]))])
-const _1670=_o4(_600,_130)
-const _1671=_o12(_1038,_1670,_1041)
-const _1672=_o4(_600,_446)
-const _1673=_o12(_1038,_1672,_1041)
-const _1674=_o3(_3,"private")
-const _1675=_o4(_600,_1674)
-const _1676=_o4(_600,_476)
-const _1677=_o8(_599,_130,_1670)
-const _1678=_o8(_599,_446,_1672)
-const _1679=_o3(_3,"CancelRSVPToEvent")
-const _1680=_o12(_1038,_601,_1041)
-const _1681=[_1128]
-const _1682=_o8(_1051,_119,_o19("NullValue"))
-const _1683=_o3(_3,"CuratedAndPopularThisWeek")
-const _1684=_o3(_3,"observeRecommendation")
-const _1685=_o3(_3,"clickRecommendation")
-const _1686=_o3(_3,"dismissRecommendation")
-const _1687=_o3(_3,"algorithm")
-const _1688=_o4(_600,_1687)
-const _1689=[_1609,_o12(_1038,_1688,_1378)]
-const _1690=_o5(_7,[_o7(_8,_o3(_3,"Recommendations"),[_1611,_o8(_599,_1687,_1688)],_o5(_7,[_o4(_25,_557)]))])
-const _1691=_o3(_3,"withConversation")
-const _1692=_o4(_600,_1691)
-const _1693=_o5(_7,[_10,_385,_o4(_8,_o3(_3,"sourceEventId")),_48])
-const _1694=_o3(_3,"researchConversation")
-const _1695=[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1508)]))]
-const _1696=_o5(_7,[_o6(_8,_1057,_232)])
-const _1697=_o3(_3,"promptHtml")
-const _1698=_o4(_600,_1697)
-const _1699=_o12(_1038,_1698,_1042)
-const _1700=_o3(_3,"activeDocumentId")
-const _1701=_o4(_600,_1700)
-const _1702=_o12(_1038,_1701,_1042)
-const _1703=[_1509,_1699,_1702]
-const _1704=_o5(_7,[_358])
-const _1705=_o5(_7,[_o7(_8,_o3(_3,"continueResearchConversation"),[_1511,_o8(_599,_1697,_1698),_o8(_599,_1700,_1701)],_1704)])
-const _1706=_o5(_7,[_o7(_8,_o3(_3,"cancelResearchConversation"),_1512,_1704)])
-const _1707=_o3(_3,"projectId")
-const _1708=_o4(_600,_1707)
-const _1709=_o12(_1038,_1708,_1042)
-const _1710=_o3(_3,"baseEnvironmentId")
-const _1711=_o4(_600,_1710)
-const _1712=_o3(_3,"runtime")
-const _1713=_o4(_600,_1712)
-const _1714=_o8(_1051,_1707,_1708)
-const _1715=_o3(_3,"kind")
-const _1716=[_1709]
-const _1717=_o3(_3,"researchDocuments")
-const _1718=_o14(_1050,[_1714])
-const _1719=_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"byProject"),_1718)]))
-const _1720=_o8(_599,_841,_o3(_1086,"200"))
-const _1721=[_1719,_1720]
-const _1722=_o4(_600,_13)
-const _1723=_o12(_1038,_1722,_1041)
-const _1724=_o8(_1051,_13,_1722)
-const _1725=_o5(_7,[_10,_14,_48])
-const _1726=[_1115,_1723]
-const _1727=_o3(_3,"updateResearchDocument")
-const _1728=[_1117,_o8(_599,_270,_o14(_1050,[_1724]))]
-const _1729=_o5(_7,[_o6(_8,_270,_232)])
-const _1730=_o3(_3,"updateResearchConversation")
-const _1731=_o3(_3,"icon")
-const _1732=_o4(_600,_1731)
-const _1733=[_1115,_o12(_1038,_1732,_1041)]
-const _1734=[_1117,_o8(_599,_270,_o14(_1050,[_o8(_1051,_1731,_1732)]))]
-const _1735=_o4(_8,_1731)
-const _1736=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_1735]))])
-const _1737=_o3(_3,"orderedIds")
-const _1738=_o4(_600,_1737)
-const _1739=_o8(_599,_1707,_1708)
-const _1740=_o4(_8,_o3(_3,"success"))
-const _1741=_o5(_7,[_1740])
-const _1742=_o4(_600,_384)
-const _1743=_o3(_3,"updateResearchEnvironment")
-const _1744=_o3(_3,"archived")
-const _1745=_o4(_600,_1744)
-const _1746=[_1115,_o12(_1038,_1745,_1068)]
-const _1747=[_1117,_o8(_599,_270,_o14(_1050,[_o8(_1051,_1744,_1745)]))]
-const _1748=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_o4(_8,_1744)]))])
-const _1749=[_1739]
-const _1750=_o4(_8,_o3(_3,"lastActivityAt"))
-const _1751=_o5(_7,[_10,_14,_734,_48])
-const _1752=_o4(_600,_397)
-const _1753=_o4(_600,_1147)
-const _1754=_o8(_599,_1147,_1753)
-const _1755=[_1754]
-const _1756=_o3(_3,"toolUseId")
-const _1757=_o4(_600,_1756)
-const _1758=_o3(_3,"answersJson")
-const _1759=_o4(_600,_1758)
-const _1760=_o3(_3,"path")
-const _1761=_o4(_600,_1760)
-const _1762=[_1511,_o8(_599,_1760,_1761)]
-const _1763=_o4(_8,_1760)
-const _1764=_o4(_8,_o3(_3,"running"))
-const _1765=_o4(_8,_1715)
-const _1766=_o4(_8,_o3(_3,"size"))
-const _1767=_o3(_3,"before")
-const _1768=_o4(_600,_1767)
-const _1769=_o8(_599,_1767,_1768)
-const _1770=_o3(_3,"researchConversations")
-const _1771=[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"byProjectArchived"),_1718)])),_1720]
-const _1772=_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_14,_1735,_1750,_o4(_8,_o3(_3,"entrypointKind")),_o4(_8,_o3(_3,"entrypointDocumentId"))]))])
-const _1773=_o3(_3,"researchEnvironments")
-const _1774=_o5(_7,[_o6(_8,_1074,_1693)])
-const _1775=_o3(_3,"GetAllReviewWinners")
-const _1776=_o5(_7,[_o6(_8,_1775,_o5(_7,[_o4(_25,_553)]))])
-const _1777=_o4(_600,_1615)
-const _1778=_o5(_7,[_o4(_25,_578)])
-const _1779=_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_1778),_844]))])
-const _1780=[_o12(_1038,_1107,_o4(_5,_o3(_3,"ReviewVoteSelector"))),_1102,_1175]
-const _1781=_o5(_7,[_o7(_8,_1492,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_737)])),_844]))])
-const _1782=_o3(_3,"electionName")
-const _1783=_o4(_600,_1782)
-const _1784=_o12(_1038,_1783,_1042)
-const _1785=[_1784]
-const _1786=_o8(_599,_1782,_1783)
-const _1787=[_1786]
-const _1788=_o3(_3,"x")
-const _1789=_o3(_3,"y")
-const _1790=_o3(_3,"theta")
-const _1791=_o5(_7,[_20,_31,_o4(_8,_1788),_o4(_8,_1789),_o4(_8,_1790)])
-const _1792=_o3(_3,"AddGivingSeasonHeart")
-const _1793=_o4(_600,_1788)
-const _1794=_o13(_1040,_1064)
-const _1795=_o4(_600,_1789)
-const _1796=_o4(_600,_1790)
-const _1797=_o3(_3,"RemoveGivingSeasonHeart")
-const _1798=_o3(_3,"submitReviewVote")
-const _1799=_o4(_600,_579)
-const _1800=_o3(_3,"quadraticChange")
-const _1801=_o4(_600,_1800)
-const _1802=_o3(_3,"newQuadraticScore")
-const _1803=_o4(_600,_1802)
-const _1804=_o4(_600,_215)
-const _1805=_o4(_600,_741)
-const _1806=_o5(_7,[_o6(_8,_1057,_1029)])
-const _1807=_o3(_3,"RevisionsDiff")
-const _1808=_o3(_3,"beforeRev")
-const _1809=_o4(_600,_1808)
-const _1810=_o3(_3,"afterRev")
-const _1811=_o4(_600,_1810)
-const _1812=_o3(_3,"trim")
-const _1813=_o4(_600,_1812)
-const _1814=_o3(_3,"launchCode")
-const _1815=_o4(_600,_1814)
-const _1816=[_o12(_1038,_1107,_o4(_5,_o3(_3,"PetrovDayActionSelector"))),_1102,_1175]
-const _1817=_o5(_7,[_o4(_25,_525)])
-const _1818=_o5(_7,[_o7(_8,_o3(_3,"petrovDayActions"),_1177,_o5(_7,[_o6(_8,_1074,_1817),_844]))])
-const _1819=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreatePetrovDayActionDataInput"))))]
-const _1820=_o5(_7,[_o7(_8,_o3(_3,"createPetrovDayAction"),_1166,_o5(_7,[_o6(_8,_270,_1817)]))])
-const _1821=_o3(_3,"petrov2024checkIfNuked")
-const _1822=_o4(_600,_114)
-const _1823=[_o12(_1038,_1822,_1042)]
-const _1824=[_o8(_599,_114,_1822)]
-const _1825=_o6(_8,_254,_728)
-const _1826=_o4(_600,_o3(_3,"draftsSelector"))
-const _1827=_o4(_600,_o3(_3,"publishedSelector"))
-const _1828=_o5(_7,[_1581])
-const _1829=_o12(_1038,_1107,_o4(_5,_o3(_3,"ChapterSelector")))
-const _1830=[_1111,_1105,_1237]
-const _1831=_o5(_7,[_o4(_25,_283)])
-const _1832=_o5(_7,[_o4(_25,_797)])
-const _1833=_o5(_7,[_o6(_8,_270,_1831)])
-const _1834=_o3(_3,"chapterId")
-const _1835=_o4(_600,_1834)
-const _1836=_o3(_3,"fromChapterId")
-const _1837=_o4(_600,_1836)
-const _1838=_o3(_3,"toChapterId")
-const _1839=_o4(_600,_1838)
-const _1840=_o3(_3,"toIndex")
-const _1841=_o4(_600,_1840)
-const _1842=_o5(_7,[_o6(_8,_270,_302)])
-const _1843=_o3(_3,"bookId")
-const _1844=_o4(_600,_1843)
-const _1845=[_1829,_1102,_1175]
-const _1846=_o5(_7,[_o7(_8,_258,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_284])),_844]))])
-const _1847=_o5(_7,[_305])
-const _1848=_o12(_1038,_624,_1042)
-const _1849=_o5(_7,[_o6(_8,_270,_629)])
-const _1850=_o3(_3,"updateContinueReading")
-const _1851=_o3(_3,"spotlightId")
-const _1852=_o4(_600,_1851)
-const _1853=[_o12(_1038,_1852,_1041)]
-const _1854=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateSpotlightDataInput"))))]
-const _1855=_o3(_3,"updateSpotlight")
-const _1856=_o5(_7,[_o4(_25,_805)])
-const _1857=_o5(_7,[_o6(_8,_270,_1856)])
-const _1858=[_o12(_1038,_1107,_o4(_5,_o3(_3,"SpotlightSelector"))),_1102,_1175]
-const _1859=_o5(_7,[_o7(_8,_o3(_3,"spotlights"),_1177,_o5(_7,[_o6(_8,_1074,_1029),_844]))])
-const _1860=_o3(_3,"publishAndDeDuplicateSpotlight")
-const _1861=_o3(_3,"SuggestedFeedSubscriptionUsers")
-const _1862=_o3(_3,"reviewCommentForAlignment")
-const _1863=_o4(_600,_452)
-const _1864=_o12(_1038,_1863,_1068)
-const _1865=_o8(_599,_452,_1863)
-const _1866=_o3(_3,"reviewPostForAlignment")
-const _1867=_o5(_7,[_o7(_8,_1250,_1199,_o5(_7,[_o6(_8,_270,_731)]))])
-const _1868=_o12(_1038,_1140,_o13(_1040,_o4(_5,_o3(_3,"ContentCollectionName"))))
-const _1869=[_1046,_1868]
-const _1870=[_1145,_1144]
-const _1871=_o5(_7,[_o4(_25,_927)])
-const _1872=_o3(_3,"ipAddress")
-const _1873=_o4(_600,_1872)
-const _1874=_o3(_3,"createModeratorAction")
-const _1875=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateModeratorActionDataInput"))))]
-const _1876=_o5(_7,[_o6(_8,_270,_417)])
-const _1877=_o5(_7,[_o7(_8,_1874,_1166,_1876)])
-const _1878=_o6(_8,_1074,_731)
-const _1879=_o5(_7,[_1878,_844])
-const _1880=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateModeratorActionDataInput"))))]
-const _1881=_o3(_3,"updateModeratorAction")
-const _1882=_o5(_7,[_o7(_8,_1881,_1199,_1876)])
-const _1883=_o5(_7,[_o4(_25,_727)])
-const _1884=_o5(_7,[_o6(_8,_270,_1883)])
-const _1885=_o5(_7,[_o4(_25,_590)])
-const _1886=[_1181,_1102]
-const _1887=_o5(_7,[_o7(_8,_1874,_1166,_1849)])
-const _1888=_o12(_1038,_1107,_o4(_5,_o3(_3,"TagRelSelector")))
-const _1889=[_1888,_1102,_1175]
-const _1890=_o6(_8,_1074,_1013)
-const _1891=_o5(_7,[_o7(_8,_419,_1177,_o5(_7,[_1890,_844]))])
-const _1892=_o5(_7,[_o4(_25,_875)])
-const _1893=_o5(_7,[_o7(_8,_1318,_1199,_o5(_7,[_o6(_8,_270,_1892)]))])
-const _1894=_o6(_8,_1074,_1892)
-const _1895=_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_1894,_844]))])
-const _1896=_o8(_599,_1173,_1133)
-const _1897=_o3(_3,"supermodQueueUsers")
-const _1898=_o5(_7,[_o6(_8,_1057,_731)])
-const _1899=_o3(_3,"reports")
-const _1900=_o6(_8,_1074,_1883)
-const _1901=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateReportDataInput"))))]
-const _1902=_o3(_3,"updateReport")
-const _1903=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateUserRateLimitDataInput"))))]
-const _1904=_o3(_3,"updateUserRateLimit")
-const _1905=_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_897)]))])
-const _1906=_o5(_7,[_o6(_8,_270,_725)])
-const _1907=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateUserRateLimitDataInput"))))]
-const _1908=_o3(_3,"createUserRateLimit")
-const _1909=_o4(_600,_o3(_3,"userLimit"))
-const _1910=_o4(_600,_o3(_3,"reviewQueueLimit"))
-const _1911=_o4(_600,_o3(_3,"postLimit"))
-const _1912=_o8(_599,_841,_1911)
-const _1913=_o3(_3,"openAppeals")
-const _1914=_o3(_3,"unreviewedTags")
-const _1915=[_1680,_1160]
-const _1916=_o3(_3,"addOrUpvoteTag")
-const _1917=[_602,_901]
-const _1918=_o5(_7,[_o7(_8,_1916,_1917,_420)])
-const _1919=_o3(_3,"extendedVote")
-const _1920=_o4(_600,_1919)
-const _1921=[_1141,_1346,_o12(_1038,_1920,_1378)]
-const _1922=_o3(_3,"performVoteTagRel")
-const _1923=[_1145,_1349,_o8(_599,_1919,_1920)]
-const _1924=_o6(_8,_1352,_603)
-const _1925=_o4(_600,_178)
-const _1926=_o12(_1038,_1925,_1042)
-const _1927=_o3(_3,"messageContent")
-const _1928=_o4(_600,_1927)
-const _1929=_o3(_3,"rejectContentAndRemoveUserFromQueue")
-const _1930=_o8(_599,_178,_1925)
-const _1931=_o4(_600,_928)
-const _1932=_o3(_3,"since")
-const _1933=_o4(_600,_1932)
-const _1934=_o13(_1040,_1363)
-const _1935=[_1170]
-const _1936=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_269,_20,_288]))])
-const _1937=_o3(_3,"addModeratorNote")
-const _1938=_o3(_3,"note")
-const _1939=_o4(_600,_1938)
-const _1940=_o6(_8,_1074,_404)
-const _1941=_o3(_3,"slugs")
-const _1942=_o4(_600,_1941)
-const _1943=_o5(_7,[_o4(_25,_879)])
-const _1944=_o5(_7,[_o6(_8,_1057,_404)])
-const _1945=_o5(_7,[_o7(_8,_161,_1056,_1944)])
-const _1946=_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_o6(_8,_1074,_1319),_844]))])
-const _1947=_o5(_7,[_o7(_8,_161,_1056,_1326)])
-const _1948=_o3(_3,"reorderSummaries")
-const _1949=_o4(_600,_509)
-const _1950=_o3(_3,"parentDocumentCollectionName")
-const _1951=_o4(_600,_1950)
-const _1952=_o3(_3,"summaryIds")
-const _1953=_o4(_600,_1952)
-const _1954=[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateMultiDocumentDataInput"))))]
-const _1955=_o3(_3,"updateMultiDocument")
-const _1956=_o5(_7,[_o6(_8,_270,_766)])
-const _1957=[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateMultiDocumentDataInput"))))]
-const _1958=_o3(_3,"createMultiDocument")
-const _1959=_o3(_3,"after")
-const _1960=_o4(_600,_1959)
-const _1961=_o5(_7,[_o6(_8,_270,_831)])
-const _1962=_o3(_3,"tagFlag")
-const _1963=_o3(_3,"mergeTags")
-const _1964=_o3(_3,"sourceTagId")
-const _1965=_o4(_600,_1964)
-const _1966=_o3(_3,"targetTagId")
-const _1967=_o4(_600,_1966)
-const _1968=_o3(_3,"transferSubtags")
-const _1969=_o4(_600,_1968)
-const _1970=_o3(_3,"redirectSource")
-const _1971=_o4(_600,_1970)
-const _1972=_o3(_3,"promoteLensToMain")
-const _1973=_o3(_3,"lensId")
-const _1974=_o4(_600,_1973)
-const _1975=_o4(_600,_880)
-const _1976=_o3(_3,"searchTagIds")
-const _1977=_o4(_600,_1976)
-const _1978=_o5(_7,[_o6(_8,_270,_o5(_7,[_776]))])
-const _1979=[_1499,_1102]
-const _1980=_o6(_8,_1074,_1314)
-const _1981=[_1499,_1102,_1461]
-const _1982=[_1499,_1102,_1322,_1461]
-const _1983=[_1119,_1357]
-const _1984=_o3(_3,"TagPreview")
-const _1985=[_1598,_689]
-const _1986=_o6(_8,_781,_766)
-const _1987=_o5(_7,[_o4(_25,_826)])
-const _1988=_o5(_7,[_o6(_8,_1057,_o5(_7,[_236]))])
-const _1989=[_o8(_599,_1049,_o14(_1050,[_o8(_1051,_1052,_1306)]))]
-const _1990=_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_575)]))])
-const _1991=_o3(_3,"createUltraFeedEvent")
-const _1992=_o3(_3,"updateUltraFeedEvent")
-const _1993=_o3(_3,"connectCrossposter")
-const _1994=_o12(_1038,_1753,_1041)
-const _1995=[_1994]
-const _1996=_o3(_3,"useEmailToken")
-const _1997=_o3(_3,"sendEventTriggeredDM")
-const _1998=_o3(_3,"AirtableLeaderboards")
-const _1999=_o3(_3,"login")
-const _2000=_o4(_600,_49)
-const _2001=_o12(_1038,_2000,_1041)
-const _2002=_o3(_3,"password")
-const _2003=_o4(_600,_2002)
-const _2004=_o12(_1038,_2003,_1041)
-const _2005=_o8(_599,_49,_2000)
-const _2006=_o8(_599,_2002,_2003)
-const _2007=_o3(_3,"signup")
-const _2008=_o3(_3,"subscribeToCurated")
-const _2009=_o4(_600,_2008)
-const _2010=_o3(_3,"reCaptchaToken")
-const _2011=_o4(_600,_2010)
-const _2012=_o4(_600,_981)
-const _2013=_o3(_3,"resetPassword")
-const _2014=_o3(_3,"args")
-const _2015=_o4(_600,_2014)
-const _2016=_o4(_600,_1132)
-const _2017=_o4(_600,_169)
-const _2018=_o3(_3,"UsersSearchForMerge")
-const _2019=_o3(_3,"MergeAccounts")
-const _2020=_o4(_600,_710)
-const _2021=_o3(_3,"targetUserId")
-const _2022=_o4(_600,_2021)
-const _2023=_o3(_3,"dryRun")
-const _2024=_o4(_600,_2023)
-const _2025=_o3(_3,"SoftDeleteUser")
-const _2026=_o5(_7,[_o7(_8,_1597,_1599,_1586)])
-const _2027=_o3(_3,"performVoteRevision")
-const _2028=_o3(_3,"performVoteTag")
-const _2029=_o3(_3,"performVoteMultiDocument")
-const _2030=_o3(_3,"performVoteMessage")
-const _2031=_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_641]))]))])
-const _2032=_o3(_3,"Lightcone2024FundraiserStripeAmounts")
-const _2033=_o3(_3,"Lightcone2025FundraiserAirtableAmounts")
-const _2034=[_o12(_1038,_1210,_o4(_5,_o3(_3,"MultiPostInput")))]
-const _2035=[_o12(_1038,_1210,_o4(_5,_o3(_3,"MultiCommentInput")))]
-const _2036=_o4(_600,_922)
-const _2037=_o12(_1038,_1210,_o4(_5,_o3(_3,"SinglePostInput")))
-const _2038=[_2037]
-const _2039=_o5(_7,[_10,_14,_330])
+const _382=_o4(_8,_o3(_3,"shortformFeedId"))
+const _383=_o4(_8,_o3(_3,"mapLocation"))
+const _384=_o4(_8,_o3(_3,"mapMarkerText"))
+const _385=_o4(_8,_o3(_3,"htmlMapMarkerText"))
+const _386=_o4(_8,_o3(_3,"postingDisabled"))
+const _387=_o4(_8,_o3(_3,"commentingOnOtherUsersDisabled"))
+const _388=_o4(_8,_o3(_3,"conversationsDisabled"))
+const _389=_o4(_8,_o3(_3,"nullifyVotes"))
+const _390=_o4(_8,_o3(_3,"deleteContent"))
+const _391=_o5(_7,[_o4(_25,_367)])
+const _392=_o6(_8,_o3(_3,"moderatorActions"),_391)
+const _393=_o4(_8,_o3(_3,"reviewGroup"))
+const _394=_o4(_8,_o3(_3,"voteReceivedCount"))
+const _395=_o4(_8,_o3(_3,"lastNotificationsCheck"))
+const _396=_o3(_3,"userRateLimits")
+const _397=_o5(_7,[_o4(_25,_369)])
+const _398=_o2(_2,_375,_47,_o5(_7,[_67,_52,_56,_111,_48,_377,_378,_o6(_8,_o3(_3,"mailgunValidation"),_o5(_7,[_377,_88,_o4(_8,_o3(_3,"validatedAt")),_o4(_8,_o3(_3,"httpStatus")),_379,_o4(_8,_o3(_3,"isValid")),_o4(_8,_o3(_3,"risk")),_o4(_8,_o3(_3,"reason")),_o4(_8,_o3(_3,"didYouMean")),_o4(_8,_o3(_3,"isDisposableAddress")),_o4(_8,_o3(_3,"isRoleAddress")),_381])),_58,_o4(_8,_o3(_3,"maxCommentCount")),_57,_o4(_8,_o3(_3,"maxPostCount")),_382,_94,_o4(_8,_o3(_3,"smallUpvoteCount")),_o4(_8,_o3(_3,"bigUpvoteCount")),_o4(_8,_o3(_3,"smallDownvoteCount")),_o4(_8,_o3(_3,"bigDownvoteCount")),_141,_61,_o4(_8,_o3(_3,"reviewedAt")),_o4(_8,_o3(_3,"signUpReCaptchaRating")),_383,_384,_385,_148,_o4(_8,_o3(_3,"sunshineNotes")),_o4(_8,_o3(_3,"sunshineFlagged")),_386,_142,_387,_388,_o4(_8,_o3(_3,"votingDisabled")),_o4(_8,_o3(_3,"snoozedUntilContentCount")),_389,_390,_392,_393,_o4(_8,_o3(_3,"pendingPostCount")),_o4(_8,_o3(_3,"pendingCommentCount")),_o4(_8,_o3(_3,"oldestPendingContentAt")),_o4(_8,_o3(_3,"usersContactedBeforeReview")),_394,_o4(_8,_o3(_3,"smallUpvoteReceivedCount")),_o4(_8,_o3(_3,"bigUpvoteReceivedCount")),_o4(_8,_o3(_3,"smallDownvoteReceivedCount")),_o4(_8,_o3(_3,"bigDownvoteReceivedCount")),_o4(_8,_o3(_3,"recentKarmaInfo")),_395,_o4(_8,_o3(_3,"lastRemovedFromReviewQueueAt")),_o4(_8,_o3(_3,"rejectedContentCount")),_o6(_8,_396,_397)]))
+const _399=_o3(_3,"TeamInboxConversation")
+const _400=_o4(_25,_375)
+const _401=_o5(_7,[_400])
+const _402=_o2(_2,_399,_351,_o5(_7,[_365,_o4(_8,_o3(_3,"awaitingModeratorReply")),_o4(_8,_o3(_3,"moderatorReplyWaitingSince")),_o6(_8,_o3(_3,"nonStaffParticipants"),_401)]))
+const _403=_o3(_3,"RejectionAppealsUserInfo")
+const _404=_o4(_5,_o3(_3,"RejectionAppeal"))
+const _405=_o3(_3,"commentId")
+const _406=_o4(_8,_405)
+const _407=_o2(_2,_403,_404,_o5(_7,[_10,_48,_158,_406,_358,_88]))
+const _408=_o3(_3,"AutomatedContentEvaluationsFragment")
+const _409=_o4(_8,_o3(_3,"pangramApiVersion"))
+const _410=_o4(_8,_o3(_3,"pangramScore"))
+const _411=_o4(_8,_o3(_3,"pangramMaxScore"))
+const _412=_o4(_8,_o3(_3,"pangramPrediction"))
+const _413=_o3(_3,"pangramWindowScores")
+const _414=_o3(_3,"text")
+const _415=_o4(_8,_414)
+const _416=_o4(_8,_o3(_3,"startIndex"))
+const _417=_o4(_8,_o3(_3,"endIndex"))
+const _418=_o3(_3,"label")
+const _419=_o4(_8,_418)
+const _420=_o2(_2,_408,_o4(_5,_o3(_3,"AutomatedContentEvaluation")),_o5(_7,[_10,_96,_o6(_8,_o3(_3,"sentenceScores"),_o5(_7,[_o4(_8,_o3(_3,"sentence")),_96])),_o4(_8,_o3(_3,"aiChoice")),_o4(_8,_o3(_3,"aiReasoning")),_o4(_8,_o3(_3,"aiCoT")),_409,_410,_o4(_8,_o3(_3,"pangramFractionAi")),_o4(_8,_o3(_3,"pangramFractionAiAssisted")),_o4(_8,_o3(_3,"pangramFractionHuman")),_411,_412,_o6(_8,_413,_o5(_7,[_415,_96,_416,_417,_419,_o4(_8,_o3(_3,"confidence")),_71]))]))
+const _421=_o3(_3,"TagRelBasicInfo")
+const _422=_o4(_5,_o3(_3,"TagRel"))
+const _423=_o2(_2,_421,_422,_o5(_7,[_10,_96,_27,_95,_124,_94,_160,_158,_o4(_8,_o3(_3,"autoApplied"))]))
+const _424=_o3(_3,"TagPreviewFragment")
+const _425=_o3(_3,"parentTag")
+const _426=_o6(_8,_425,_166)
+const _427=_o3(_3,"subTags")
+const _428=_o6(_8,_427,_166)
+const _429=_o3(_3,"description")
+const _430=_o5(_7,[_10,_70])
+const _431=_o4(_8,_o3(_3,"canVoteOnRels"))
+const _432=_o4(_8,_o3(_3,"authorOnly"))
+const _433=_o2(_2,_424,_146,_o5(_7,[_165,_99,_426,_428,_o6(_8,_429,_430),_431,_432,_151]))
+const _434=_o3(_3,"TagRelMinimumFragment")
+const _435=_o4(_25,_421)
+const _436=_o5(_7,[_o4(_25,_424)])
+const _437=_o6(_8,_161,_436)
+const _438=_o4(_8,_o3(_3,"currentUserCanVote"))
+const _439=_o2(_2,_434,_422,_o5(_7,[_435,_437,_152,_153,_438]))
+const _440=_o3(_3,"SunshinePostsList")
+const _441=_o4(_8,_o3(_3,"autoFrontpage"))
+const _442=_o5(_7,[_o4(_25,_408)])
+const _443=_o6(_8,_o3(_3,"automatedContentEvaluations"),_442)
+const _444=_o3(_3,"moderationGuidelines")
+const _445=_o5(_7,[_10,_170])
+const _446=_o6(_8,_444,_445)
+const _447=_o3(_3,"biography")
+const _448=_o6(_8,_447,_238)
+const _449=_o3(_3,"tagRels")
+const _450=_o5(_7,[_o4(_25,_434)])
+const _451=_o2(_2,_440,_6,_o5(_7,[_190,_152,_153,_176,_193,_179,_441,_o6(_8,_36,_o5(_7,[_10,_170,_70,_71,_192])),_443,_446,_o6(_8,_30,_o5(_7,[_67,_448,_51,_126,_137,_139,_446,_148,_392])),_o6(_8,_o3(_3,"frontpageClassification"),_o5(_7,[_o4(_8,_o3(_3,"isFrontpage")),_o4(_8,_o3(_3,"probability"))])),_o6(_8,_449,_450)]))
+const _452=_o3(_3,"SunshineCommentsList")
+const _453=_o2(_2,_452,_156,_o5(_7,[_216,_443]))
+const _454=_o3(_3,"RejectionAppealsModerationInfo")
+const _455=_o4(_25,_403)
+const _456=_o4(_8,_o3(_3,"explanation"))
+const _457=_o4(_8,_o3(_3,"reasonIds"))
+const _458=_o5(_7,[_o4(_25,_440)])
+const _459=_o5(_7,[_o4(_25,_452)])
+const _460=_o3(_3,"conversation")
+const _461=_o4(_25,_399)
+const _462=_o5(_7,[_461])
+const _463=_o2(_2,_454,_404,_o5(_7,[_455,_456,_457,_o6(_8,_206,_458),_o6(_8,_215,_459),_o6(_8,_460,_462)]))
+const _464=_o3(_3,"DoneTeamInboxConversation")
+const _465=_o5(_7,[_o4(_25,_454)])
+const _466=_o2(_2,_464,_351,_o5(_7,[_461,_o6(_8,_o3(_3,"rejectionAppeal"),_465)]))
+const _467=_o3(_3,"ElicitQuestionFragment")
+const _468=_o4(_8,_o3(_3,"notes"))
+const _469=_o4(_8,_o3(_3,"resolution"))
+const _470=_o4(_8,_o3(_3,"resolvesBy"))
+const _471=_o2(_2,_467,_o4(_5,_o3(_3,"ElicitQuestion")),_o5(_7,[_10,_14,_468,_469,_470]))
+const _472=_o3(_3,"FieldChangeFragment")
+const _473=_o3(_3,"fieldName")
+const _474=_o4(_8,_473)
+const _475=_o2(_2,_472,_o4(_5,_o3(_3,"FieldChange")),_o5(_7,[_10,_48,_20,_o4(_8,_o3(_3,"changeGroup")),_287,_474,_o4(_8,_o3(_3,"oldValue")),_o4(_8,_o3(_3,"newValue"))]))
+const _476=_o3(_3,"JargonTerms")
+const _477=_o4(_5,_o3(_3,"JargonTerm"))
+const _478=_o4(_8,_o3(_3,"term"))
+const _479=_o4(_8,_o3(_3,"humansAndOrAIEdited"))
+const _480=_o3(_3,"approved")
+const _481=_o4(_8,_480)
+const _482=_o4(_8,_o3(_3,"altTerms"))
+const _483=_o2(_2,_476,_477,_o5(_7,[_10,_158,_478,_279,_479,_481,_55,_482]))
+const _484=_o3(_3,"LlmConversationsFragment")
+const _485=_o4(_5,_o3(_3,"LlmConversation"))
+const _486=_o2(_2,_484,_485,_o5(_7,[_10,_20,_14,_48,_o4(_8,_o3(_3,"lastUpdatedAt")),_55]))
+const _487=_o3(_3,"LlmConversationsViewingPageFragment")
+const _488=_o4(_25,_484)
+const _489=_o2(_2,_487,_485,_o5(_7,[_488,_o4(_8,_o3(_3,"totalCharacterCount")),_69]))
+const _490=_o3(_3,"LlmMessagesFragment")
+const _491=_o4(_8,_o3(_3,"content"))
+const _492=_o2(_2,_490,_o4(_5,_o3(_3,"LlmMessage")),_o5(_7,[_10,_20,_358,_o4(_8,_o3(_3,"role")),_491,_48]))
+const _493=_o3(_3,"LlmConversationsWithMessagesFragment")
+const _494=_o3(_3,"messages")
+const _495=_o2(_2,_493,_485,_o5(_7,[_488,_o6(_8,_494,_o5(_7,[_o4(_25,_490)]))]))
+const _496=_o3(_3,"LlmRunTranscriptEntryFragment")
+const _497=_o4(_8,_o3(_3,"toolName"))
+const _498="query"
+const _499=_o3(_3,_498)
+const _500=_o2(_2,_496,_o4(_5,_o3(_3,"LlmRunTranscriptEntry")),_o5(_7,[_10,_269,_415,_o4(_8,_o3(_3,"toolCallId")),_497,_o4(_8,_499),_87,_14]))
+const _501=_o3(_3,"LlmRunPageFragment")
+const _502=_o4(_8,_o3(_3,"modelName"))
+const _503=_o4(_8,_o3(_3,"systemPrompt"))
+const _504=_o3(_3,"response")
+const _505=_o2(_2,_501,_o4(_5,_o3(_3,"LlmRun")),_o5(_7,[_10,_48,_88,_502,_348,_o4(_8,_o3(_3,"triggerCommentId")),_o4(_8,_o3(_3,"replyCommentId")),_503,_o4(_8,_o3(_3,"contextMessage")),_o6(_8,_o3(_3,"transcriptEntries"),_o5(_7,[_o4(_25,_496)])),_o4(_8,_504),_379]))
+const _506=_o3(_3,"localGroupsBase")
+const _507=_o4(_5,_o3(_3,"Localgroup"))
+const _508=_o4(_8,_o3(_3,"isOnline"))
+const _509=_o4(_8,_o3(_3,"mongoLocation"))
+const _510=_o2(_2,_506,_507,_o5(_7,[_10,_48,_132,_o6(_8,_o3(_3,"organizers"),_68),_o4(_8,_o3(_3,"lastActivity")),_131,_o4(_8,_o3(_3,"nameInAnotherLanguage")),_508,_101,_102,_509,_115,_o4(_8,_o3(_3,"categories")),_112,_109,_o4(_8,_o3(_3,"facebookPageLink")),_110,_o4(_8,_o3(_3,"slackLink")),_111,_241,_o4(_8,_o3(_3,"inactive")),_55]))
+const _511=_o3(_3,"localGroupsHomeFragment")
+const _512=_o4(_25,_506)
+const _513=_o2(_2,_511,_507,_o5(_7,[_512,_239]))
+const _514=_o3(_3,"localGroupsEdit")
+const _515=_o2(_2,_514,_507,_o5(_7,[_512,_279]))
+const _516=_o3(_3,"localGroupsIsOnline")
+const _517=_o2(_2,_516,_507,_o5(_7,[_10,_131,_508]))
+const _518=_o3(_3,"newEventFragment")
+const _519=_o4(_5,_o3(_3,"LWEvent"))
+const _520=_o4(_8,_o3(_3,"important"))
+const _521=_o4(_8,_o3(_3,"properties"))
+const _522=_o4(_8,_o3(_3,"intercom"))
+const _523=_o2(_2,_518,_519,_o5(_7,[_10,_48,_20,_131,_520,_521,_522]))
+const _524=_o3(_3,"lastEventFragment")
+const _525=_o2(_2,_524,_519,_o5(_7,[_10,_48,_287,_20,_131,_520,_521,_522]))
+const _526=_o3(_3,"emailHistoryFragment")
+const _527=_o2(_2,_526,_519,_o5(_7,[_10,_48,_20,_131,_521]))
+const _528=_o3(_3,"WithVoteMessage")
+const _529=_o5(_7,[_326,_10,_96,_27,_95,_124,_94,_152,_153])
+const _530=_o2(_2,_528,_356,_529)
+const _531=_o3(_3,"ModerationTemplateFragment")
+const _532=_o4(_8,_o3(_3,"order"))
+const _533=_o2(_2,_531,_o4(_5,_o3(_3,"ModerationTemplate")),_o5(_7,[_10,_131,_225,_532,_o4(_8,_o3(_3,"groupLabel")),_55,_279]))
+const _534=_o3(_3,"MultiDocumentMinimumInfo")
+const _535=_o4(_5,_o3(_3,"MultiDocument"))
+const _536=_o3(_3,"parentDocumentId")
+const _537=_o4(_8,_o3(_3,"oldSlugs"))
+const _538=_o4(_8,_o3(_3,"tabTitle"))
+const _539=_o4(_8,_o3(_3,"tabSubtitle"))
+const _540=_o4(_8,_o3(_3,"legacyData"))
+const _541=_o2(_2,_534,_535,_o5(_7,[_10,_o4(_8,_536),_225,_474,_20,_12,_537,_14,_538,_539,_o4(_8,_o3(_3,"preview")),_o4(_8,_o3(_3,"index")),_55,_48,_540,_27,_95,_96,_124,_125,_94,_152,_153]))
+const _542=_o3(_3,"WithVoteMultiDocument")
+const _543=_o4(_25,_534)
+const _544=_o5(_7,[_543])
+const _545=_o2(_2,_542,_535,_544)
+const _546=_o3(_3,"NarrationRecordingAlignmentFragment")
+const _547=_o4(_8,_o3(_3,"timingsUrl"))
+const _548=_o2(_2,_546,_o4(_5,_o3(_3,"NarrationRecordingAlignment")),_o5(_7,[_10,_547]))
+const _549=_o3(_3,"NarrationScriptFragment")
+const _550=_o2(_2,_549,_o4(_5,_o3(_3,"NarrationScript")),_o5(_7,[_10,_o4(_8,_o3(_3,"scriptUrl")),_o6(_8,_o3(_3,"segments"),_o5(_7,[_10,_o4(_8,_o3(_3,"segmentIndex")),_o4(_8,_o3(_3,"startBlockIndex")),_o4(_8,_o3(_3,"endBlockIndex")),_o4(_8,_o3(_3,"characterCount"))]))]))
+const _551=_o3(_3,"NarrationSegmentAudioFragment")
+const _552=_o3(_3,"narrationSegmentId")
+const _553=_o4(_8,_o3(_3,"audioUrl"))
+const _554=_o4(_8,_o3(_3,"durationMs"))
+const _555=_o2(_2,_551,_o4(_5,_o3(_3,"NarrationSegmentAudio")),_o5(_7,[_10,_o4(_8,_552),_553,_547,_554]))
+const _556=_o3(_3,"NotificationsList")
+const _557=_o4(_8,_o3(_3,"documentType"))
+const _558=_o4(_8,_o3(_3,"link"))
+const _559=_o3(_3,"message")
+const _560=_o4(_8,_559)
+const _561=_o2(_2,_556,_o4(_5,_o3(_3,"Notification")),_o5(_7,[_10,_287,_557,_55,_20,_48,_558,_560,_269,_o4(_8,_o3(_3,"viewed")),_o4(_8,_o3(_3,"extraData"))]))
+const _562=_o3(_3,"PetrovDayActionInfo")
+const _563=_o2(_2,_562,_o4(_5,_o3(_3,"PetrovDayAction")),_o5(_7,[_10,_48,_20,_o4(_8,_o3(_3,"actionType")),_271]))
+const _564=_o3(_3,"PodcastEpisodeCreateFragment")
+const _565=_o4(_5,_o3(_3,"PodcastEpisode"))
+const _566=_o4(_8,_o3(_3,"schemaVersion"))
+const _567=_o4(_8,_o3(_3,"podcastId"))
+const _568=_o2(_2,_564,_565,_o5(_7,[_10,_566,_48,_540,_567,_14,_196,_197]))
+const _569=_o3(_3,"PodcastEpisodeFull")
+const _570=_o2(_2,_569,_565,_o5(_7,[_10,_567,_14,_196,_197]))
+const _571=_o3(_3,"PodcastSelect")
+const _572=_o2(_2,_571,_o4(_5,_o3(_3,"Podcast")),_232)
+const _573=_o3(_3,"SplashArtCoordinates")
+const _574=_o4(_5,_o3(_3,"SplashArtCoordinate"))
+const _575=_o3(_3,"reviewWinnerArtId")
+const _576=_o2(_2,_573,_574,_o5(_7,[_10,_o4(_8,_575),_o4(_8,_o3(_3,"leftXPct")),_o4(_8,_o3(_3,"leftYPct")),_o4(_8,_o3(_3,"leftHeightPct")),_o4(_8,_o3(_3,"leftWidthPct")),_o4(_8,_o3(_3,"leftFlipped")),_o4(_8,_o3(_3,"middleXPct")),_o4(_8,_o3(_3,"middleYPct")),_o4(_8,_o3(_3,"middleHeightPct")),_o4(_8,_o3(_3,"middleWidthPct")),_o4(_8,_o3(_3,"middleFlipped")),_o4(_8,_o3(_3,"rightXPct")),_o4(_8,_o3(_3,"rightYPct")),_o4(_8,_o3(_3,"rightHeightPct")),_o4(_8,_o3(_3,"rightWidthPct")),_o4(_8,_o3(_3,"rightFlipped"))]))
+const _577=_o3(_3,"SplashArtCoordinatesEdit")
+const _578=_o4(_25,_573)
+const _579=_o2(_2,_577,_574,_o5(_7,[_578,_48]))
+const _580=_o3(_3,"ReviewWinnerTopPostsPage")
+const _581=_o4(_5,_o3(_3,"ReviewWinner"))
+const _582=_o4(_8,_o3(_3,"category"))
+const _583=_o4(_8,_o3(_3,"reviewYear"))
+const _584=_o4(_8,_o3(_3,"reviewRanking"))
+const _585=_o3(_3,"reviewWinnerArt")
+const _586=_o4(_8,_o3(_3,"splashArtImageUrl"))
+const _587=_o5(_7,[_o4(_25,_577)])
+const _588=_o6(_8,_o3(_3,"activeSplashArtCoordinates"),_587)
+const _589=_o2(_2,_580,_581,_o5(_7,[_10,_582,_242,_583,_584,_o6(_8,_585,_o5(_7,[_586,_588]))]))
+const _590=_o3(_3,"PostsTopItemInfo")
+const _591=_o3(_3,"reviewWinner")
+const _592=_o6(_8,_591,_o5(_7,[_o4(_25,_580)]))
+const _593=_o2(_2,_590,_6,_o5(_7,[_26,_99,_33,_592]))
+const _594=_o3(_3,"PostsListWithVotesAndSequence")
+const _595=_o3(_3,"canonicalSequence")
+const _596=_o5(_7,[_257])
+const _597=_o2(_2,_594,_6,_o5(_7,[_207,_o6(_8,_595,_596)]))
+const _598=_o3(_3,"RSSFeedMinimumInfo")
+const _599=_o4(_5,_o3(_3,"RSSFeed"))
+const _600=_o4(_8,_o3(_3,"ownedByUser"))
+const _601=_o4(_8,_o3(_3,"displayFullContent"))
+const _602=_o4(_8,_o3(_3,"nickname"))
+const _603=_o4(_8,_o3(_3,"importAsDraft"))
+const _604=_o2(_2,_598,_599,_o5(_7,[_10,_20,_69,_48,_600,_601,_602,_87,_603]))
+const _605=_o3(_3,"PostsDetails")
+const _606=_o4(_8,_o3(_3,"canonicalSource"))
+const _607=_o4(_8,_o3(_3,"noIndex"))
+const _608=_o6(_8,_42,_o5(_7,[_10,_415,_43]))
+const _609=_o5(_7,[_o4(_25,_598)])
+const _610=_o4(_8,_o3(_3,"sourcePostId"))
+const _611=_o2(_2,_605,_6,_o5(_7,[_190,_606,_607,_o4(_8,_o3(_3,"viewCount")),_o6(_8,_187,_436),_608,_92,_o4(_8,_o3(_3,"commentSortOrder")),_o4(_8,_o3(_3,"sideCommentVisibility")),_o4(_8,_o3(_3,"collectionTitle")),_o4(_8,_o3(_3,"canonicalPrevPostSlug")),_o4(_8,_o3(_3,"canonicalNextPostSlug")),_o4(_8,_o3(_3,"canonicalSequenceId")),_o4(_8,_o3(_3,"canonicalBookId")),_o6(_8,_595,_232),_o6(_8,_o3(_3,"canonicalBook"),_232),_233,_137,_126,_152,_153,_176,_o4(_8,_o3(_3,"feedLink")),_o6(_8,_o3(_3,"feed"),_609),_o6(_8,_o3(_3,"sourcePostRelations"),_o5(_7,[_10,_610,_o6(_8,_o3(_3,"sourcePost"),_208),_532])),_o6(_8,_o3(_3,"targetPostRelations"),_o5(_7,[_10,_610,_o4(_8,_o3(_3,"targetPostId")),_o6(_8,_o3(_3,"targetPost"),_208),_532])),_o4(_8,_o3(_3,"rsvps")),_o4(_8,_o3(_3,"activateRSVPs")),_193]))
+const _612=_o3(_3,"UltraFeedPostFragment")
+const _613=_o4(_25,_605)
+const _614=_o2(_2,_612,_6,_o5(_7,[_613,_207,_o6(_8,_36,_o5(_7,[_10,_170,_70,_71,_37,_192])),_441,_134]))
+const _615=_o3(_3,"PostsReviewVotingList")
+const _616=_o3(_3,"qualitativeScore")
+const _617=_o4(_8,_616)
+const _618=_o4(_8,_o3(_3,"quadraticScore"))
+const _619=_o5(_7,[_10,_617,_618])
+const _620=_o2(_2,_615,_6,_o5(_7,[_207,_o4(_8,_o3(_3,"reviewVoteScoreAllKarma")),_o4(_8,_o3(_3,"reviewVotesAllKarma")),_o4(_8,_o3(_3,"reviewVoteScoreHighKarma")),_o4(_8,_o3(_3,"reviewVotesHighKarma")),_o4(_8,_o3(_3,"reviewVoteScoreAF")),_o4(_8,_o3(_3,"reviewVotesAF")),_o6(_8,_o3(_3,"currentUserReviewVote"),_619)]))
+const _621=_o3(_3,"PostsModerationGuidelines")
+const _622=_o2(_2,_621,_6,_o5(_7,[_26,_89,_o6(_8,_30,_o5(_7,[_10,_31,_126])),_126,_o6(_8,_444,_o5(_7,[_10,_170,_272]))]))
+const _623=_o3(_3,"MarkdownPostsList")
+const _624=_o2(_2,_623,_6,_o5(_7,[_190,_o6(_8,_36,_o5(_7,[_10,_o4(_8,_o3(_3,"agentMarkdownExcerpt"))])),_176,_193]))
+const _625=_o3(_3,"CurationNoticesFragment")
+const _626=_o2(_2,_625,_o4(_5,_o3(_3,"CurationNotice")),_o5(_7,[_10,_48,_20,_69,_406,_o6(_8,_215,_186),_158,_309,_55,_279]))
+const _627=_o3(_3,"SunshineCurationPostsList")
+const _628=_o3(_3,"curationNotices")
+const _629=_o5(_7,[_o4(_25,_625)])
+const _630=_o2(_2,_627,_6,_o5(_7,[_201,_o6(_8,_628,_629)]))
+const _631=_o3(_3,"SunshineCurationPostsListItem")
+const _632=_o2(_2,_631,_6,_o5(_7,[_10,_14,_28,_27,_118,_33,_o6(_8,_628,_o5(_7,[_10,_33]))]))
+const _633=_o3(_3,"WithVoteTagRel")
+const _634=_o2(_2,_633,_422,_529)
+const _635=_o3(_3,"tagRel")
+const _636="Argument"
+const _637="Variable"
+const _638=_o4(_637,_159)
+const _639=_o8(_636,_159,_638)
+const _640=_o5(_7,[_o4(_25,_633)])
+const _641=_o7(_8,_635,[_639],_640)
+const _642=_o3(_3,"PostsListTagWithVotes")
+const _643=_o2(_2,_642,_6,_o5(_7,[_207,_641]))
+const _644=_o3(_3,"PostsExpandedHighlight")
+const _645=_o2(_2,_644,_6,_o5(_7,[_10,_o6(_8,_36,_o5(_7,[_10,_170,_71]))]))
+const _646=_o3(_3,"PostsPlaintextDescription")
+const _647=_o5(_7,[_10,_37])
+const _648=_o2(_2,_646,_6,_o5(_7,[_10,_o6(_8,_36,_647)]))
+const _649=_o3(_3,"RevisionMetadata")
+const _650=_o2(_2,_649,_229,_o5(_7,[_10,_192,_267,_268,_20,_96,_27,_95,_94,_152,_153]))
+const _651=_o3(_3,"PostsRevision")
+const _652=_o4(_637,_191)
+const _653=_o8(_636,_191,_652)
+const _654=[_653]
+const _655=_o3(_3,"revisions")
+const _656=_o4(_25,_649)
+const _657=_o6(_8,_655,_o5(_7,[_656]))
+const _658=_o2(_2,_651,_6,_o5(_7,[_613,_192,_o7(_8,_36,_654,_238),_657]))
+const _659=_o3(_3,"PostSequenceNavigation")
+const _660=_o3(_3,"sequence")
+const _661=_o4(_637,_250)
+const _662=_o8(_636,_250,_661)
+const _663=[_662]
+const _664=_o3(_3,"prevOrNext")
+const _665="StringValue"
+const _666=_o5(_7,[_10])
+const _667=_o3(_3,"nextPost")
+const _668=_o2(_2,_659,_6,_o5(_7,[_o7(_8,_660,_663,_596),_o7(_8,_o3(_3,"prevPost"),_663,_o5(_7,[_207,_o7(_8,_660,[_662,_o8(_636,_664,_o9(_665,"prev",false))],_666)])),_o7(_8,_667,_663,_o5(_7,[_207,_o7(_8,_660,[_662,_o8(_636,_664,_o9(_665,"next",false))],_666)]))]))
+const _669=_o3(_3,"ReviewWinnerArtImages")
+const _670=_o2(_2,_669,_o4(_5,_o3(_3,"ReviewWinnerArt")),_o5(_7,[_10,_48,_158,_o4(_8,_o3(_3,"splashArtImagePrompt")),_586,_o4(_8,_o3(_3,"midjourneyJobId")),_o4(_8,_o3(_3,"midjourneyImageIndex")),_o4(_8,_o3(_3,"upscaledImageUrl")),_588]))
+const _671=_o3(_3,"ReviewWinnerAll")
+const _672=_o5(_7,[_o4(_25,_669)])
+const _673=_o4(_8,_o3(_3,"competitorCount"))
+const _674=_o2(_2,_671,_581,_o5(_7,[_10,_582,_242,_158,_583,_584,_o6(_8,_585,_672),_673]))
+const _675=_o3(_3,"NarrationRecordingFragment")
+const _676=_o2(_2,_675,_o4(_5,_o3(_3,"NarrationRecording")),_o5(_7,[_10,_553,_554]))
+const _677=_o3(_3,"PostNarrationRecording")
+const _678=_o2(_2,_677,_6,_o5(_7,[_o6(_8,_o3(_3,"narrationRecording"),_o5(_7,[_o4(_25,_675)]))]))
+const _679=_o3(_3,"JargonTermsPost")
+const _680=_o2(_2,_679,_477,_o5(_7,[_10,_478,_479,_481,_55,_482,_239]))
+const _681=_o3(_3,"PostsWithNavigationAndRevision")
+const _682=_o4(_25,_651)
+const _683=_o4(_25,_659)
+const _684=_o6(_8,_591,_o5(_7,[_o4(_25,_671)]))
+const _685=_o4(_25,_677)
+const _686=_o6(_8,_o3(_3,"glossary"),_o5(_7,[_o4(_25,_679)]))
+const _687=_o2(_2,_681,_6,_o5(_7,[_682,_683,_o6(_8,_183,_238),_o10(_8,_o3(_3,"tableOfContentsRevision"),_654),_684,_202,_685,_686]))
+const _688=_o3(_3,"PostsPage")
+const _689=_o4(_8,_o3(_3,"sideComments"))
+const _690=_o4(_8,_o3(_3,"myEditorAccess"))
+const _691=_o2(_2,_688,_6,_o5(_7,[_613,_192,_239,_689,_690]))
+const _692=_o3(_3,"PostsWithNavigation")
+const _693=_o4(_25,_688)
+const _694=_o3(_3,"tableOfContents")
+const _695=_o4(_8,_694)
+const _696=_o2(_2,_692,_6,_o5(_7,[_693,_683,_695,_684,_202,_685,_686]))
+const _697=_o3(_3,"PostsEdit")
+const _698=_o6(_8,_444,_278)
+const _699=_o4(_8,_o3(_3,"imageId"))
+const _700=_o2(_2,_697,_6,_o5(_7,[_613,_689,_690,_192,_21,_o4(_8,_o3(_3,"readTimeMinutesOverride")),_193,_o4(_8,_o3(_3,"hideFromRecentDiscussions")),_o4(_8,_o3(_3,"hideFromPopularComments")),_698,_o6(_8,_183,_278),_695,_o4(_8,_o3(_3,"subforumTagId")),_o4(_8,_o3(_3,"socialPreviewImageId")),_o6(_8,_o3(_3,"socialPreview"),_o5(_7,[_699,_415])),_o6(_8,_42,_o5(_7,[_10,_699,_415])),_o6(_8,_30,_o5(_7,[_67,_126,_137,_139])),_o6(_8,_o3(_3,"usersSharedWith"),_68),_143,_o4(_8,_o3(_3,"generateDraftJargon"))]))
+const _701=_o3(_3,"PostsEditQueryFragment")
+const _702=_o4(_25,_697)
+const _703=_o7(_8,_36,_654,_278)
+const _704=_o2(_2,_701,_6,_o5(_7,[_702,_703]))
+const _705=_o3(_3,"PostsEditMutationFragment")
+const _706=_o2(_2,_705,_6,_o5(_7,[_702,_279]))
+const _707=_o3(_3,"PostsRevisionsList")
+const _708=_o2(_2,_707,_6,_o5(_7,[_10,_657]))
+const _709=_o3(_3,"PostsRecentDiscussion")
+const _710=_o3(_3,"recentComments")
+const _711=_o3(_3,"commentsLimit")
+const _712=_o4(_637,_711)
+const _713=_o3(_3,"maxAgeHours")
+const _714=_o4(_637,_713)
+const _715=_o8(_636,_713,_714)
+const _716=_o4(_637,_17)
+const _717=_o8(_636,_17,_716)
+const _718=[_o8(_636,_711,_712),_715,_717]
+const _719=_o2(_2,_709,_6,_o5(_7,[_207,_o7(_8,_710,_718,_186)]))
+const _720=_o3(_3,"CommentsListWithTopLevelComment")
+const _721=_o3(_3,"topLevelComment")
+const _722=_o2(_2,_720,_156,_o5(_7,[_185,_o6(_8,_721,_186)]))
+const _723=_o3(_3,"ShortformRecentDiscussion")
+const _724=_o5(_7,[_o4(_25,_720)])
+const _725=_o2(_2,_723,_6,_o5(_7,[_207,_o7(_8,_710,_718,_724)]))
+const _726=_o3(_3,"WithVotePost")
+const _727=_o2(_2,_726,_6,_327)
+const _728=_o3(_3,"HighlightWithHash")
+const _729=_o3(_3,"hash")
+const _730=_o4(_637,_729)
+const _731=_o8(_636,_729,_730)
+const _732=_o5(_7,[_10,_o10(_8,_o3(_3,"htmlHighlightStartingAtHash"),[_731])])
+const _733=_o2(_2,_728,_6,_o5(_7,[_10,_o6(_8,_36,_732)]))
+const _734=_o3(_3,"PostWithDialogueMessage")
+const _735=_o3(_3,"dialogueMessageId")
+const _736=_o4(_637,_735)
+const _737=_o2(_2,_734,_6,_o5(_7,[_10,_o10(_8,_o3(_3,"dialogueMessageContents"),[_o8(_636,_735,_736)])]))
+const _738=_o3(_3,"RevisionHTML")
+const _739=_o2(_2,_738,_229,_445)
+const _740=_o3(_3,"SuggestAlignmentPost")
+const _741=_o2(_2,_740,_6,_o5(_7,[_201,_340]))
+const _742=_o3(_3,"AiDigestEmailPost")
+const _743=_o2(_2,_742,_6,_o5(_7,[_10,_12,_14,_28,_33,_35,_44,_o6(_8,_36,_o5(_7,[_37,_71]))]))
+const _744=_o3(_3,"UnclaimedReportsList")
+const _745=_o5(_7,[_201])
+const _746=_o6(_8,_206,_745)
+const _747=_o4(_8,_o3(_3,"closedAt"))
+const _748=_o4(_8,_o3(_3,"claimedUserId"))
+const _749=_o4(_8,_429)
+const _750=_o4(_8,_o3(_3,"markedAsSpam"))
+const _751=_o2(_2,_744,_o4(_5,_o3(_3,"Report")),_o5(_7,[_10,_20,_69,_406,_o6(_8,_215,_o5(_7,[_185,_309,_212])),_158,_746,_o6(_8,_o3(_3,"reportedUser"),_401),_747,_48,_748,_o6(_8,_o3(_3,"claimedUser"),_o5(_7,[_10,_31,_50,_12])),_558,_749,_o4(_8,_o3(_3,"reportedAsSpam")),_750]))
+const _752=_o3(_3,"reviewVoteFragment")
+const _753=_o4(_5,_o3(_3,"ReviewVote"))
+const _754=_o3(_3,"year")
+const _755=_o4(_8,_754)
+const _756=_o3(_3,"dummy")
+const _757=_o2(_2,_752,_753,_o5(_7,[_10,_48,_20,_158,_617,_618,_o4(_8,_215),_755,_o4(_8,_756),_o4(_8,_o3(_3,"reactions"))]))
+const _758=_o3(_3,"reviewAdminDashboard")
+const _759=_o2(_2,_758,_753,_o5(_7,[_10,_48,_20,_o6(_8,_30,_o5(_7,[_10,_31,_52]))]))
+const _760=_o3(_3,"ReviewWinnerAnnouncement")
+const _761=_o2(_2,_760,_581,_o5(_7,[_10,_582,_242,_583,_584,_673,_158,_o6(_8,_206,_o5(_7,[_10,_14,_12]))]))
+const _762=_o3(_3,"RevisionMetadataWithChangeMetrics")
+const _763=_o4(_8,_o3(_3,"changeMetrics"))
+const _764=_o2(_2,_762,_229,_o5(_7,[_656,_763,_69]))
+const _765=_o3(_3,"RevisionHistoryEntry")
+const _766=_o2(_2,_765,_229,_o5(_7,[_656,_287,_225,_763,_540,_o4(_8,_o3(_3,"skipAttributions")),_69]))
+const _767=_o3(_3,"RevisionHistorySummaryEdit")
+const _768=_o4(_25,_765)
+const _769=_o2(_2,_767,_229,_o5(_7,[_768,_o6(_8,_o3(_3,"summary"),_o5(_7,[_543,_o6(_8,_425,_o5(_7,[_10,_131])),_o6(_8,_o3(_3,"parentLens"),_o5(_7,[_10,_14,_538,_539]))]))]))
+const _770=_o3(_3,"TagDetailsFragment")
+const _771=_o2(_2,_770,_146,_o5(_7,[_165,_248,_537,_99,_o4(_8,_o3(_3,"defaultOrder")),_61,_o4(_8,_o3(_3,"wikiGrade")),_o4(_8,_o3(_3,"subforumModeratorIds")),_o6(_8,_o3(_3,"subforumModerators"),_68),_446,_241,_o4(_8,_o3(_3,"squareImageId")),_o4(_8,_o3(_3,"lesswrongWikiImportSlug")),_o4(_8,_o3(_3,"lesswrongWikiImportRevision")),_o6(_8,_660,_596)]))
+const _772=_o3(_3,"TagFragment")
+const _773=_o4(_25,_770)
+const _774=_o2(_2,_772,_146,_o5(_7,[_773,_426,_428,_o6(_8,_429,_o5(_7,[_10,_170,_70,_37,_192,_267])),_431,_432]))
+const _775=_o3(_3,"MultiDocumentContentDisplay")
+const _776=_o4(_8,_o3(_3,"textLastUpdatedAt"))
+const _777=_o2(_2,_775,_535,_o5(_7,[_543,_695,_776,_279]))
+const _778=_o3(_3,"TagHistoryFragment")
+const _779=_o4(_25,_772)
+const _780=_o4(_25,_775)
+const _781=_o5(_7,[_780])
+const _782=_o2(_2,_778,_146,_o5(_7,[_779,_776,_695,_69,_o6(_8,_o3(_3,"lensesIncludingDeleted"),_781)]))
+const _783=_o3(_3,"ArbitalLinkedPagesFragment")
+const _784=_o5(_7,[_10,_131,_12])
+const _785=_o2(_2,_783,_o4(_5,_o3(_3,"ArbitalLinkedPages")),_o5(_7,[_o6(_8,_o3(_3,"faster"),_784),_o6(_8,_o3(_3,"slower"),_784),_o6(_8,_o3(_3,"moreTechnical"),_784),_o6(_8,_o3(_3,"lessTechnical"),_784),_o6(_8,_o3(_3,"requirements"),_784),_o6(_8,_o3(_3,"teaches"),_784),_o6(_8,_o3(_3,"parents"),_784),_o6(_8,_o3(_3,"children"),_784)]))
+const _786=_o3(_3,"MultiDocumentEdit")
+const _787=_o6(_8,_o3(_3,"arbitalLinkedPages"),_o5(_7,[_o4(_25,_783)]))
+const _788=_o6(_8,_o3(_3,"summaries"),_781)
+const _789=_o2(_2,_786,_535,_o5(_7,[_780,_787,_788,_776]))
+const _790=_o3(_3,"MultiDocumentParentDocument")
+const _791=_o4(_25,_786)
+const _792=_o5(_7,[_o4(_25,_778)])
+const _793=_o2(_2,_790,_535,_o5(_7,[_791,_o6(_8,_425,_792)]))
+const _794=_o3(_3,"RevisionTagFragment")
+const _795=_o6(_8,_161,_792)
+const _796=_o3(_3,"lens")
+const _797=_o5(_7,[_o4(_25,_790)])
+const _798=_o2(_2,_794,_229,_o5(_7,[_768,_795,_o6(_8,_796,_797)]))
+const _799=_o3(_3,"TagRecentDiscussion")
+const _800=_o3(_3,"tagCommentsLimit")
+const _801=_o4(_637,_800)
+const _802=_o2(_2,_799,_146,_o5(_7,[_779,_97,_o7(_8,_710,[_o8(_636,_800,_801),_715,_717],_186)]))
+const _803=_o3(_3,"RecentDiscussionRevisionTagFragment")
+const _804=_o5(_7,[_o4(_25,_799)])
+const _805=_o2(_2,_803,_229,_o5(_7,[_768,_o6(_8,_161,_804)]))
+const _806=_o3(_3,"WithVoteRevision")
+const _807=_o2(_2,_806,_229,_o5(_7,[_326,_10,_152,_153,_27,_95,_96,_94]))
+const _808=_o3(_3,"newRSSFeedFragment")
+const _809=_o2(_2,_808,_599,_o5(_7,[_10,_20,_48,_600,_601,_602,_87,_88,_603]))
+const _810=_o3(_3,"SequenceContinueReadingFragment")
+const _811=_o2(_2,_810,_64,_o5(_7,[_10,_14,_240,_66]))
+const _812=_o3(_3,"SequencesEdit")
+const _813=_o2(_2,_812,_64,_o5(_7,[_257,_279]))
+const _814=_o3(_3,"SpotlightMinimumInfo")
+const _815=_o4(_5,_o3(_3,"Spotlight"))
+const _816=_o4(_8,_o3(_3,"customTitle"))
+const _817=_o4(_8,_o3(_3,"customSubtitle"))
+const _818=_o2(_2,_814,_815,_o5(_7,[_10,_287,_557,_o4(_8,_o3(_3,"spotlightImageId")),_o4(_8,_o3(_3,"spotlightDarkImageId")),_o4(_8,_o3(_3,"spotlightSplashImageUrl")),_15,_90,_o4(_8,_o3(_3,"position")),_o4(_8,_o3(_3,"lastPromotedAt")),_816,_817,_o4(_8,_o3(_3,"subtitleUrl")),_o4(_8,_o3(_3,"headerTitle")),_o4(_8,_o3(_3,"headerTitleLeftColor")),_o4(_8,_o3(_3,"headerTitleRightColor")),_o4(_8,_o3(_3,"duration")),_o4(_8,_o3(_3,"showAuthor")),_o4(_8,_o3(_3,"imageFade")),_o4(_8,_o3(_3,"imageFadeColor"))]))
+const _819=_o4(_25,_814)
+const _820=_o3(_3,"SpotlightEditQueryFragment")
+const _821=_o6(_8,_429,_278)
+const _822=_o2(_2,_820,_815,_o5(_7,[_819,_821]))
+const _823=_o3(_3,"SubscriptionState")
+const _824=_o4(_5,_o3(_3,"Subscription"))
+const _825=_o2(_2,_823,_824,_o5(_7,[_10,_20,_48,_o4(_8,_o3(_3,"state")),_287,_225,_55,_269]))
+const _826=_o3(_3,"MembersOfGroupFragment")
+const _827=_o2(_2,_826,_824,_o5(_7,[_69]))
+const _828=_o3(_3,"TagFlagFragment")
+const _829=_o4(_5,_o3(_3,"TagFlag"))
+const _830=_o2(_2,_828,_829,_o5(_7,[_10,_48,_131,_12,_532,_55,_o6(_8,_36,_o5(_7,[_170,_70,_37]))]))
+const _831=_o3(_3,"TagFlagEditFragment")
+const _832=_o4(_25,_828)
+const _833=_o2(_2,_831,_829,_o5(_7,[_832,_279]))
+const _834=_o3(_3,"TagRelHistoryFragment")
+const _835=_o2(_2,_834,_422,_o5(_7,[_435,_48,_69,_746]))
+const _836=_o3(_3,"TagRelCreationFragment")
+const _837=_o2(_2,_836,_422,_o5(_7,[_435,_437,_o6(_8,_206,_o5(_7,[_201,_92,_641])),_152,_153]))
+const _838=_o3(_3,"TagCreationHistoryFragment")
+const _839=_o6(_8,_429,_o5(_7,[_170]))
+const _840=_o2(_2,_838,_146,_o5(_7,[_779,_69,_839]))
+const _841=_o3(_3,"TagSectionPreviewFragment")
+const _842=_o2(_2,_841,_146,_o5(_7,[_165,_99,_426,_428,_o6(_8,_429,_732),_431,_432]))
+const _843=_o3(_3,"TagWithFlagsFragment")
+const _844=_o4(_8,_o3(_3,"tagFlagsIds"))
+const _845=_o3(_3,"tagFlags")
+const _846=_o5(_7,[_832])
+const _847=_o6(_8,_845,_846)
+const _848=_o2(_2,_843,_146,_o5(_7,[_779,_844,_847]))
+const _849=_o3(_3,"TagPageFragment")
+const _850=_o4(_25,_843)
+const _851=_o4(_8,_o3(_3,"postsDefaultSortOrder"))
+const _852=_o6(_8,_o3(_3,"subforumIntroPost"),_208)
+const _853=_o3(_3,"subforumWelcomeText")
+const _854=_o6(_8,_853,_445)
+const _855=_o3(_3,"contributors")
+const _856=_o3(_3,"limit")
+const _857=_o4(_637,_o3(_3,"contributorsLimit"))
+const _858=_o8(_636,_856,_857)
+const _859=_o4(_8,_o3(_3,"totalCount"))
+const _860=_o4(_8,_o3(_3,"contributionScore"))
+const _861=_o4(_8,_o3(_3,"currentAttributionCharCount"))
+const _862=_o5(_7,[_859,_o6(_8,_855,_o5(_7,[_69,_860,_861,_o4(_8,_o3(_3,"numCommits")),_94]))])
+const _863=_o7(_8,_855,[_858],_862)
+const _864=_o2(_2,_849,_146,_o5(_7,[_850,_695,_851,_852,_854,_863,_431,_432,_133,_776]))
+const _865=_o3(_3,"MultiDocumentWithContributors")
+const _866=_o2(_2,_865,_535,_o5(_7,[_791,_o6(_8,_855,_o5(_7,[_859,_o6(_8,_855,_o5(_7,[_69,_861]))]))]))
+const _867=_o3(_3,"TagPageArbitalContentFragment")
+const _868=_o3(_3,"lenses")
+const _869=_o2(_2,_867,_146,_o5(_7,[_o6(_8,_868,_o5(_7,[_o4(_25,_865)])),_787]))
+const _870=_o3(_3,"TagPageWithArbitalContentFragment")
+const _871=_o4(_25,_849)
+const _872=_o4(_25,_867)
+const _873=_o2(_2,_870,_146,_o5(_7,[_871,_872]))
+const _874=_o3(_3,"AllTagsPageFragment")
+const _875=_o2(_2,_874,_146,_o5(_7,[_850,_695]))
+const _876=_o3(_3,"TagRevisionFragment")
+const _877=_o2(_2,_876,_146,_o5(_7,[_773,_426,_428,_99,_o7(_8,_429,_654,_o5(_7,[_10,_192,_170,_70,_37,_267,_69]))]))
+const _878=_o3(_3,"TagWithFlagsAndRevisionFragment")
+const _879=_o2(_2,_878,_146,_o5(_7,[_o4(_25,_876),_844,_847]))
+const _880=_o3(_3,"TagPageWithRevisionFragment")
+const _881=_o10(_8,_694,_654)
+const _882=_o2(_2,_880,_146,_o5(_7,[_o4(_25,_878),_881,_776,_851,_852,_854,_o7(_8,_855,[_858,_653],_862),_431,_432,_133]))
+const _883=_o3(_3,"TagPageRevisionWithArbitalContentFragment")
+const _884=_o4(_25,_880)
+const _885=_o2(_2,_883,_146,_o5(_7,[_884,_872]))
+const _886=_o3(_3,"TagFullContributorsList")
+const _887=_o2(_2,_886,_146,_o5(_7,[_o6(_8,_855,_862)]))
+const _888=_o3(_3,"TagEditFragment")
+const _889=_o2(_2,_888,_146,_o5(_7,[_773,_o4(_8,_o3(_3,"isPostType")),_o4(_8,_o3(_3,"parentTagId")),_426,_o4(_8,_o3(_3,"subforumIntroPostId")),_844,_851,_o4(_8,_o3(_3,"introSequenceId")),_431,_o4(_8,_o3(_3,"removalResistant")),_432,_821,_o6(_8,_853,_278),_698]))
+const _890=_o3(_3,"SunshineTagFragment")
+const _891=_o2(_2,_890,_146,_o5(_7,[_779,_69]))
+const _892=_o3(_3,"ExplorePageTagFragment")
+const _893=_o2(_2,_892,_146,_o5(_7,[_779,_863,_540]))
+const _894=_o3(_3,"ConceptItemFragment")
+const _895=_o3(_3,"coreTagId")
+const _896=_o2(_2,_894,_146,_o5(_7,[_10,_147,_131,_12,_537,_57,_27,_o6(_8,_429,_o5(_7,[_10,_71])),_149,_151,_o4(_8,_895),_o4(_8,_o3(_3,"maxScore")),_o6(_8,_o3(_3,"usersWhoLiked"),_o5(_7,[_20,_31]))]))
+const _897=_o3(_3,"MultiDocumentRevision")
+const _898=_o2(_2,_897,_535,_o5(_7,[_543,_703,_881]))
+const _899=_o3(_3,"MultiDocumentWithContributorsRevision")
+const _900=_o2(_2,_899,_535,_o5(_7,[_o4(_25,_897),_o7(_8,_855,_654,_o5(_7,[_859,_o6(_8,_855,_o5(_7,[_69,_861,_860]))])),_787,_776]))
+const _901=_o3(_3,"TagPageWithArbitalContentAndLensRevisionFragment")
+const _902=_o3(_3,"lensSlug")
+const _903=_o4(_637,_902)
+const _904=_o2(_2,_901,_146,_o5(_7,[_871,_787,_o7(_8,_868,[_o8(_636,_902,_903),_653],_o5(_7,[_o4(_25,_899)]))]))
+const _905=_o3(_3,"WithVoteTag")
+const _906=_o2(_2,_905,_146,_166)
+const _907=_o3(_3,"TypoSuggestionsDefaultFragment")
+const _908=_o4(_8,_o3(_3,"quote"))
+const _909=_o2(_2,_907,_o4(_5,_o3(_3,"TypoSuggestion")),_o5(_7,[_10,_48,_287,_225,_474,_o4(_8,_o3(_3,"voteId")),_o6(_8,_o3(_3,"reactor"),_68),_o4(_8,_o3(_3,"authorId")),_o6(_8,_o3(_3,"author"),_68),_908,_o4(_8,_o3(_3,"llmCanonicalQuote")),_o4(_8,_o3(_3,"proposedReplacement")),_o4(_8,_o3(_3,"narrowedQuote")),_o4(_8,_o3(_3,"narrowedReplacement")),_456,_o4(_8,_o3(_3,"llmVerdict")),_88,_o4(_8,_o3(_3,"resolvedByUserId")),_o4(_8,_o3(_3,"appliedRevisionId")),_o4(_8,_o3(_3,"resolvedAt"))]))
+const _910=_o3(_3,"UserMostValuablePostInfo")
+const _911=_o2(_2,_910,_o4(_5,_o3(_3,"UserMostValuablePost")),_o5(_7,[_10,_20,_158,_55]))
+const _912=_o3(_3,"UserRateLimitMutationFragment")
+const _913=_o2(_2,_912,_370,_o5(_7,[_10,_566,_48,_540,_20,_269,_372,_373,_371,_288]))
+const _914=_o3(_3,"UsersCurrentCommentRateLimit")
+const _915=_o4(_637,_157)
+const _916=_o8(_636,_157,_915)
+const _917=[_916]
+const _918=_o2(_2,_914,_47,_o5(_7,[_10,_o10(_8,_o3(_3,"rateLimitNextAbleToComment"),_917)]))
+const _919=_o3(_3,"UsersCurrentPostRateLimit")
+const _920=_o3(_3,"eventForm")
+const _921=_o4(_637,_920)
+const _922=_o2(_2,_919,_47,_o5(_7,[_10,_o10(_8,_o3(_3,"rateLimitNextAbleToPost"),[_o8(_636,_920,_921)])]))
+const _923=_o3(_3,"UserKarmaChanges")
+const _924=_o3(_3,"karmaChanges")
+const _925=_o4(_8,_o3(_3,"totalChange"))
+const _926=_o4(_8,_o3(_3,"updateFrequency"))
+const _927=_o3(_3,"startDate")
+const _928=_o4(_8,_927)
+const _929=_o3(_3,"endDate")
+const _930=_o4(_8,_929)
+const _931=_o4(_8,_o3(_3,"nextBatchDate"))
+const _932=_o4(_8,_o3(_3,"scoreChange"))
+const _933=_o6(_8,_o3(_3,"addedReacts"),_o5(_7,[_o4(_8,_o3(_3,"reactionType")),_20,_908]))
+const _934=_o3(_3,"comments")
+const _935=_o4(_8,_o3(_3,"postTitle"))
+const _936=_o4(_8,_o3(_3,"postSlug"))
+const _937=_o3(_3,"tagSlug")
+const _938=_o4(_8,_937)
+const _939=_o4(_8,_o3(_3,"tagName"))
+const _940=_o3(_3,"tagRevisions")
+const _941=_o2(_2,_923,_47,_o5(_7,[_10,_o6(_8,_924,_o5(_7,[_925,_926,_928,_930,_931,_o6(_8,_254,_o5(_7,[_10,_932,_158,_14,_12,_933,_225])),_o6(_8,_934,_o5(_7,[_10,_932,_406,_749,_158,_935,_936,_938,_939,_167,_933,_225])),_o6(_8,_940,_o5(_7,[_10,_932,_160,_938,_939,_933,_225]))]))]))
+const _942=_o3(_3,"UserAltAccountsFragment")
+const _943=_o3(_3,"userIds")
+const _944=_o4(_8,_943)
+const _945=_o6(_8,_o3(_3,"associatedClientIds"),_o5(_7,[_290,_291,_292,_944]))
+const _946=_o2(_2,_942,_47,_o5(_7,[_400,_945,_o4(_8,_o3(_3,"IPs"))]))
+const _947=_o3(_3,"UserClientIdsInfo")
+const _948=_o2(_2,_947,_47,_o5(_7,[_10,_12,_945,_o4(_8,_o3(_3,"altAccountsDetected"))]))
+const _949=_o3(_3,"UsersMapEntry")
+const _950=_o4(_8,_o3(_3,"fullName"))
+const _951=_o3(_3,"lat")
+const _952=_o4(_8,_951)
+const _953=_o3(_3,"lng")
+const _954=_o4(_8,_953)
+const _955=_o4(_8,_o3(_3,"mapLocationSet"))
+const _956=_o2(_2,_949,_47,_o5(_7,[_10,_31,_50,_950,_12,_o6(_8,_o3(_3,"mapLocationLatLng"),_o5(_7,[_952,_954])),_955,_385]))
+const _957=_o3(_3,"UsersProfile")
+const _958=_o4(_8,_o3(_3,"organizerOfGroupIds"))
+const _959=_o4(_8,_o3(_3,"linkedinProfileURL"))
+const _960=_o4(_8,_o3(_3,"facebookProfileURL"))
+const _961=_o4(_8,_o3(_3,"blueskyProfileURL"))
+const _962=_o4(_8,_o3(_3,"twitterProfileURL"))
+const _963=_o4(_8,_o3(_3,"githubProfileURL"))
+const _964=_o6(_8,_444,_238)
+const _965=_o4(_8,_o3(_3,"petrovPressedButtonDate"))
+const _966=_o4(_8,_o3(_3,"petrovOptOut"))
+const _967=_o4(_8,_o3(_3,"sortDraftsBy"))
+const _968=_o4(_8,_o3(_3,"paymentEmail"))
+const _969=_o4(_8,_o3(_3,"paymentInfo"))
+const _970=_o2(_2,_957,_47,_o5(_7,[_67,_o4(_8,_o3(_3,"coauthoredPostCount")),_950,_o4(_8,_o3(_3,"previousDisplayName")),_537,_140,_448,_958,_111,_959,_960,_961,_962,_963,_o4(_8,_o3(_3,"afSequenceCount")),_o4(_8,_o3(_3,"afSequenceDraftCount")),_o4(_8,_o3(_3,"sequenceDraftCount")),_126,_964,_137,_101,_102,_383,_955,_384,_385,_509,_382,_965,_966,_967,_377,_378,_141,_390,_150,_968,_969,_386,_142,_387,_388,_o4(_8,_o3(_3,"pinnedPostIds")),_o4(_8,_o3(_3,"hideProfileTopPosts")),_394]))
+const _971=_o3(_3,"UsersCurrent")
+const _972=_o4(_8,_o3(_3,"beta"))
+const _973=_o4(_8,_o3(_3,"hideIntercom"))
+const _974=_o4(_8,_o3(_3,"hailboxOptIn"))
+const _975=_o4(_8,_o3(_3,"hideCommunitySection"))
+const _976=_o4(_8,_o3(_3,"currentFrontpageFilter"))
+const _977=_o4(_8,_o3(_3,"noKibitz"))
+const _978=_o4(_8,_o3(_3,"showHideKarmaOption"))
+const _979=_o4(_8,_o3(_3,"markDownPostEditor"))
+const _980=_o4(_8,_o3(_3,"hideElicitPredictions"))
+const _981=_o4(_8,_o3(_3,"hideAFNonMemberInitialWarning"))
+const _982=_o4(_8,_o3(_3,"commentSorting"))
+const _983=_o4(_8,_o3(_3,"hideFrontpageMap"))
+const _984=_o4(_8,_o3(_3,"emailSubscribedToCurated"))
+const _985=_o4(_8,_o3(_3,"emailSubscribedToAiDigest"))
+const _986=_o4(_8,_o3(_3,"unsubscribeFromAll"))
+const _987=_o4(_8,_o3(_3,"whenConfirmationEmailSent"))
+const _988=_o4(_8,_o3(_3,"noCollapseCommentsFrontpage"))
+const _989=_o4(_8,_o3(_3,"noCollapseCommentsPosts"))
+const _990=_o4(_8,_o3(_3,"noSingleLineComments"))
+const _991=_o4(_8,_o3(_3,"justifiedText"))
+const _992=_o4(_8,_o3(_3,"showCommunityInRecentDiscussion"))
+const _993=_o4(_8,_o3(_3,"karmaChangeNotifierSettings"))
+const _994=_o4(_8,_o3(_3,"karmaChangeLastOpened"))
+const _995=_o4(_8,_o3(_3,"theme"))
+const _996=_o4(_8,_o3(_3,"hideFrontpageBookAd"))
+const _997=_o3(_3,"abTestKey")
+const _998=_o4(_8,_o3(_3,"notificationSubforumUnread"))
+const _999=_o4(_8,_o3(_3,"notificationRepliesToMyComments"))
+const _1000=_o4(_8,_o3(_3,"hideFrontpageBook2020Ad"))
+const _1001=_o2(_2,_971,_47,_o5(_7,[_67,_537,_140,_958,_126,_964,_137,_101,_102,_383,_955,_384,_509,_382,_967,_377,_378,_141,_390,_968,_969,_386,_142,_387,_388,_o4(_8,_o3(_3,"usernameUnset")),_o4(_8,_o3(_3,"taggingDashboardCollapsed")),_972,_o4(_8,_o3(_3,"acceptedTos")),_o4(_8,_o3(_3,"pageUrl")),_o4(_8,_o3(_3,"isReviewed")),_389,_973,_974,_o4(_8,_o3(_3,"hideNavigationSidebar")),_975,_o4(_8,_o3(_3,"hasContinueReading")),_o6(_8,_o3(_3,"expandedFrontpageSections"),_o5(_7,[_o4(_8,_o3(_3,"community")),_o4(_8,_o3(_3,"recommendations")),_o4(_8,_o3(_3,"quickTakes")),_o4(_8,_o3(_3,"quickTakesCommunity")),_o4(_8,_o3(_3,"popularComments"))])),_976,_o4(_8,_o3(_3,"frontpageSelectedTab")),_o4(_8,_o3(_3,"frontpageFilterSettings")),_o4(_8,_o3(_3,"ultraFeedSettings")),_o4(_8,_o3(_3,"hideFrontpageFilterSettingsDesktop")),_o4(_8,_o3(_3,"allPostsTimeframe")),_o4(_8,_o3(_3,"allPostsSorting")),_o4(_8,_o3(_3,"allPostsFilter")),_o4(_8,_o3(_3,"allPostsShowLowKarma")),_o4(_8,_o3(_3,"allPostsIncludeEvents")),_o4(_8,_o3(_3,"allPostsOpenSettings")),_o4(_8,_o3(_3,"draftsListSorting")),_o4(_8,_o3(_3,"draftsListShowArchived")),_o4(_8,_o3(_3,"draftsListShowShared")),_395,_o4(_8,_o3(_3,"hideCommentNotificationFilterSuggestion")),_137,_138,_126,_977,_978,_979,_980,_981,_982,_101,_102,_509,_383,_955,_384,_385,_o4(_8,_o3(_3,"nearbyEventsNotifications")),_o4(_8,_o3(_3,"nearbyEventsNotificationsLocation")),_o4(_8,_o3(_3,"nearbyEventsNotificationsRadius")),_o4(_8,_o3(_3,"nearbyPeopleNotificationThreshold")),_983,_984,_985,_986,_987,_o4(_8,_o3(_3,"hideSubscribePoke")),_o4(_8,_o3(_3,"hideMeetupsPoke")),_o4(_8,_o3(_3,"hideHomeRHS")),_988,_989,_990,_991,_992,_993,_994,_382,_o4(_8,_o3(_3,"viewUnreviewedComments")),_o4(_8,_o3(_3,"recommendationSettings")),_995,_o4(_8,_o3(_3,"hasAnyBookmarks")),_o6(_8,_o3(_3,"hiddenPostsMetadata"),_o5(_7,[_158])),_o4(_8,_o3(_3,"auto_subscribe_to_my_posts")),_o4(_8,_o3(_3,"auto_subscribe_to_my_comments")),_o4(_8,_o3(_3,"autoSubscribeAsOrganizer")),_o4(_8,_o3(_3,"noExpandUnreadCommentsReview")),_996,_o4(_8,_997),_o4(_8,_o3(_3,"abTestOverrides")),_967,_o4(_8,_o3(_3,"reactPaletteStyle")),_965,_o4(_8,_o3(_3,"petrovLaunchCodeDate")),_966,_o4(_8,_o3(_3,"lastUsedTimezone")),_o4(_8,_o3(_3,"acknowledgedNewUserGuidelines")),_998,_999,_o4(_8,_o3(_3,"subforumPreferredLayout")),_1000,_o4(_8,_o3(_3,"showDialoguesList")),_o4(_8,_o3(_3,"showMyDialogues")),_o4(_8,_o3(_3,"showMatches")),_o4(_8,_o3(_3,"showRecommendedPartners")),_o4(_8,_o3(_3,"hideActiveDialogueUsers")),_o4(_8,_o3(_3,"hideSunshineSidebar")),_o4(_8,_o3(_3,"postGlossariesPinned")),_o4(_8,_o3(_3,"generateJargonForDrafts")),_o4(_8,_o3(_3,"generateJargonForPublishedPosts")),_o4(_8,_o3(_3,"claudeLinkedAt"))]))
+const _1002=_o3(_3,"UsersEdit")
+const _1003=_o4(_25,_957)
+const _1004=_o4(_25,_971)
+const _1005=_o6(_8,_447,_278)
+const _1006=_o4(_8,_o3(_3,"associatedOAuthServices"))
+const _1007=_o4(_8,_o3(_3,"reviewForAlignmentForumUserId"))
+const _1008=_o4(_8,_o3(_3,"afApplicationText"))
+const _1009=_o4(_8,_o3(_3,"afSubmittedApplication"))
+const _1010=_o2(_2,_1002,_47,_o5(_7,[_1003,_1004,_1005,_698,_979,_980,_981,_973,_974,_982,_976,_989,_988,_990,_991,_975,_992,_972,_995,_o4(_8,_o3(_3,"narrationVoiceId")),_o4(_8,_o3(_3,"narrationNamePronunciation")),_377,_987,_984,_985,_986,_139,_o4(_8,_o3(_3,"collapseModerationGuidelines")),_137,_138,_977,_978,_389,_390,_141,_1006,_50,_31,_950,_509,_102,_101,_383,_o4(_8,_o3(_3,"hideFromPeopleDirectory")),_61,_1007,_140,_1008,_1009,_994,_993,_o4(_8,_o3(_3,"notificationShortformContent")),_o4(_8,_o3(_3,"notificationCommentsOnSubscribedPost")),_999,_o4(_8,_o3(_3,"commentNotificationFilter")),_o4(_8,_o3(_3,"notificationRepliesToSubscribedComments")),_o4(_8,_o3(_3,"notificationSubscribedUserPost")),_o4(_8,_o3(_3,"notificationSubscribedUserComment")),_o4(_8,_o3(_3,"notificationSubscribedTagPost")),_o4(_8,_o3(_3,"notificationSubscribedSequencePost")),_o4(_8,_o3(_3,"notificationPostsInGroups")),_o4(_8,_o3(_3,"notificationPrivateMessage")),_o4(_8,_o3(_3,"notificationSharedWithMe")),_o4(_8,_o3(_3,"notificationAlignmentSubmissionApproved")),_o4(_8,_o3(_3,"notificationEventInRadius")),_o4(_8,_o3(_3,"notificationRSVPs")),_o4(_8,_o3(_3,"notificationCommentsOnDraft")),_o4(_8,_o3(_3,"notificationPostsNominatedReview")),_o4(_8,_o3(_3,"notificationGroupAdministration")),_998,_o4(_8,_o3(_3,"notificationNewMention")),_o4(_8,_o3(_3,"notificationTypoSuggestions")),_o4(_8,_o3(_3,"notificationNewDialogueChecks")),_o4(_8,_o3(_3,"notificationYourTurnMatchForm")),_o4(_8,_o3(_3,"notificationDialogueMessages")),_o4(_8,_o3(_3,"notificationPublishedDialogueMessages")),_983,_o4(_8,_o3(_3,"hideTaggingProgressBar")),_996,_1000,_55,_o4(_8,_o3(_3,"permanentDeletionRequestedAt")),_o4(_8,_o3(_3,"twitterProfileURLAdmin"))]))
+const _1011=_o5(_7,[_512])
+const _1012=_o3(_3,"UsersCrosspostInfo")
+const _1013=_o2(_2,_1012,_47,_o5(_7,[_10,_50,_12,_o4(_8,_o3(_3,"fmCrosspostUserId"))]))
+const _1014=_o3(_3,"SuggestAlignmentUser")
+const _1015=_o2(_2,_1014,_47,_o5(_7,[_67,_53,_59,_60,_1007,_140,_1008,_1009]))
+const _1016=_o3(_3,"UsersMergeSearchResult")
+const _1017=_o2(_2,_1016,_47,_o5(_7,[_67,_377,_378,_1006]))
+const _1018=_o3(_3,"TagRelVotes")
+const _1019=_o4(_5,_o3(_3,"Vote"))
+const _1020=_o3(_3,"voteType")
+const _1021=_o4(_8,_1020)
+const _1022=_o4(_8,_o3(_3,"power"))
+const _1023=_o4(_8,_o3(_3,"votedAt"))
+const _1024=_o4(_8,_o3(_3,"isUnvote"))
+const _1025=_o2(_2,_1018,_1019,_o5(_7,[_10,_20,_1021,_1022,_287,_1023,_1024,_o6(_8,_635,_640)]))
+const _1026=_o3(_3,"TagRelFragment")
+const _1027=_o2(_2,_1026,_422,_o5(_7,[_435,_437,_746,_152,_153,_438]))
+const _1028=_o3(_3,"TagVotingActivity")
+const _1029=_o5(_7,[_o4(_25,_1026)])
+const _1030=_o2(_2,_1028,_1019,_o5(_7,[_o4(_25,_1018),_o6(_8,_635,_1029)]))
+const _1031=_o3(_3,"UserVotes")
+const _1032=_o2(_2,_1031,_1019,_o5(_7,[_10,_20,_1021,_1022,_o4(_8,_o3(_3,"cancelled")),_287,_1023,_1024,_225]))
+const _1033=_o3(_3,"UserVotesWithDocument")
+const _1034=_o4(_25,_1031)
+const _1035=_o2(_2,_1033,_1019,_o5(_7,[_1034,_218,_209]))
+const _1036=_o3(_3,"FeedPostFragment")
+const _1037=_o4(_8,_o3(_3,"postMetaInfo"))
+const _1038=_o2(_2,_1036,_o4(_5,_o3(_3,"FeedPost")),_o5(_7,[_10,_1037,_209]))
+const _1039=_o3(_3,"FeedCommentThreadFragment")
+const _1040=_o2(_2,_1039,_o4(_5,_o3(_3,"FeedCommentThread")),_o5(_7,[_10,_o4(_8,_o3(_3,"commentMetaInfos")),_o4(_8,_o3(_3,"postSources")),_1037,_209,_o6(_8,_934,_226)]))
+const _1041=_o3(_3,"SpotlightDisplay")
+const _1042=_o2(_2,_1041,_815,_o5(_7,[_819,_o6(_8,_206,_o5(_7,[_10,_12,_14,_69,_o6(_8,_o3(_3,"reviews"),_666)])),_o6(_8,_660,_o5(_7,[_10,_14,_69])),_o6(_8,_161,_o5(_7,[_10,_131,_12,_69])),_839]))
+const _1043=_o3(_3,"FeedSpotlightFragment")
+const _1044=_o3(_3,"spotlight")
+const _1045=_o5(_7,[_o4(_25,_1041)])
+const _1046=_o6(_8,_1044,_1045)
+const _1047=_o2(_2,_1043,_o4(_5,_o3(_3,"FeedSpotlightItem")),_o5(_7,[_10,_1046,_209,_o6(_8,_o3(_3,"spotlightMetaInfo"),_o5(_7,[_o4(_8,_o3(_3,"sources")),_o4(_8,_o3(_3,"servedEventId")),_o4(_8,_o3(_3,"rankingMetadata"))]))]))
+const _1048=_o3(_3,"FeedSubscriptionSuggestionsFragment")
+const _1049=_o2(_2,_1048,_o4(_5,_o3(_3,"FeedSubscriptionSuggestions")),_o5(_7,[_10,_o6(_8,_o3(_3,"suggestedUsers"),_68)]))
+const _1050=_o3(_3,"FeedMarkerFragment")
+const _1051=_o2(_2,_1050,_o4(_5,_o3(_3,"FeedMarker")),_o5(_7,[_10,_o4(_8,_o3(_3,"markerType")),_o4(_8,_o3(_3,"timestamp"))]))
+const _1052="OperationDefinition"
+const _1053="mutation"
+const _1054="VariableDefinition"
+const _1055=_o4(_637,_414)
+const _1056="NonNullType"
+const _1057=_o4(_5,_o3(_3,"String"))
+const _1058=_o13(_1056,_1057)
+const _1059=_o3(_3,"model")
+const _1060=_o4(_637,_1059)
+const _1061=_o4(_637,_286)
+const _1062=_o12(_1054,_1061,_1058)
+const _1063=[_1062]
+const _1064=_o3(_3,"collection")
+const _1065=_o3(_3,"input")
+const _1066="ObjectValue"
+const _1067="ObjectField"
+const _1068=_o3(_3,"selector")
+const _1069=_o14(_1066,[_o8(_1067,_286,_1061)])
+const _1070=_o8(_1067,_1068,_1069)
+const _1071=_o8(_636,_1065,_o14(_1066,[_1070]))
+const _1072=[_1071]
+const _1073=_o3(_3,"result")
+const _1074=_o6(_8,_36,_o5(_7,[_343,_37]))
+const _1075=_o6(_8,_254,_162)
+const _1076=_o4(_637,_o3(_3,"defaultLimit"))
+const _1077=_o4(_5,_o3(_3,"Int"))
+const _1078=_o4(_637,_o3(_3,"nearbyLimit"))
+const _1079=_o4(_637,_951)
+const _1080=_o4(_5,_o3(_3,"Float"))
+const _1081=_o4(_637,_953)
+const _1082=_o4(_637,_o3(_3,"hasCoordinates"))
+const _1083=_o4(_5,_o3(_3,"Boolean"))
+const _1084=_o13(_1056,_1083)
+const _1085=_o3(_3,"events")
+const _1086="BooleanValue"
+const _1087=_o3(_1086,false)
+const _1088=_o8(_1067,_103,_1087)
+const _1089=_o8(_636,_856,_1076)
+const _1090=_o3(_3,"results")
+const _1091=_o6(_8,_30,_o5(_7,[_12,_31]))
+const _1092=_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_12,_14,_101,_107,_108,_104,_106,_1091]))])
+const _1093=_o3(_3,"globalEvents")
+const _1094=_o14(_1066,[])
+const _1095="Directive"
+const _1096=_o3(_3,"include")
+const _1097=_o3(_3,"if")
+const _1098=_o4(_637,_o3(_3,"recentLimit"))
+const _1099=_o4(_637,_o3(_3,"latestLimit"))
+const _1100=_o3(_3,"currentSpotlight")
+const _1101=_o3(_3,"curated")
+const _1102="IntValue"
+const _1103=_o8(_636,_856,_o3(_1102,"3"))
+const _1104=_o5(_7,[_o4(_25,_623)])
+const _1105=_o5(_7,[_o6(_8,_1090,_1104)])
+const _1106="new"
+const _1107=_o4(_637,_405)
+const _1108=_o12(_1054,_1107,_1058)
+const _1109=_o4(_637,_o3(_3,"webLinks"))
+const _1110=_o14(_1066,[_o8(_1067,_9,_1107)])
+const _1111=[_o8(_636,_1068,_1110)]
+const _1112=_o4(_25,_342)
+const _1113=_o4(_637,_9)
+const _1114=_o12(_1054,_1113,_1058)
+const _1115=[_1114]
+const _1116=[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1113)]))]
+const _1117=_o4(_637,_856)
+const _1118=_o12(_1054,_1117,_1077)
+const _1119=[_1114,_1118]
+const _1120=_o14(_1066,[_o8(_1067,_157,_1113)])
+const _1121=_o8(_636,_856,_1117)
+const _1122=_o5(_7,[_o6(_8,_1090,_o5(_7,[_1112]))])
+const _1123=_o4(_637,_1068)
+const _1124=_o4(_5,_o3(_3,"PostSelector"))
+const _1125=_o12(_1054,_1123,_1124)
+const _1126=[_1125,_1118]
+const _1127=_o8(_636,_1068,_1123)
+const _1128=[_1127,_1121]
+const _1129=_o3(_3,"id")
+const _1130=_o4(_637,_1129)
+const _1131=_o12(_1054,_1130,_1058)
+const _1132=_o4(_637,_o3(_3,"chapterLimit"))
+const _1133=_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1130)]))
+const _1134=_o4(_637,_11)
+const _1135=_o12(_1054,_1134,_1058)
+const _1136=[_1135]
+const _1137=_o3(_3,"tagBySlug")
+const _1138=_o14(_1066,[_o8(_1067,_11,_1134)])
+const _1139=_o8(_636,_856,_o3(_1102,"1"))
+const _1140=_o12(_1054,_638,_1058)
+const _1141=_o3(_3,"usersProfile")
+const _1142=_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1141,_1138)]))
+const _1143=_o4(_637,_19)
+const _1144=_o12(_1054,_1143,_1058)
+const _1145=_o4(_637,_o3(_3,"postsLimit"))
+const _1146=_o3(_3,"userPosts")
+const _1147=_o8(_1067,_19,_1143)
+const _1148=_o3(_3,"sortedBy")
+const _1149=_o3(_1086,true)
+const _1150=_o8(_1067,_o3(_3,"excludeEvents"),_1149)
+const _1151=_o9(_665,_1106,false)
+const _1152=_o8(_1067,_1148,_1151)
+const _1153=_o12(_1054,_712,_1077)
+const _1154=_o3(_3,"profileComments")
+const _1155=_o3(_3,"sortBy")
+const _1156=_o4(_637,_224)
+const _1157=_o12(_1054,_1061,_1057)
+const _1158=_o4(_637,_93)
+const _1159=[_o12(_1054,_1156,_1057),_1157,_o12(_1054,_1158,_1057)]
+const _1160=_o8(_636,_224,_1156)
+const _1161=_o8(_636,_286,_1061)
+const _1162=_o8(_636,_93,_1158)
+const _1163=_o3(_3,"token")
+const _1164=_o5(_7,[_o4(_8,_1163)])
+const _1165=_o5(_7,[_o7(_8,_o3(_3,"HocuspocusAuth"),[_1160,_1161,_1162],_1164)])
+const _1166=_o4(_637,_116)
+const _1167=_o3(_3,"localgroup")
+const _1168=_o3(_3,"commentIds")
+const _1169=_o4(_637,_1168)
+const _1170="ListType"
+const _1171=_o13(_1170,_1058)
+const _1172=_o13(_1056,_1171)
+const _1173=_o3(_3,"default")
+const _1174=_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1173,_o14(_1066,[_o8(_1067,_1168,_1169)]))]))
+const _1175=_o6(_8,_1090,_o5(_7,[_312]))
+const _1176=_o12(_1054,_915,_1057)
+const _1177=_o12(_1054,_1107,_1057)
+const _1178=_o8(_636,_405,_1107)
+const _1179=_o5(_7,[_455])
+const _1180=_o4(_637,_270)
+const _1181=_o8(_636,_270,_1180)
+const _1182=[_1181]
+const _1183=_o13(_1056,_1077)
+const _1184=_o12(_1054,_1117,_1183)
+const _1185=[_1144,_1184]
+const _1186=_o8(_636,_19,_1143)
+const _1187=[_1186,_1121]
+const _1188=_o4(_8,_o3(_3,"date"))
+const _1189=_o3(_3,"enableTotal")
+const _1190=_o4(_637,_1189)
+const _1191=_o12(_1054,_1190,_1083)
+const _1192=[_o12(_1054,_1123,_o4(_5,_o3(_3,"UserSelector"))),_1118,_1191]
+const _1193=[_1127,_1121,_o8(_636,_1189,_1190)]
+const _1194=_o5(_7,[_1003])
+const _1195=_o5(_7,[_o7(_8,_293,_1193,_o5(_7,[_o6(_8,_1090,_1194),_859]))])
+const _1196=[_1125,_1118,_1191]
+const _1197=_o12(_1054,_1123,_o4(_5,_o3(_3,"CommentSelector")))
+const _1198=[_1197,_1118,_1191]
+const _1199=_o6(_8,_1090,_217)
+const _1200=_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_1199,_859]))])
+const _1201=_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_311)])),_859]))])
+const _1202=[_o12(_1054,_1123,_o4(_5,_o3(_3,"SequenceSelector"))),_1118,_1191]
+const _1203=_o5(_7,[_o4(_25,_810)])
+const _1204=[_o12(_1054,_1123,_o4(_5,_o3(_3,"RevisionSelector"))),_1118,_1191]
+const _1205=_o5(_7,[_o4(_25,_794)])
+const _1206=_o5(_7,[_o6(_8,_1090,_1205),_859])
+const _1207=_o5(_7,[_o7(_8,_655,_1193,_1206)])
+const _1208=_o3(_3,"SearchSynonyms")
+const _1209=_o3(_3,"UpdateSearchSynonyms")
+const _1210=_o3(_3,"synonyms")
+const _1211=_o4(_637,_1210)
+const _1212=_o4(_5,_o3(_3,"SelectorInput"))
+const _1213=_o12(_1054,_1123,_o13(_1056,_1212))
+const _1214=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateCurationNoticeDataInput"))))]
+const _1215=[_1127,_1181]
+const _1216=_o5(_7,[_o6(_8,_270,_629)])
+const _1217=_o5(_7,[_o7(_8,_o3(_3,"updateCurationNotice"),_1215,_1216)])
+const _1218=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdatePostDataInput"))))]
+const _1219=_o3(_3,"updatePost")
+const _1220=_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_o6(_8,_270,_745)]))])
+const _1221=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateCommentDataInput"))))]
+const _1222=_o3(_3,"createComment")
+const _1223=_o5(_7,[_o6(_8,_270,_186)])
+const _1224=_o5(_7,[_o7(_8,_1222,_1182,_1223)])
+const _1225=_o6(_8,_1090,_629)
+const _1226=_o4(_637,_1065)
+const _1227=[_o8(_636,_1065,_1226)]
+const _1228=[_o12(_1054,_1226,_o13(_1056,_o4(_5,_o3(_3,"AdminSendTestEmailInput"))))]
+const _1229=_o3(_3,"adminSendTestEmail")
+const _1230=_o4(_8,_o3(_3,"ok"))
+const _1231=_o3(_3,"runId")
+const _1232=_o3(_3,"userIsAuthor")
+const _1233=_o4(_637,_1232)
+const _1234=_o3(_3,"publicId")
+const _1235=_o4(_8,_1234)
+const _1236=_o3(_3,"verified")
+const _1237=_o4(_8,_1236)
+const _1238=_o3(_3,"autoReviewPassed")
+const _1239=_o4(_8,_1238)
+const _1240=_o4(_8,_o3(_3,"autoReviewMessage"))
+const _1241=_o4(_8,_o3(_3,"source"))
+const _1242=_o3(_3,"designId")
+const _1243=_o4(_637,_1242)
+const _1244=_o4(_637,_1236)
+const _1245=_o4(_637,_1238)
+const _1246=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateCommentDataInput"))))]
+const _1247=_o3(_3,"updateComment")
+const _1248=_o4(_637,_252)
+const _1249=_o12(_1054,_1248,_1171)
+const _1250=_o12(_1054,_1169,_1171)
+const _1251=_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1173,_o14(_1066,[_o8(_1067,_o3(_3,"exactPostIds"),_1248)]))]))
+const _1252=_o8(_636,_856,_o3(_1102,"20"))
+const _1253=_o8(_636,_1189,_1087)
+const _1254=_o7(_8,_254,[_1251,_1252,_1253],_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_742)]))]))
+const _1255=_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_346)]))])
+const _1256=[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1143)]))]
+const _1257=_o5(_7,[_10,_o4(_8,_o3(_3,"aiDigestPersonalInstructions"))])
+const _1258=_o3(_3,"aiDigestIssues")
+const _1259=_o3(_3,"recipientIssues")
+const _1260=_o3(_3,"recipientId")
+const _1261=_o5(_7,[_o6(_8,_1090,_o5(_7,[_79]))])
+const _1262=_o3(_3,"issueId")
+const _1263=_o4(_637,_1262)
+const _1264=[_o12(_1054,_1263,_1058)]
+const _1265=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateUserDataInput"))))]
+const _1266=_o3(_3,"updateUser")
+const _1267=_o4(_637,_76)
+const _1268=_o12(_1054,_1267,_1083)
+const _1269=_o3(_3,"GenerateAiDigestIssues")
+const _1270=_o8(_636,_76,_1267)
+const _1271=_o3(_3,"days")
+const _1272=_o4(_637,_1271)
+const _1273=_o12(_1054,_1272,_1183)
+const _1274=_o3(_3,"ClearAiDigestRecommendationHistory")
+const _1275=_o8(_636,_1271,_1272)
+const _1276=_o5(_7,[_o4(_25,_339)])
+const _1277=_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_1276),_859]))])
+const _1278=_o3(_3,"setPostSuggestedForAlignment")
+const _1279=_o12(_1054,_915,_1058)
+const _1280=_o3(_3,"suggested")
+const _1281=_o4(_637,_1280)
+const _1282=_o12(_1054,_1281,_1084)
+const _1283=[_1279,_1282]
+const _1284=_o8(_636,_1280,_1281)
+const _1285=[_916,_1284]
+const _1286=_o5(_7,[_o4(_25,_740)])
+const _1287=_o3(_3,"setCommentSuggestedForAlignment")
+const _1288=_o3(_3,"alignmentPost")
+const _1289=_o12(_1054,_716,_1083)
+const _1290=_o6(_8,_1090,_68)
+const _1291=_o5(_7,[_o7(_8,_293,_1193,_o5(_7,[_1290,_859]))])
+const _1292=[_1157]
+const _1293=_o5(_7,[_693])
+const _1294=_o5(_7,[_o6(_8,_1073,_1293)])
+const _1295=_o5(_7,[_o7(_8,_206,_1072,_1294)])
+const _1296=[_o12(_1054,_1123,_o4(_5,_o3(_3,"BookmarkSelector"))),_1118,_1191]
+const _1297=_o3(_3,"bookmarks")
+const _1298=_o3(_3,"filter")
+const _1299=_o4(_637,_1298)
+const _1300=_o3(_3,"sort")
+const _1301=_o4(_637,_1300)
+const _1302=[_1118,_o12(_1054,_1299,_o4(_5,_o3(_3,"PostReviewFilter"))),_o12(_1054,_1301,_o4(_5,_o3(_3,"PostReviewSort")))]
+const _1303=_o8(_636,_1298,_1299)
+const _1304=[_1121,_1303,_o8(_636,_1300,_1301)]
+const _1305=[_o12(_1054,_1123,_o4(_5,_o3(_3,"VoteSelector"))),_1118,_1191]
+const _1306=_o3(_3,"votes")
+const _1307=_o5(_7,[_1004])
+const _1308=_o5(_7,[_o7(_8,_1266,_1215,_o5(_7,[_o6(_8,_270,_1307)]))])
+const _1309=_o4(_637,_499)
+const _1310=_o12(_1054,_1309,_1058)
+const _1311=_o3(_3,"scoreBias")
+const _1312=_o4(_637,_1311)
+const _1313=_o12(_1054,_1312,_1080)
+const _1314=_o8(_636,_499,_1309)
+const _1315=_o8(_636,_1311,_1312)
+const _1316=_o5(_7,[_o6(_8,_1073,_186)])
+const _1317=_o5(_7,[_o7(_8,_215,_1072,_1316)])
+const _1318=_o5(_7,[_o7(_8,_1247,_1215,_1223)])
+const _1319=_o5(_7,[_o4(_25,_318)])
+const _1320=_o5(_7,[_o6(_8,_1073,_1319)])
+const _1321=_o5(_7,[_o7(_8,_215,_1072,_1320)])
+const _1322=_o14(_1066,[_o8(_1067,_9,_1061)])
+const _1323=[_o8(_636,_1068,_1322)]
+const _1324=_o5(_7,[_o4(_25,_315)])
+const _1325=_o5(_7,[_o4(_25,_321)])
+const _1326=[_o12(_1054,_1123,_o4(_5,_o3(_3,"LWEventSelector"))),_1118,_1191]
+const _1327=_o3(_3,"lWEvents")
+const _1328=[_o8(_636,_1068,_1069)]
+const _1329=_o3(_3,"TagModerationGuidelines")
+const _1330=_o5(_7,[_779])
+const _1331=_o6(_8,_1073,_1330)
+const _1332=_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_o6(_8,_270,_1293)]))])
+const _1333=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateTagDataInput"))))]
+const _1334=_o3(_3,"updateTag")
+const _1335=_o5(_7,[_850])
+const _1336=_o5(_7,[_o6(_8,_270,_1335)])
+const _1337=_o5(_7,[_o7(_8,_1334,_1215,_1336)])
+const _1338=_o12(_1054,_652,_1057)
+const _1339=_o5(_7,[_o4(_25,_701)])
+const _1340=_o5(_7,[_o6(_8,_1073,_1339)])
+const _1341=_o5(_7,[_o4(_25,_888)])
+const _1342=_o5(_7,[_o6(_8,_1073,_1341)])
+const _1343=_o5(_7,[_o6(_8,_1073,_217)])
+const _1344=_o5(_7,[_o7(_8,_215,_1072,_1343)])
+const _1345=_o3(_3,"PopularComments")
+const _1346=[_1118]
+const _1347=[_1121]
+const _1348=_o5(_7,[_1199])
+const _1349=[_1108]
+const _1350=_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_186),_859]))])
+const _1351=_o4(_637,_1234)
+const _1352=[_o12(_1054,_1351,_1058)]
+const _1353=_o3(_3,"homePageDesignByPublicId")
+const _1354=[_o8(_636,_1234,_1351)]
+const _1355=_o5(_7,[_10,_1235,_170,_14])
+const _1356=[_1249]
+const _1357=_o8(_636,_856,_o3(_1102,"50"))
+const _1358=[_1251,_1357]
+const _1359=_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_152]))])
+const _1360=[_1250]
+const _1361=_o4(_637,_1020)
+const _1362=_o12(_1054,_1361,_1057)
+const _1363=[_1157,_1362]
+const _1364=_o3(_3,"performVotePost")
+const _1365=_o8(_636,_1020,_1361)
+const _1366=[_1161,_1365]
+const _1367="document"
+const _1368=_o3(_3,_1367)
+const _1369=_o4(_8,_o3(_3,"showVotingPatternWarning"))
+const _1370=_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_726)])),_1369])
+const _1371=_o3(_3,"performVoteComment")
+const _1372=_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_325)])),_1369])
+const _1373=_o12(_1054,_730,_1057)
+const _1374=[_1157,_1373]
+const _1375=_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_728)]))]))])
+const _1376=_o3(_3,"AllTagsActivityFeed")
+const _1377=_o3(_3,"cutoff")
+const _1378=_o4(_637,_1377)
+const _1379=_o4(_5,_o3(_3,"Date"))
+const _1380=_o12(_1054,_1378,_1379)
+const _1381=_o3(_3,"offset")
+const _1382=_o4(_637,_1381)
+const _1383=_o12(_1054,_1382,_1077)
+const _1384=_o8(_636,_1377,_1378)
+const _1385=_o8(_636,_1381,_1382)
+const _1386=_o4(_8,_1377)
+const _1387=_o4(_8,_o3(_3,"endOffset"))
+const _1388=_o3(_3,"tagCreated")
+const _1389=_o3(_3,"tagRevision")
+const _1390=_o3(_3,"tagDiscussionComment")
+const _1391=_o3(_3,"TagHistoryFeed")
+const _1392=_o3(_3,"options")
+const _1393=_o4(_637,_1392)
+const _1394=_o4(_5,_o3(_3,"JSON"))
+const _1395=_o5(_7,[_768])
+const _1396=_o5(_7,[_o4(_25,_472)])
+const _1397=_o3(_3,"RecentDiscussionFeed")
+const _1398=_o12(_1054,_714,_1077)
+const _1399=_o5(_7,[_o4(_25,_709)])
+const _1400=_o3(_3,"UltraFeed")
+const _1401=_o3(_3,"sessionId")
+const _1402=_o4(_637,_1401)
+const _1403=_o3(_3,"settings")
+const _1404=_o4(_637,_1403)
+const _1405=_o12(_1054,_1404,_1394)
+const _1406=_o3(_3,"filterSettings")
+const _1407=_o4(_637,_1406)
+const _1408=_o8(_636,_1403,_1404)
+const _1409=_o8(_636,_1406,_1407)
+const _1410=_o6(_8,_o3(_3,"feedCommentThread"),_o5(_7,[_o4(_25,_1039)]))
+const _1411=_o6(_8,_o3(_3,"feedPost"),_o5(_7,[_o4(_25,_1036)]))
+const _1412=_o6(_8,_o3(_3,"feedSubscriptionSuggestions"),_o5(_7,[_o4(_25,_1048)]))
+const _1413=_o6(_8,_o3(_3,"feedMarker"),_o5(_7,[_o4(_25,_1050)]))
+const _1414=_o3(_3,"UltraFeedSubscriptions")
+const _1415=_o3(_3,"UserContentFeed")
+const _1416=_o4(_637,_1155)
+const _1417=_o12(_1054,_1416,_1057)
+const _1418=_o8(_636,_1155,_1416)
+const _1419=_o3(_3,"ElicitBlockData")
+const _1420=_o3(_3,"questionId")
+const _1421=_o4(_637,_1420)
+const _1422=_o12(_1054,_1421,_1057)
+const _1423=_o8(_636,_1420,_1421)
+const _1424=_o3(_3,"prediction")
+const _1425=_o5(_7,[_10,_14,_468,_470,_469,_o6(_8,_o3(_3,"predictions"),_o5(_7,[_10,_o4(_8,_o3(_3,"predictionId")),_o4(_8,_1424),_48,_468,_o4(_8,_o3(_3,"sourceUrl")),_o4(_8,_o3(_3,"sourceId")),_o4(_8,_o3(_3,"binaryQuestionId")),_o6(_8,_o3(_3,"creator"),_o5(_7,[_10,_31,_381,_o6(_8,_o3(_3,"lwUser"),_68)]))]))])
+const _1426=_o4(_637,_1424)
+const _1427=_o4(_637,_o3(_3,"widgetId"))
+const _1428=_o3(_3,"RecentlyActiveDialogues")
+const _1429=_o6(_8,_1090,_208)
+const _1430=_o5(_7,[_1429])
+const _1431=_o3(_3,"MyDialogues")
+const _1432=_o5(_7,[_o6(_8,_1073,_208)])
+const _1433=_o5(_7,[_o7(_8,_206,_1072,_1432)])
+const _1434=_o5(_7,[_613])
+const _1435=_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_1434)]))])
+const _1436=_o3(_3,"lockThread")
+const _1437=_o3(_3,"until")
+const _1438=_o4(_637,_1437)
+const _1439=_o3(_3,"unlockThread")
+const _1440=[_1178]
+const _1441=_o3(_3,"alignmentComment")
+const _1442=_o3(_3,"moderateComment")
+const _1443=_o4(_637,_54)
+const _1444=_o4(_637,_174)
+const _1445=_o4(_637,_172)
+const _1446=[_1279]
+const _1447=[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_915)]))]
+const _1448=_o6(_8,_36,_445)
+const _1449=_o3(_3,"moderationTemplate")
+const _1450=[_1127]
+const _1451=_o5(_7,[_o4(_25,_531)])
+const _1452=_o5(_7,[_o6(_8,_1073,_1451)])
+const _1453=_o3(_3,"unlistLlmPost")
+const _1454=_o3(_3,"modCommentHtml")
+const _1455=_o4(_637,_1454)
+const _1456=_o3(_3,"markAsReadOrUnread")
+const _1457=_o4(_637,_98)
+const _1458=_o5(_7,[_702])
+const _1459=_o5(_7,[_o6(_8,_270,_1458)])
+const _1460=_o5(_7,[_o7(_8,_1219,_1215,_1459)])
+const _1461=_o3(_3,"setPostSuggestedForCuration")
+const _1462=_o3(_3,"setIsHidden")
+const _1463=_o3(_3,"isHidden")
+const _1464=_o4(_637,_1463)
+const _1465=_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_308),_859]))])
+const _1466=_o3(_3,"sendNewDialogueMessageNotification")
+const _1467=_o3(_3,"dialogueHtml")
+const _1468=_o4(_637,_1467)
+const _1469=_o5(_7,[_o7(_8,_655,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_762)])),_859]))])
+const _1470=_o3(_3,"revision")
+const _1471=_o3(_3,"revertPostToRevision")
+const _1472=_o3(_3,"revisionId")
+const _1473=_o4(_637,_1472)
+const _1474=_o5(_7,[_o6(_8,_1073,_68)])
+const _1475=_o5(_7,[_o7(_8,_30,_1072,_1474)])
+const _1476=_o3(_3,"revertToRevisionId")
+const _1477=_o4(_637,_1476)
+const _1478=_o12(_1054,_857,_1077)
+const _1479=_o5(_7,[_871])
+const _1480=_o3(_3,"LlmModelOptions")
+const _1481=_o4(_637,_1368)
+const _1482=_o3(_3,"targetFormat")
+const _1483=_o4(_637,_1482)
+const _1484=_o8(_636,_1368,_1481)
+const _1485=_o8(_636,_1482,_1483)
+const _1486=_o3(_3,"unlinkCrossposter")
+const _1487=[_o12(_1054,_1123,_o4(_5,_o3(_3,"LocalgroupSelector"))),_1118,_1191]
+const _1488=_o3(_3,"localgroups")
+const _1489=_o5(_7,[_o6(_8,_1073,_596)])
+const _1490=_o5(_7,[_o7(_8,_161,_1072,_o5(_7,[_o6(_8,_1073,_166)]))])
+const _1491=_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_1194)]))])
+const _1492=_o12(_1054,_1143,_1057)
+const _1493=_o13(_1170,_1057)
+const _1494=_o12(_1054,_1248,_1493)
+const _1495=_o3(_3,"desc")
+const _1496=_o4(_637,_1495)
+const _1497=_o8(_636,_252,_1248)
+const _1498=_o4(_8,_o3(_3,"views"))
+const _1499=_o4(_8,_o3(_3,"reads"))
+const _1500=_o4(_8,_934)
+const _1501=_o4(_637,_927)
+const _1502=_o12(_1054,_1501,_1379)
+const _1503=_o4(_637,_929)
+const _1504=_o12(_1054,_1503,_1379)
+const _1505=_o8(_636,_927,_1501)
+const _1506=_o8(_636,_929,_1503)
+const _1507=_o5(_7,[_205])
+const _1508=_o3(_3,"reviewVotesForPostAndUser")
+const _1509=_o3(_3,"reviewVotes")
+const _1510=_o8(_1067,_157,_915)
+const _1511=_o3(_3,"UserExpandFrontpageSection")
+const _1512=_o3(_3,"section")
+const _1513=_o4(_637,_1512)
+const _1514=_o3(_3,"expanded")
+const _1515=_o4(_637,_1514)
+const _1516=_o12(_1054,_1123,_o4(_5,_o3(_3,"TagSelector")))
+const _1517=[_1516,_1118,_1191]
+const _1518=_o6(_8,_1090,_166)
+const _1519=_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_1518,_859]))])
+const _1520=_o3(_3,"initiateConversation")
+const _1521=_o4(_637,_352)
+const _1522=_o4(_637,_353)
+const _1523=_o5(_7,[_361])
+const _1524=_o3(_3,"markConversationRead")
+const _1525=_o4(_637,_357)
+const _1526=_o12(_1054,_1525,_1058)
+const _1527=[_1526]
+const _1528=_o8(_636,_357,_1525)
+const _1529=[_1528]
+const _1530=[_o12(_1054,_1123,_o4(_5,_o3(_3,"SubscriptionSelector"))),_1118,_1191]
+const _1531=_o3(_3,"subscriptions")
+const _1532=_o5(_7,[_o4(_25,_823)])
+const _1533=_o5(_7,[_o7(_8,_1531,_1193,_o5(_7,[_o6(_8,_1090,_1532),_859]))])
+const _1534=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateSubscriptionDataInput"))))]
+const _1535=_o5(_7,[_o7(_8,_o3(_3,"createSubscription"),_1182,_o5(_7,[_o6(_8,_270,_1532)]))])
+const _1536=_o4(_8,_o3(_3,"uniqueClientViews"))
+const _1537=_o5(_7,[_o6(_8,_1073,_745)])
+const _1538=_o5(_7,[_o7(_8,_206,_1072,_1537)])
+const _1539=_o5(_7,[_o6(_8,_1090,_458),_859])
+const _1540=_o5(_7,[_o7(_8,_254,_1193,_1539)])
+const _1541=[_1176]
+const _1542=_o3(_3,"markPostCommentsRead")
+const _1543=_o3(_3,"RefreshDbSettings")
+const _1544=[_o12(_1054,_1123,_o4(_5,_o3(_3,"ModerationTemplateSelector"))),_1118,_1191]
+const _1545=_o5(_7,[_o7(_8,_o3(_3,"moderationTemplates"),_1193,_o5(_7,[_o6(_8,_1090,_1451),_859]))])
+const _1546=_o5(_7,[_o7(_8,_1247,_1215,_o5(_7,[_o6(_8,_270,_217)]))])
+const _1547=[_o12(_1054,_1123,_o4(_5,_o3(_3,"MultiDocumentSelector"))),_1118,_1191]
+const _1548=_o3(_3,"multiDocuments")
+const _1549=_o3(_3,"jargonTerms")
+const _1550=_o5(_7,[_o4(_25,_476)])
+const _1551=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateJargonTermDataInput"))))]
+const _1552=_o5(_7,[_o6(_8,_270,_1550)])
+const _1553=_o5(_7,[_o7(_8,_o3(_3,"updateJargonTerm"),_1215,_1552)])
+const _1554=_o3(_3,"getNewJargonTerms")
+const _1555=_o3(_3,"glossaryPrompt")
+const _1556=_o4(_637,_1555)
+const _1557=_o3(_3,"examplePost")
+const _1558=_o4(_637,_1557)
+const _1559=_o3(_3,"exampleTerm")
+const _1560=_o4(_637,_1559)
+const _1561=_o3(_3,"exampleAltTerm")
+const _1562=_o4(_637,_1561)
+const _1563=_o3(_3,"exampleDefinition")
+const _1564=_o4(_637,_1563)
+const _1565=[_1125,_1118,_1191,_1338]
+const _1566=[_1184]
+const _1567=_o5(_7,[_1429,_859])
+const _1568=_o5(_7,[_o7(_8,_254,_1193,_1567)])
+const _1569=[_o12(_1054,_1123,_o4(_5,_o3(_3,"LlmConversationSelector"))),_1118,_1191]
+const _1570=_o3(_3,"llmConversations")
+const _1571=_o5(_7,[_488])
+const _1572=_o5(_7,[_o7(_8,_o3(_3,"llmConversation"),_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_493)]))]))])
+const _1573=_o4(_637,_1231)
+const _1574=_o4(_637,_754)
+const _1575=_o12(_1054,_1574,_1183)
+const _1576=_o8(_636,_754,_1574)
+const _1577=_o4(_637,_86)
+const _1578=_o12(_1054,_1577,_1058)
+const _1579=_o3(_3,"forceRefetch")
+const _1580=_o4(_637,_1579)
+const _1581=[_1578,_o12(_1054,_1580,_1083)]
+const _1582=_o3(_3,"crossSiteLinkPreview")
+const _1583=_o8(_636,_86,_1577)
+const _1584=_o8(_636,_1579,_1580)
+const _1585=_o3(_3,"includeDebug")
+const _1586=_o4(_8,_o3(_3,"imageWidth"))
+const _1587=_o4(_8,_o3(_3,"imageHeight"))
+const _1588=_o4(_8,_o3(_3,"fetchedAt"))
+const _1589=_o4(_8,_o3(_3,"nextRefreshAt"))
+const _1590=_o3(_3,"allowNull")
+const _1591=_o4(_637,_1590)
+const _1592=[_1157,_o12(_1054,_1591,_1083)]
+const _1593=[_o8(_636,_1065,_o14(_1066,[_1070,_o8(_1067,_1590,_1591)]))]
+const _1594=_o4(_637,_o3(_3,"arbitalSlug"))
+const _1595=_o5(_7,[_1290])
+const _1596=_o5(_7,[_o4(_25,_511)])
+const _1597=_o5(_7,[_o7(_8,_1488,_1193,_o5(_7,[_o6(_8,_1090,_1596),_859]))])
+const _1598=_o6(_8,_1090,_745)
+const _1599=_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_1598,_859]))])
+const _1600=_o5(_7,[_o6(_8,_270,_1596)])
+const _1601=[_1071,_o8(_636,_1590,_1149)]
+const _1602=_o5(_7,[_o6(_8,_1073,_1596)])
+const _1603=_o5(_7,[_o4(_25,_1002)])
+const _1604=_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_1603)]))])
+const _1605=[_o12(_1054,_1123,_o4(_5,_o3(_3,"MessageSelector"))),_1118,_1191]
+const _1606=_o5(_7,[_o7(_8,_494,_1193,_o5(_7,[_o6(_8,_1090,_362),_859]))])
+const _1607=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateConversationDataInput"))))]
+const _1608=_o3(_3,"updateConversation")
+const _1609=_o5(_7,[_365])
+const _1610=_o5(_7,[_o7(_8,_1608,_1215,_o5(_7,[_o6(_8,_270,_1609)]))])
+const _1611=[_o12(_1054,_1123,_o4(_5,_o3(_3,"ConversationSelector"))),_1118,_1191]
+const _1612=_o3(_3,"conversations")
+const _1613=_o5(_7,[_o4(_25,_364)])
+const _1614=_o3(_3,"GetUserBySlug")
+const _1615=_o8(_636,_11,_1134)
+const _1616=[_1615]
+const _1617=_o5(_7,[_o7(_8,_1614,_1616,_68)])
+const _1618=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateModerationTemplateDataInput"))))]
+const _1619=_o5(_7,[_o6(_8,_270,_1451)])
+const _1620=_o5(_7,[_o7(_8,_o3(_3,"updateModerationTemplate"),_1215,_1619)])
+const _1621=_o3(_3,"pronunciation")
+const _1622=_o4(_637,_1621)
+const _1623=_o5(_7,[_o4(_8,_o3(_3,"voiceId")),_131,_749,_o4(_8,_o3(_3,"previewUrl"))])
+const _1624=_o6(_8,_o3(_3,"voices"),_1623)
+const _1625=_o4(_8,_o3(_3,"modelId"))
+const _1626=_o5(_7,[_o4(_25,_549)])
+const _1627=_o4(_637,_552)
+const _1628=_o3(_3,"voice")
+const _1629=_o4(_637,_1628)
+const _1630=_o12(_1054,_1629,_o13(_1056,_o4(_5,_o3(_3,"NarrationVoiceChoiceInput"))))
+const _1631=_o8(_636,_1628,_1629)
+const _1632=_o5(_7,[_o4(_25,_551)])
+const _1633=_o3(_3,"narrationScriptId")
+const _1634=_o4(_637,_1633)
+const _1635=_o12(_1054,_1634,_1058)
+const _1636=_o8(_636,_1633,_1634)
+const _1637=_o5(_7,[_o6(_8,_1073,_308)])
+const _1638=_o3(_3,"userSlug")
+const _1639=_o4(_637,_1638)
+const _1640=_o12(_1054,_1639,_1058)
+const _1641=_o3(_3,"count")
+const _1642=_o4(_637,_1641)
+const _1643=_o12(_1054,_1642,_1077)
+const _1644=_o8(_636,_1638,_1639)
+const _1645=_o8(_636,_1641,_1642)
+const _1646=_o6(_8,_1090,_666)
+const _1647=_o5(_7,[_1646])
+const _1648=_o4(_637,_1260)
+const _1649=_o5(_7,[_o4(_8,_o3(_3,"to")),_75,_170,_415])
+const _1650=_o3(_3,"prompt")
+const _1651=_o3(_3,"notificationIds")
+const _1652=_o4(_637,_1651)
+const _1653=_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_923)]))]))])
+const _1654=_o5(_7,[_o7(_8,_635,_1072,_o5(_7,[_o6(_8,_1073,_1029)]))])
+const _1655=_o3(_3,"suggestionId")
+const _1656=_o4(_637,_1655)
+const _1657=_o5(_7,[_o4(_25,_907)])
+const _1658=_o12(_1054,_1656,_1058)
+const _1659=_o3(_3,"mode")
+const _1660=_o4(_637,_1659)
+const _1661=_o8(_636,_1655,_1656)
+const _1662=_o5(_7,[_o7(_8,_1266,_1215,_o5(_7,[_o6(_8,_270,_1603)]))])
+const _1663=_o3(_3,"getClaudeAccessLink")
+const _1664=_o3(_3,"fileUrl")
+const _1665=_o4(_637,_1664)
+const _1666=_o4(_637,_473)
+const _1667=_o12(_1054,_1666,_1058)
+const _1668=_o13(_1056,_1394)
+const _1669=_o8(_636,_473,_1666)
+const _1670=_o3(_3,"importUrlAsDraftPost")
+const _1671=_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_644)]))]))])
+const _1672=[_1118,_1405]
+const _1673=[_1121,_1408]
+const _1674=_o5(_7,[_o6(_8,_1090,_o5(_7,[_209,_o4(_8,_o3(_3,"scenario")),_o4(_8,_o3(_3,"recommId")),_o4(_8,_o3(_3,"generatedAt")),_o4(_8,_1101),_o4(_8,_o3(_3,"stickied"))]))])
+const _1675=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreatePostDataInput"))))]
+const _1676=_o3(_3,"createPost")
+const _1677=_o5(_7,[_o7(_8,_1676,_1182,_1459)])
+const _1678=_o5(_7,[_o4(_25,_705)])
+const _1679=_o6(_8,_270,_1678)
+const _1680=_o5(_7,[_o4(_25,_910)])
+const _1681=_o5(_7,[_o6(_8,_270,_1680)])
+const _1682=_o5(_7,[_o7(_8,_655,_1193,_o5(_7,[_o6(_8,_1090,_1395),_859]))])
+const _1683=_o12(_1054,_661,_1057)
+const _1684=[_1157,_1683]
+const _1685=_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_692)]))])
+const _1686=_o3(_3,"dialogueId")
+const _1687=_o4(_637,_1686)
+const _1688=_o4(_637,_o3(_3,"unreadCount"))
+const _1689=_o3(_3,"FrontpagePostScoreBreakdown")
+const _1690=_o3(_3,"activityFactorOverride")
+const _1691=_o4(_637,_1690)
+const _1692=_o5(_7,[_419,_o4(_8,_o3(_3,"value"))])
+const _1693=[_1157,_1338]
+const _1694=_o5(_7,[_o7(_8,_206,_1072,_1340)])
+const _1695=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateSplashArtCoordinateDataInput"))))]
+const _1696=_o3(_3,"createSplashArtCoordinate")
+const _1697=_o5(_7,[_o7(_8,_1696,_1182,_o5(_7,[_o6(_8,_270,_587)]))])
+const _1698=_o4(_637,_575)
+const _1699=[_o12(_1054,_1698,_1058)]
+const _1700=[_o8(_636,_575,_1698)]
+const _1701=_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_1319),_859]))])
+const _1702=_o3(_3,"flipSplashArtImage")
+const _1703=[_o12(_1054,_1123,_o4(_5,_o3(_3,"ReviewWinnerArtSelector"))),_1118,_1191]
+const _1704=_o5(_7,[_o7(_8,_o3(_3,"reviewWinnerArts"),_1193,_o5(_7,[_o6(_8,_1090,_672),_859]))])
+const _1705=_o4(_637,_130)
+const _1706=_o12(_1054,_1705,_1057)
+const _1707=_o4(_637,_376)
+const _1708=_o12(_1054,_1707,_1057)
+const _1709=_o3(_3,"private")
+const _1710=_o4(_637,_1709)
+const _1711=_o4(_637,_504)
+const _1712=_o8(_636,_130,_1705)
+const _1713=_o8(_636,_376,_1707)
+const _1714=_o3(_3,"CancelRSVPToEvent")
+const _1715=_o3(_3,"RestoreRSVPToEvent")
+const _1716=_o3(_3,"rsvp")
+const _1717=_o4(_637,_1716)
+const _1718=_o12(_1054,_638,_1057)
+const _1719=[_1144]
+const _1720=_o8(_1067,_119,_o19("NullValue"))
+const _1721=_o3(_3,"CuratedAndPopularThisWeek")
+const _1722=_o3(_3,"observeRecommendation")
+const _1723=_o3(_3,"clickRecommendation")
+const _1724=_o3(_3,"dismissRecommendation")
+const _1725=_o3(_3,"algorithm")
+const _1726=_o4(_637,_1725)
+const _1727=[_1643,_o12(_1054,_1726,_1394)]
+const _1728=_o5(_7,[_o7(_8,_o3(_3,"Recommendations"),[_1645,_o8(_636,_1725,_1726)],_o5(_7,[_o4(_25,_594)]))])
+const _1729=_o3(_3,"withConversation")
+const _1730=_o4(_637,_1729)
+const _1731=_o5(_7,[_10,_419,_o4(_8,_o3(_3,"sourceEventId")),_48])
+const _1732=_o3(_3,"researchConversation")
+const _1733=[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1525)]))]
+const _1734=_o5(_7,[_o6(_8,_1073,_232)])
+const _1735=_o3(_3,"promptHtml")
+const _1736=_o4(_637,_1735)
+const _1737=_o12(_1054,_1736,_1058)
+const _1738=_o3(_3,"activeDocumentId")
+const _1739=_o4(_637,_1738)
+const _1740=_o12(_1054,_1739,_1058)
+const _1741=[_1526,_1737,_1740]
+const _1742=_o5(_7,[_358])
+const _1743=_o5(_7,[_o7(_8,_o3(_3,"continueResearchConversation"),[_1528,_o8(_636,_1735,_1736),_o8(_636,_1738,_1739)],_1742)])
+const _1744=_o5(_7,[_o7(_8,_o3(_3,"cancelResearchConversation"),_1529,_1742)])
+const _1745=_o3(_3,"projectId")
+const _1746=_o4(_637,_1745)
+const _1747=_o12(_1054,_1746,_1058)
+const _1748=_o3(_3,"baseEnvironmentId")
+const _1749=_o4(_637,_1748)
+const _1750=_o3(_3,"runtime")
+const _1751=_o4(_637,_1750)
+const _1752=_o8(_1067,_1745,_1746)
+const _1753=_o3(_3,"kind")
+const _1754=[_1747]
+const _1755=_o3(_3,"researchDocuments")
+const _1756=_o14(_1066,[_1752])
+const _1757=_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"byProject"),_1756)]))
+const _1758=_o8(_636,_856,_o3(_1102,"200"))
+const _1759=[_1757,_1758]
+const _1760=_o4(_637,_13)
+const _1761=_o12(_1054,_1760,_1057)
+const _1762=_o8(_1067,_13,_1760)
+const _1763=_o5(_7,[_10,_14,_48])
+const _1764=[_1131,_1761]
+const _1765=_o3(_3,"updateResearchDocument")
+const _1766=[_1133,_o8(_636,_270,_o14(_1066,[_1762]))]
+const _1767=_o5(_7,[_o6(_8,_270,_232)])
+const _1768=_o3(_3,"updateResearchConversation")
+const _1769=_o3(_3,"icon")
+const _1770=_o4(_637,_1769)
+const _1771=[_1131,_o12(_1054,_1770,_1057)]
+const _1772=[_1133,_o8(_636,_270,_o14(_1066,[_o8(_1067,_1769,_1770)]))]
+const _1773=_o4(_8,_1769)
+const _1774=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_1773]))])
+const _1775=_o3(_3,"orderedIds")
+const _1776=_o4(_637,_1775)
+const _1777=_o8(_636,_1745,_1746)
+const _1778=_o4(_8,_o3(_3,"success"))
+const _1779=_o5(_7,[_1778])
+const _1780=_o4(_637,_418)
+const _1781=_o3(_3,"updateResearchEnvironment")
+const _1782=_o3(_3,"archived")
+const _1783=_o4(_637,_1782)
+const _1784=[_1131,_o12(_1054,_1783,_1084)]
+const _1785=[_1133,_o8(_636,_270,_o14(_1066,[_o8(_1067,_1782,_1783)]))]
+const _1786=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_o4(_8,_1782)]))])
+const _1787=[_1777]
+const _1788=_o4(_8,_o3(_3,"lastActivityAt"))
+const _1789=_o5(_7,[_10,_14,_749,_48])
+const _1790=_o4(_637,_429)
+const _1791=_o4(_637,_1163)
+const _1792=_o8(_636,_1163,_1791)
+const _1793=[_1792]
+const _1794=_o3(_3,"toolUseId")
+const _1795=_o4(_637,_1794)
+const _1796=_o3(_3,"answersJson")
+const _1797=_o4(_637,_1796)
+const _1798=_o3(_3,"path")
+const _1799=_o4(_637,_1798)
+const _1800=[_1528,_o8(_636,_1798,_1799)]
+const _1801=_o4(_8,_1798)
+const _1802=_o4(_8,_o3(_3,"running"))
+const _1803=_o4(_8,_1753)
+const _1804=_o4(_8,_o3(_3,"size"))
+const _1805=_o3(_3,"before")
+const _1806=_o4(_637,_1805)
+const _1807=_o8(_636,_1805,_1806)
+const _1808=_o3(_3,"researchConversations")
+const _1809=[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"byProjectArchived"),_1756)])),_1758]
+const _1810=_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_14,_1773,_1788,_o4(_8,_o3(_3,"entrypointKind")),_o4(_8,_o3(_3,"entrypointDocumentId"))]))])
+const _1811=_o3(_3,"researchEnvironments")
+const _1812=_o5(_7,[_o6(_8,_1090,_1731)])
+const _1813=_o3(_3,"GetAllReviewWinners")
+const _1814=_o5(_7,[_o6(_8,_1813,_o5(_7,[_o4(_25,_590)]))])
+const _1815=_o4(_637,_1650)
+const _1816=_o5(_7,[_o4(_25,_615)])
+const _1817=_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_1816),_859]))])
+const _1818=[_o12(_1054,_1123,_o4(_5,_o3(_3,"ReviewVoteSelector"))),_1118,_1191]
+const _1819=_o5(_7,[_o7(_8,_1509,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_752)])),_859]))])
+const _1820=_o3(_3,"electionName")
+const _1821=_o4(_637,_1820)
+const _1822=_o12(_1054,_1821,_1058)
+const _1823=[_1822]
+const _1824=_o8(_636,_1820,_1821)
+const _1825=[_1824]
+const _1826=_o3(_3,"x")
+const _1827=_o3(_3,"y")
+const _1828=_o3(_3,"theta")
+const _1829=_o5(_7,[_20,_31,_o4(_8,_1826),_o4(_8,_1827),_o4(_8,_1828)])
+const _1830=_o3(_3,"AddGivingSeasonHeart")
+const _1831=_o4(_637,_1826)
+const _1832=_o13(_1056,_1080)
+const _1833=_o4(_637,_1827)
+const _1834=_o4(_637,_1828)
+const _1835=_o3(_3,"RemoveGivingSeasonHeart")
+const _1836=_o3(_3,"submitReviewVote")
+const _1837=_o4(_637,_616)
+const _1838=_o3(_3,"quadraticChange")
+const _1839=_o4(_637,_1838)
+const _1840=_o3(_3,"newQuadraticScore")
+const _1841=_o4(_637,_1840)
+const _1842=_o4(_637,_215)
+const _1843=_o4(_637,_756)
+const _1844=_o3(_3,"RevisionsDiff")
+const _1845=_o3(_3,"beforeRev")
+const _1846=_o4(_637,_1845)
+const _1847=_o3(_3,"afterRev")
+const _1848=_o4(_637,_1847)
+const _1849=_o3(_3,"trim")
+const _1850=_o4(_637,_1849)
+const _1851=_o3(_3,"launchCode")
+const _1852=_o4(_637,_1851)
+const _1853=_o5(_7,[_1646,_859])
+const _1854=[_o12(_1054,_1123,_o4(_5,_o3(_3,"PetrovDayActionSelector"))),_1118,_1191]
+const _1855=_o5(_7,[_o4(_25,_562)])
+const _1856=_o5(_7,[_o7(_8,_o3(_3,"petrovDayActions"),_1193,_o5(_7,[_o6(_8,_1090,_1855),_859]))])
+const _1857=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreatePetrovDayActionDataInput"))))]
+const _1858=_o5(_7,[_o7(_8,_o3(_3,"createPetrovDayAction"),_1182,_o5(_7,[_o6(_8,_270,_1855)]))])
+const _1859=_o3(_3,"petrov2024checkIfNuked")
+const _1860=_o4(_637,_114)
+const _1861=[_o12(_1054,_1860,_1058)]
+const _1862=[_o8(_636,_114,_1860)]
+const _1863=_o6(_8,_254,_745)
+const _1864=_o4(_637,_o3(_3,"draftsSelector"))
+const _1865=_o4(_637,_o3(_3,"publishedSelector"))
+const _1866=_o5(_7,[_1598])
+const _1867=_o12(_1054,_1123,_o4(_5,_o3(_3,"ChapterSelector")))
+const _1868=[_1127,_1121,_1253]
+const _1869=_o5(_7,[_o4(_25,_283)])
+const _1870=_o5(_7,[_o4(_25,_812)])
+const _1871=_o5(_7,[_o6(_8,_270,_1869)])
+const _1872=_o3(_3,"chapterId")
+const _1873=_o4(_637,_1872)
+const _1874=_o3(_3,"fromChapterId")
+const _1875=_o4(_637,_1874)
+const _1876=_o3(_3,"toChapterId")
+const _1877=_o4(_637,_1876)
+const _1878=_o3(_3,"toIndex")
+const _1879=_o4(_637,_1878)
+const _1880=_o5(_7,[_o6(_8,_270,_302)])
+const _1881=_o3(_3,"bookId")
+const _1882=_o4(_637,_1881)
+const _1883=[_1867,_1118,_1191]
+const _1884=_o5(_7,[_o7(_8,_258,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_284])),_859]))])
+const _1885=_o5(_7,[_305])
+const _1886=_o12(_1054,_661,_1058)
+const _1887=_o5(_7,[_o6(_8,_270,_666)])
+const _1888=_o3(_3,"updateContinueReading")
+const _1889=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateSpotlightDataInput"))))]
+const _1890=_o3(_3,"updateSpotlight")
+const _1891=_o5(_7,[_o4(_25,_820)])
+const _1892=_o5(_7,[_o6(_8,_270,_1891)])
+const _1893=[_o12(_1054,_1123,_o4(_5,_o3(_3,"SpotlightSelector"))),_1118,_1191]
+const _1894=_o5(_7,[_o7(_8,_o3(_3,"spotlights"),_1193,_o5(_7,[_o6(_8,_1090,_1045),_859]))])
+const _1895=_o3(_3,"spotlightId")
+const _1896=_o4(_637,_1895)
+const _1897=[_o12(_1054,_1896,_1057)]
+const _1898=_o3(_3,"publishAndDeDuplicateSpotlight")
+const _1899=_o3(_3,"SuggestedFeedSubscriptionUsers")
+const _1900=_o3(_3,"reviewCommentForAlignment")
+const _1901=_o4(_637,_480)
+const _1902=_o12(_1054,_1901,_1084)
+const _1903=_o8(_636,_480,_1901)
+const _1904=_o3(_3,"reviewPostForAlignment")
+const _1905=_o5(_7,[_o7(_8,_1266,_1215,_o5(_7,[_o6(_8,_270,_401)]))])
+const _1906=_o12(_1054,_1156,_o13(_1056,_o4(_5,_o3(_3,"ContentCollectionName"))))
+const _1907=[_1062,_1906]
+const _1908=[_1161,_1160]
+const _1909=_o5(_7,[_o4(_25,_942)])
+const _1910=_o3(_3,"ipAddress")
+const _1911=_o4(_637,_1910)
+const _1912=_o3(_3,"createModeratorAction")
+const _1913=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateModeratorActionDataInput"))))]
+const _1914=_o5(_7,[_o6(_8,_270,_391)])
+const _1915=_o5(_7,[_o7(_8,_1912,_1182,_1914)])
+const _1916=_o6(_8,_1090,_401)
+const _1917=_o5(_7,[_1916,_859])
+const _1918=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateModeratorActionDataInput"))))]
+const _1919=_o3(_3,"updateModeratorAction")
+const _1920=_o5(_7,[_o7(_8,_1919,_1215,_1914)])
+const _1921=_o5(_7,[_o4(_25,_744)])
+const _1922=_o5(_7,[_o6(_8,_270,_1921)])
+const _1923=_o5(_7,[_o4(_25,_627)])
+const _1924=[_1197,_1118]
+const _1925=_o5(_7,[_o7(_8,_1912,_1182,_1887)])
+const _1926=_o12(_1054,_1123,_o4(_5,_o3(_3,"TagRelSelector")))
+const _1927=[_1926,_1118,_1191]
+const _1928=_o6(_8,_1090,_1029)
+const _1929=_o5(_7,[_o7(_8,_449,_1193,_o5(_7,[_1928,_859]))])
+const _1930=_o5(_7,[_o4(_25,_890)])
+const _1931=_o5(_7,[_o7(_8,_1334,_1215,_o5(_7,[_o6(_8,_270,_1930)]))])
+const _1932=_o6(_8,_1090,_1930)
+const _1933=_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_1932,_859]))])
+const _1934=_o8(_636,_1189,_1149)
+const _1935=_o3(_3,"supermodQueueUsers")
+const _1936=_o5(_7,[_o6(_8,_1073,_401)])
+const _1937=_o3(_3,"reports")
+const _1938=_o6(_8,_1090,_1921)
+const _1939=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateReportDataInput"))))]
+const _1940=_o3(_3,"updateReport")
+const _1941=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateUserRateLimitDataInput"))))]
+const _1942=_o3(_3,"updateUserRateLimit")
+const _1943=_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_912)]))])
+const _1944=_o5(_7,[_o6(_8,_270,_397)])
+const _1945=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateUserRateLimitDataInput"))))]
+const _1946=_o3(_3,"createUserRateLimit")
+const _1947=_o4(_637,_o3(_3,"userLimit"))
+const _1948=_o4(_637,_o3(_3,"reviewQueueLimit"))
+const _1949=_o4(_637,_o3(_3,"postLimit"))
+const _1950=_o8(_636,_856,_1949)
+const _1951=_o3(_3,"openAppeals")
+const _1952=_o3(_3,"unreviewedTags")
+const _1953=[_1718,_1176]
+const _1954=_o3(_3,"addOrUpvoteTag")
+const _1955=[_639,_916]
+const _1956=_o5(_7,[_o7(_8,_1954,_1955,_450)])
+const _1957=_o3(_3,"extendedVote")
+const _1958=_o4(_637,_1957)
+const _1959=[_1157,_1362,_o12(_1054,_1958,_1394)]
+const _1960=_o3(_3,"performVoteTagRel")
+const _1961=[_1161,_1365,_o8(_636,_1957,_1958)]
+const _1962=_o6(_8,_1368,_640)
+const _1963=_o4(_637,_178)
+const _1964=_o12(_1054,_1963,_1058)
+const _1965=_o3(_3,"messageContent")
+const _1966=_o4(_637,_1965)
+const _1967=_o3(_3,"rejectContentAndRemoveUserFromQueue")
+const _1968=_o8(_636,_178,_1963)
+const _1969=_o4(_637,_943)
+const _1970=_o3(_3,"since")
+const _1971=_o4(_637,_1970)
+const _1972=_o13(_1056,_1379)
+const _1973=[_1186]
+const _1974=_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_269,_20,_288]))])
+const _1975=_o3(_3,"addModeratorNote")
+const _1976=_o3(_3,"note")
+const _1977=_o4(_637,_1976)
+const _1978=_o6(_8,_1090,_436)
+const _1979=_o3(_3,"slugs")
+const _1980=_o4(_637,_1979)
+const _1981=_o5(_7,[_o4(_25,_894)])
+const _1982=_o5(_7,[_o6(_8,_1073,_436)])
+const _1983=_o5(_7,[_o7(_8,_161,_1072,_1982)])
+const _1984=_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_o6(_8,_1090,_1335),_859]))])
+const _1985=_o5(_7,[_o7(_8,_161,_1072,_1342)])
+const _1986=_o3(_3,"reorderSummaries")
+const _1987=_o4(_637,_536)
+const _1988=_o3(_3,"parentDocumentCollectionName")
+const _1989=_o4(_637,_1988)
+const _1990=_o3(_3,"summaryIds")
+const _1991=_o4(_637,_1990)
+const _1992=[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateMultiDocumentDataInput"))))]
+const _1993=_o3(_3,"updateMultiDocument")
+const _1994=_o5(_7,[_o6(_8,_270,_781)])
+const _1995=[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateMultiDocumentDataInput"))))]
+const _1996=_o3(_3,"createMultiDocument")
+const _1997=_o3(_3,"after")
+const _1998=_o4(_637,_1997)
+const _1999=_o5(_7,[_o6(_8,_270,_846)])
+const _2000=_o3(_3,"tagFlag")
+const _2001=_o3(_3,"mergeTags")
+const _2002=_o3(_3,"sourceTagId")
+const _2003=_o4(_637,_2002)
+const _2004=_o3(_3,"targetTagId")
+const _2005=_o4(_637,_2004)
+const _2006=_o3(_3,"transferSubtags")
+const _2007=_o4(_637,_2006)
+const _2008=_o3(_3,"redirectSource")
+const _2009=_o4(_637,_2008)
+const _2010=_o3(_3,"promoteLensToMain")
+const _2011=_o3(_3,"lensId")
+const _2012=_o4(_637,_2011)
+const _2013=_o4(_637,_895)
+const _2014=_o3(_3,"searchTagIds")
+const _2015=_o4(_637,_2014)
+const _2016=_o5(_7,[_o6(_8,_270,_o5(_7,[_791]))])
+const _2017=[_1516,_1118]
+const _2018=_o6(_8,_1090,_1330)
+const _2019=[_1516,_1118,_1478]
+const _2020=[_1516,_1118,_1338,_1478]
+const _2021=[_1135,_1373]
+const _2022=_o3(_3,"TagPreview")
+const _2023=[_1615,_731]
+const _2024=_o6(_8,_796,_781)
+const _2025=_o5(_7,[_o4(_25,_841)])
+const _2026=_o5(_7,[_o6(_8,_1073,_o5(_7,[_236]))])
+const _2027=[_o8(_636,_1065,_o14(_1066,[_o8(_1067,_1068,_1322)]))]
+const _2028=_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_612)]))])
+const _2029=_o3(_3,"createUltraFeedEvent")
+const _2030=_o3(_3,"updateUltraFeedEvent")
+const _2031=_o3(_3,"connectCrossposter")
+const _2032=_o12(_1054,_1791,_1057)
+const _2033=[_2032]
+const _2034=_o3(_3,"useEmailToken")
+const _2035=_o3(_3,"sendEventTriggeredDM")
+const _2036=_o3(_3,"AirtableLeaderboards")
+const _2037=_o3(_3,"login")
+const _2038=_o4(_637,_49)
+const _2039=_o12(_1054,_2038,_1057)
+const _2040=_o3(_3,"password")
+const _2041=_o4(_637,_2040)
+const _2042=_o12(_1054,_2041,_1057)
+const _2043=_o8(_636,_49,_2038)
+const _2044=_o8(_636,_2040,_2041)
+const _2045=_o3(_3,"signup")
+const _2046=_o3(_3,"subscribeToCurated")
+const _2047=_o4(_637,_2046)
+const _2048=_o3(_3,"reCaptchaToken")
+const _2049=_o4(_637,_2048)
+const _2050=_o4(_637,_997)
+const _2051=_o3(_3,"resetPassword")
+const _2052=_o3(_3,"args")
+const _2053=_o4(_637,_2052)
+const _2054=_o4(_637,_1148)
+const _2055=_o4(_637,_169)
+const _2056=_o3(_3,"UsersSearchForMerge")
+const _2057=_o3(_3,"MergeAccounts")
+const _2058=_o4(_637,_380)
+const _2059=_o3(_3,"targetUserId")
+const _2060=_o4(_637,_2059)
+const _2061=_o3(_3,"dryRun")
+const _2062=_o4(_637,_2061)
+const _2063=_o3(_3,"SoftDeleteUser")
+const _2064=_o5(_7,[_o7(_8,_1614,_1616,_1603)])
+const _2065=_o3(_3,"performVoteRevision")
+const _2066=_o3(_3,"performVoteTag")
+const _2067=_o3(_3,"performVoteMultiDocument")
+const _2068=_o3(_3,"performVoteMessage")
+const _2069=_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_682]))]))])
+const _2070=_o3(_3,"Lightcone2024FundraiserStripeAmounts")
+const _2071=_o3(_3,"Lightcone2025FundraiserAirtableAmounts")
+const _2072=[_o12(_1054,_1226,_o4(_5,_o3(_3,"MultiPostInput")))]
+const _2073=[_o12(_1054,_1226,_o4(_5,_o3(_3,"MultiCommentInput")))]
+const _2074=_o4(_637,_937)
+const _2075=_o12(_1054,_1226,_o4(_5,_o3(_3,"SinglePostInput")))
+const _2076=[_2075]
+const _2077=_o5(_7,[_10,_14,_330])
 /* eslint-disable */
 // @ts-nocheck
 import { TypedDocumentNode as DocumentNode } from '@graphql-typed-document-node/core';
@@ -2721,6 +2759,16 @@ export type CommentModeratorActionsActiveCommentModeratorActionsInput = {
   limit?: InputMaybe<Scalars['String']['input']>;
 };
 
+export type CommentNotificationFilterFacts = {
+  __typename?: 'CommentNotificationFilterFacts';
+  commentKarma: Scalars['Float']['output'];
+  commenterIsFollowed: Scalars['Boolean']['output'];
+  commenterKarma: Scalars['Float']['output'];
+  downthreadOnMyPost: Scalars['Boolean']['output'];
+  replyToMyComment: Scalars['Boolean']['output'];
+  topLevelOnMyPost: Scalars['Boolean']['output'];
+};
+
 export type CommentOutput = {
   __typename?: 'CommentOutput';
   data: Maybe<Comment>;
@@ -3255,10 +3303,9 @@ export type Conversation = {
   messageCount: Scalars['Float']['output'];
   moderator: Maybe<Scalars['Boolean']['output']>;
   moderatorReplyWaitingSince: Maybe<Scalars['Date']['output']>;
+  nonStaffParticipants: Maybe<Array<User>>;
   participantIds: Maybe<Array<Scalars['String']['output']>>;
   participants: Maybe<Array<User>>;
-  rejectedComments: Maybe<Array<Comment>>;
-  rejectedPosts: Maybe<Array<Post>>;
   rejectionAppeal: Maybe<RejectionAppeal>;
   schemaVersion: Scalars['Float']['output'];
   title: Maybe<Scalars['String']['output']>;
@@ -3987,6 +4034,7 @@ export type CreateUserDataInput = {
   howOthersCanHelpMe?: InputMaybe<CreateRevisionDataInput>;
   isAdmin?: InputMaybe<Scalars['Boolean']['input']>;
   jobTitle?: InputMaybe<Scalars['String']['input']>;
+  justifiedText?: InputMaybe<Scalars['Boolean']['input']>;
   karmaChangeBatchStart?: InputMaybe<Scalars['Date']['input']>;
   karmaChangeLastOpened?: InputMaybe<Scalars['Date']['input']>;
   karmaChangeNotifierSettings?: InputMaybe<Scalars['JSON']['input']>;
@@ -6149,6 +6197,7 @@ export type Mutation = {
   RSVPToEvent: Maybe<Post>;
   RefreshDbSettings: Maybe<Scalars['Boolean']['output']>;
   RemoveGivingSeasonHeart: Array<GivingSeasonHeart>;
+  RestoreRSVPToEvent: Maybe<Post>;
   SoftDeleteUser: Scalars['Boolean']['output'];
   UpdateSearchSynonyms: Array<Scalars['String']['output']>;
   UserExpandFrontpageSection: Maybe<Scalars['Boolean']['output']>;
@@ -6159,6 +6208,7 @@ export type Mutation = {
   addTags: Maybe<Scalars['Boolean']['output']>;
   adminSendBulkEmail: AdminSendBulkEmailResult;
   adminSendTestEmail: AdminSendTestEmailResult;
+  alignNarrationRecording: NarrationRecordingAlignment;
   alignmentComment: Maybe<Comment>;
   alignmentPost: Maybe<Post>;
   analyticsEvent: Maybe<Scalars['Boolean']['output']>;
@@ -6210,6 +6260,7 @@ export type Mutation = {
   fireResearchConversation: Maybe<ResearchConversationOutput>;
   flipSplashArtImage: Maybe<Scalars['Boolean']['output']>;
   generateCoverImagesForPost: Maybe<Array<Maybe<ReviewWinnerArt>>>;
+  generateNarrationSegmentAudio: NarrationSegmentAudio;
   getClaudeAccessLink: Maybe<Scalars['String']['output']>;
   getNewJargonTerms: Maybe<Array<Maybe<JargonTerm>>>;
   importUrlAsDraftPost: ExternalPostImportData;
@@ -6235,6 +6286,9 @@ export type Mutation = {
   performVoteRevision: Maybe<VoteResultRevision>;
   performVoteTag: Maybe<VoteResultTag>;
   performVoteTagRel: Maybe<VoteResultTagRel>;
+  prepareCommentNarration: NarrationScript;
+  prepareNarration: NarrationScript;
+  previewNarrationNamePronunciation: Scalars['String']['output'];
   promoteLensToMain: Maybe<Scalars['Boolean']['output']>;
   publishAndDeDuplicateSpotlight: Maybe<Spotlight>;
   publishHomePageDesign: Maybe<HomePageDesignMutationOutput>;
@@ -6294,7 +6348,7 @@ export type Mutation = {
   updateModeratorAction: Maybe<ModeratorActionOutput>;
   updateMultiDocument: Maybe<MultiDocumentOutput>;
   updateNotification: Maybe<NotificationOutput>;
-  updatePost: Maybe<PostOutput>;
+  updatePost: Maybe<UpdatePostOutput>;
   updateRSSFeed: Maybe<RSSFeedOutput>;
   updateRejectionAppeal: Maybe<RejectionAppealOutput>;
   updateReport: Maybe<ReportOutput>;
@@ -6391,6 +6445,12 @@ export type MutationRemoveGivingSeasonHeartArgs = {
 };
 
 
+export type MutationRestoreRSVPToEventArgs = {
+  postId: Scalars['String']['input'];
+  rsvp: RSVPInput;
+};
+
+
 export type MutationSoftDeleteUserArgs = {
   userId: Scalars['String']['input'];
 };
@@ -6444,6 +6504,11 @@ export type MutationadminSendBulkEmailArgs = {
 
 export type MutationadminSendTestEmailArgs = {
   input: AdminSendTestEmailInput;
+};
+
+
+export type MutationalignNarrationRecordingArgs = {
+  narrationScriptId: Scalars['String']['input'];
 };
 
 
@@ -6714,6 +6779,12 @@ export type MutationgenerateCoverImagesForPostArgs = {
 };
 
 
+export type MutationgenerateNarrationSegmentAudioArgs = {
+  narrationSegmentId: Scalars['String']['input'];
+  voice: NarrationVoiceChoiceInput;
+};
+
+
 export type MutationgetNewJargonTermsArgs = {
   exampleAltTerm?: InputMaybe<Scalars['String']['input']>;
   exampleDefinition?: InputMaybe<Scalars['String']['input']>;
@@ -6860,6 +6931,22 @@ export type MutationperformVoteTagRelArgs = {
   documentId?: InputMaybe<Scalars['String']['input']>;
   extendedVote?: InputMaybe<Scalars['JSON']['input']>;
   voteType?: InputMaybe<Scalars['String']['input']>;
+};
+
+
+export type MutationprepareCommentNarrationArgs = {
+  commentId: Scalars['String']['input'];
+};
+
+
+export type MutationprepareNarrationArgs = {
+  postId: Scalars['String']['input'];
+};
+
+
+export type MutationpreviewNarrationNamePronunciationArgs = {
+  pronunciation: Scalars['String']['input'];
+  userId: Scalars['String']['input'];
 };
 
 
@@ -7345,6 +7432,102 @@ export type MyDialoguesResult = {
   results: Array<Post>;
 };
 
+export type NarrationAdminOptions = {
+  __typename?: 'NarrationAdminOptions';
+  models: Array<NarrationModel>;
+  voices: Array<NarrationVoice>;
+};
+
+export type NarrationImageDescription = {
+  __typename?: 'NarrationImageDescription';
+  _id: Scalars['String']['output'];
+  createdAt: Scalars['Date']['output'];
+};
+
+export type NarrationModel = {
+  __typename?: 'NarrationModel';
+  description: Maybe<Scalars['String']['output']>;
+  modelId: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+};
+
+export type NarrationOptions = {
+  __typename?: 'NarrationOptions';
+  adminOptions: Maybe<NarrationAdminOptions>;
+  voices: Array<NarrationVoice>;
+};
+
+export type NarrationRecording = {
+  __typename?: 'NarrationRecording';
+  _id: Scalars['String']['output'];
+  audioUrl: Scalars['String']['output'];
+  createdAt: Scalars['Date']['output'];
+  durationMs: Scalars['Int']['output'];
+  postId: Scalars['String']['output'];
+};
+
+export type NarrationRecordingAlignment = {
+  __typename?: 'NarrationRecordingAlignment';
+  _id: Scalars['String']['output'];
+  createdAt: Scalars['Date']['output'];
+  narrationRecordingId: Scalars['String']['output'];
+  narrationScriptId: Scalars['String']['output'];
+  timingsUrl: Maybe<Scalars['String']['output']>;
+};
+
+export type NarrationScript = {
+  __typename?: 'NarrationScript';
+  _id: Scalars['String']['output'];
+  createdAt: Scalars['Date']['output'];
+  preprocessorVersion: Scalars['Int']['output'];
+  revisionId: Scalars['String']['output'];
+  scriptUrl: Maybe<Scalars['String']['output']>;
+  segments: Array<NarrationSegment>;
+};
+
+export type NarrationSegment = {
+  __typename?: 'NarrationSegment';
+  _id: Scalars['String']['output'];
+  characterCount: Scalars['Int']['output'];
+  createdAt: Scalars['Date']['output'];
+  endBlockIndex: Scalars['Int']['output'];
+  narrationScriptId: Scalars['String']['output'];
+  segmentIndex: Scalars['Int']['output'];
+  startBlockIndex: Scalars['Int']['output'];
+};
+
+export type NarrationSegmentAudio = {
+  __typename?: 'NarrationSegmentAudio';
+  _id: Scalars['String']['output'];
+  audioUrl: Maybe<Scalars['String']['output']>;
+  billedCharacters: Maybe<Scalars['Int']['output']>;
+  createdAt: Scalars['Date']['output'];
+  durationMs: Maybe<Scalars['Int']['output']>;
+  elevenLabsRequestId: Maybe<Scalars['String']['output']>;
+  modelId: Scalars['String']['output'];
+  narrationSegmentId: Scalars['String']['output'];
+  similarityBoost: Scalars['Float']['output'];
+  speed: Scalars['Float']['output'];
+  stability: Scalars['Float']['output'];
+  style: Scalars['Float']['output'];
+  timingsUrl: Maybe<Scalars['String']['output']>;
+  userId: Maybe<Scalars['String']['output']>;
+  voiceId: Scalars['String']['output'];
+};
+
+export type NarrationVoice = {
+  __typename?: 'NarrationVoice';
+  description: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  previewUrl: Scalars['String']['output'];
+  voiceId: Scalars['String']['output'];
+};
+
+export type NarrationVoiceChoiceInput = {
+  modelId: Scalars['String']['input'];
+  voiceId: Scalars['String']['input'];
+};
+
 export type NetKarmaChangesForAuthorsOverPeriod = {
   __typename?: 'NetKarmaChangesForAuthorsOverPeriod';
   netKarma: Maybe<Scalars['Int']['output']>;
@@ -7724,6 +7907,7 @@ export type Post = {
   mongoLocation: Maybe<Scalars['JSON']['output']>;
   mostRecentPublishedDialogueResponseDate: Maybe<Scalars['Date']['output']>;
   myEditorAccess: Scalars['String']['output'];
+  narrationRecording: Maybe<NarrationRecording>;
   nextDayReminderSent: Scalars['Boolean']['output'];
   nextPost: Maybe<Post>;
   noIndex: Scalars['Boolean']['output'];
@@ -9705,6 +9889,7 @@ export type Query = {
   comment: Maybe<SingleCommentOutput>;
   commentModeratorAction: Maybe<SingleCommentModeratorActionOutput>;
   commentModeratorActions: Maybe<MultiCommentModeratorActionOutput>;
+  commentNotificationFilterHistory: Array<CommentNotificationFilterFacts>;
   comments: Maybe<MultiCommentOutput>;
   conversation: Maybe<SingleConversationOutput>;
   conversations: Maybe<MultiConversationOutput>;
@@ -9758,6 +9943,9 @@ export type Query = {
   multiDocuments: Maybe<MultiMultiDocumentOutput>;
   myHomePageDesignSummaries: Array<HomePageDesignSummary>;
   myHomePageDesigns: Array<HomePageDesign>;
+  narrationOptions: NarrationOptions;
+  narrationSegmentAudios: Array<NarrationSegmentAudio>;
+  narrationSelectableVoices: Array<NarrationVoice>;
   notification: Maybe<SingleNotificationOutput>;
   notifications: Maybe<MultiNotificationOutput>;
   petrov2024checkIfNuked: Maybe<Scalars['Boolean']['output']>;
@@ -10332,6 +10520,11 @@ export type QuerycommentModeratorActionsArgs = {
 };
 
 
+export type QuerycommentNotificationFilterHistoryArgs = {
+  userId: Scalars['String']['input'];
+};
+
+
 export type QuerycommentsArgs = {
   enableTotal?: InputMaybe<Scalars['Boolean']['input']>;
   input?: InputMaybe<MultiCommentInput>;
@@ -10666,6 +10859,12 @@ export type QuerymultiDocumentsArgs = {
 
 export type QuerymyHomePageDesignsArgs = {
   limit?: InputMaybe<Scalars['Int']['input']>;
+};
+
+
+export type QuerynarrationSegmentAudiosArgs = {
+  narrationScriptId: Scalars['String']['input'];
+  voice: NarrationVoiceChoiceInput;
 };
 
 
@@ -11244,6 +11443,15 @@ export type RSSFeedsUsersFeedInput = {
   userId?: InputMaybe<Scalars['String']['input']>;
 };
 
+export type RSVPInput = {
+  createdAt: Scalars['Date']['input'];
+  email?: InputMaybe<Scalars['String']['input']>;
+  name: Scalars['String']['input'];
+  nonPublic?: InputMaybe<Scalars['Boolean']['input']>;
+  response: Scalars['String']['input'];
+  userId?: InputMaybe<Scalars['String']['input']>;
+};
+
 export type ReactPaletteStyle =
   | 'gridView'
   | 'listView';
@@ -11801,6 +12009,7 @@ export type Revision = {
   lens: Maybe<MultiDocument>;
   markdown: Maybe<Scalars['String']['output']>;
   originalContents: ContentType;
+  originalContentsId: Maybe<Scalars['String']['output']>;
   plaintextDescription: Scalars['String']['output'];
   plaintextMainText: Scalars['String']['output'];
   post: Maybe<Post>;
@@ -11820,6 +12029,13 @@ export type Revision = {
 
 export type RevisionhtmlHighlightStartingAtHashArgs = {
   hash?: InputMaybe<Scalars['String']['input']>;
+};
+
+export type RevisionOriginalContent = {
+  __typename?: 'RevisionOriginalContent';
+  _id: Scalars['String']['output'];
+  createdAt: Scalars['Date']['output'];
+  originalContents: Maybe<Scalars['JSON']['output']>;
 };
 
 export type RevisionOutput = {
@@ -13766,6 +13982,12 @@ export type UpdatePostInput = {
   selector: SelectorInput;
 };
 
+export type UpdatePostOutput = {
+  __typename?: 'UpdatePostOutput';
+  crosspostUpdateWarning: Maybe<Scalars['String']['output']>;
+  data: Maybe<Post>;
+};
+
 export type UpdateRSSFeedDataInput = {
   displayFullContent?: InputMaybe<Scalars['Boolean']['input']>;
   importAsDraft?: InputMaybe<Scalars['Boolean']['input']>;
@@ -14022,6 +14244,7 @@ export type UpdateUserDataInput = {
   blueskyProfileURL?: InputMaybe<Scalars['String']['input']>;
   careerStage?: InputMaybe<Array<Scalars['String']['input']>>;
   collapseModerationGuidelines?: InputMaybe<Scalars['Boolean']['input']>;
+  commentNotificationFilter?: InputMaybe<Scalars['String']['input']>;
   commentSorting?: InputMaybe<Scalars['String']['input']>;
   commentingOnOtherUsersDisabled?: InputMaybe<Scalars['Boolean']['input']>;
   conversationsDisabled?: InputMaybe<Scalars['Boolean']['input']>;
@@ -14052,6 +14275,7 @@ export type UpdateUserDataInput = {
   hiddenPostsMetadata?: InputMaybe<Array<PostMetadataInput>>;
   hideAFNonMemberInitialWarning?: InputMaybe<Scalars['Boolean']['input']>;
   hideActiveDialogueUsers?: InputMaybe<Scalars['Boolean']['input']>;
+  hideCommentNotificationFilterSuggestion?: InputMaybe<Scalars['Boolean']['input']>;
   hideCommunitySection?: InputMaybe<Scalars['Boolean']['input']>;
   hideDialogueFacilitation?: InputMaybe<Scalars['Boolean']['input']>;
   hideElicitPredictions?: InputMaybe<Scalars['Boolean']['input']>;
@@ -14074,6 +14298,7 @@ export type UpdateUserDataInput = {
   howOthersCanHelpMe?: InputMaybe<CreateRevisionDataInput>;
   isAdmin?: InputMaybe<Scalars['Boolean']['input']>;
   jobTitle?: InputMaybe<Scalars['String']['input']>;
+  justifiedText?: InputMaybe<Scalars['Boolean']['input']>;
   karmaChangeBatchStart?: InputMaybe<Scalars['Date']['input']>;
   karmaChangeLastOpened?: InputMaybe<Scalars['Date']['input']>;
   karmaChangeNotifierSettings?: InputMaybe<Scalars['JSON']['input']>;
@@ -14090,6 +14315,8 @@ export type UpdateUserDataInput = {
   moderationGuidelines?: InputMaybe<CreateRevisionDataInput>;
   moderationStyle?: InputMaybe<Scalars['String']['input']>;
   moderatorAssistance?: InputMaybe<Scalars['Boolean']['input']>;
+  narrationNamePronunciation?: InputMaybe<Scalars['String']['input']>;
+  narrationVoiceId?: InputMaybe<Scalars['String']['input']>;
   nearbyEventsNotifications?: InputMaybe<Scalars['Boolean']['input']>;
   nearbyEventsNotificationsLocation?: InputMaybe<Scalars['JSON']['input']>;
   nearbyEventsNotificationsRadius?: InputMaybe<Scalars['Float']['input']>;
@@ -14300,6 +14527,7 @@ export type User = {
   coauthoredPostCount: Scalars['Float']['output'];
   collapseModerationGuidelines: Maybe<Scalars['Boolean']['output']>;
   commentCount: Scalars['Float']['output'];
+  commentNotificationFilter: Maybe<Scalars['String']['output']>;
   commentSorting: Maybe<Scalars['String']['output']>;
   commentingOnOtherUsersDisabled: Maybe<Scalars['Boolean']['output']>;
   conversationsDisabled: Maybe<Scalars['Boolean']['output']>;
@@ -14341,6 +14569,7 @@ export type User = {
   hiddenPostsMetadata: Maybe<Array<PostMetadataOutput>>;
   hideAFNonMemberInitialWarning: Maybe<Scalars['Boolean']['output']>;
   hideActiveDialogueUsers: Maybe<Scalars['Boolean']['output']>;
+  hideCommentNotificationFilterSuggestion: Maybe<Scalars['Boolean']['output']>;
   hideCommunitySection: Scalars['Boolean']['output'];
   hideDialogueFacilitation: Maybe<Scalars['Boolean']['output']>;
   hideElicitPredictions: Maybe<Scalars['Boolean']['output']>;
@@ -14369,6 +14598,7 @@ export type User = {
   isAdmin: Scalars['Boolean']['output'];
   isReviewed: Maybe<Scalars['Boolean']['output']>;
   jobTitle: Maybe<Scalars['String']['output']>;
+  justifiedText: Scalars['Boolean']['output'];
   karma: Scalars['Float']['output'];
   karmaChangeBatchStart: Maybe<Scalars['Date']['output']>;
   karmaChangeLastOpened: Maybe<Scalars['Date']['output']>;
@@ -14397,6 +14627,8 @@ export type User = {
   moderatorActions: Maybe<Array<ModeratorAction>>;
   moderatorAssistance: Maybe<Scalars['Boolean']['output']>;
   mongoLocation: Maybe<Scalars['JSON']['output']>;
+  narrationNamePronunciation: Maybe<Scalars['String']['output']>;
+  narrationVoiceId: Maybe<Scalars['String']['output']>;
   nearbyEventsNotifications: Scalars['Boolean']['output'];
   nearbyEventsNotificationsLocation: Maybe<Scalars['JSON']['output']>;
   nearbyEventsNotificationsMongoLocation: Maybe<Scalars['JSON']['output']>;
@@ -15263,7 +15495,7 @@ export type updatePostCurationNoticesItem1MutationVariables = Exact<{
 }>;
 
 
-export type updatePostCurationNoticesItem1Mutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostCurationNoticesItem1Mutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -15543,17 +15775,6 @@ export type multiVoteVoteHistoryTabQueryQuery = { __typename?: 'Query', votes: {
       & UserVotesWithDocument
     )> } | null };
 
-export type updateUserBook2020FrontpageWidgetMutationVariables = Exact<{
-  selector: SelectorInput;
-  data: UpdateUserDataInput;
-}>;
-
-
-export type updateUserBook2020FrontpageWidgetMutation = { __typename?: 'Mutation', updateUser: { __typename?: 'UserOutput', data: (
-      { __typename?: 'User' }
-      & UsersCurrent
-    ) | null } | null };
-
 export type updateUserBookFrontpageWidgetMutationVariables = Exact<{
   selector: SelectorInput;
   data: UpdateUserDataInput;
@@ -15707,7 +15928,7 @@ export type updatePostModerationGuidelinesEditFormMutationVariables = Exact<{
 }>;
 
 
-export type updatePostModerationGuidelinesEditFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostModerationGuidelinesEditFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsPage
     ) | null } | null };
@@ -16176,7 +16397,7 @@ export type updatePostBanUserFromPostDropdownItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostBanUserFromPostDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostBanUserFromPostDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsPage
     ) | null } | null };
@@ -16313,7 +16534,7 @@ export type updatePostDeleteDraftDropdownItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostDeleteDraftDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostDeleteDraftDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -16324,7 +16545,7 @@ export type updatePostExcludeFromRecommendationsDropdownItemMutationVariables = 
 }>;
 
 
-export type updatePostExcludeFromRecommendationsDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostExcludeFromRecommendationsDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -16382,7 +16603,7 @@ export type updatePostMoveToDraftDropdownItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostMoveToDraftDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostMoveToDraftDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -16393,7 +16614,7 @@ export type updatePostMoveToFrontpageDropdownItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostMoveToFrontpageDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostMoveToFrontpageDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -16404,7 +16625,7 @@ export type updatePostResyncRssDropdownItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostResyncRssDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostResyncRssDropdownItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsEdit
     ) | null } | null };
@@ -16475,7 +16696,7 @@ export type updatePostEditTitleMutationVariables = Exact<{
 }>;
 
 
-export type updatePostEditTitleMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostEditTitleMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsMinimumInfo
     ) | null } | null };
@@ -16882,7 +17103,7 @@ export type rejectPostMutationMutationVariables = Exact<{
 }>;
 
 
-export type rejectPostMutationMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type rejectPostMutationMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & SunshinePostsList
     ) | null } | null };
@@ -16976,7 +17197,7 @@ export type updatePostGlossaryEditFormMutationVariables = Exact<{
 }>;
 
 
-export type updatePostGlossaryEditFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostGlossaryEditFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsEdit
     ) | null } | null };
@@ -17532,6 +17753,76 @@ export type multiModerationTemplateModerationTemplatesPageQueryQuery = { __typen
       & ModerationTemplateFragment
     )> } | null };
 
+export type PreviewNarrationNamePronunciationMutationMutationVariables = Exact<{
+  userId: Scalars['String']['input'];
+  pronunciation: Scalars['String']['input'];
+}>;
+
+
+export type PreviewNarrationNamePronunciationMutationMutation = { __typename?: 'Mutation', previewNarrationNamePronunciation: string };
+
+export type NarrationOptionsQueryQueryVariables = Exact<{ [key: string]: never; }>;
+
+
+export type NarrationOptionsQueryQuery = { __typename?: 'Query', narrationOptions: { __typename?: 'NarrationOptions', voices: Array<{ __typename?: 'NarrationVoice', voiceId: string, name: string, description: string, previewUrl: string }>, adminOptions: { __typename?: 'NarrationAdminOptions', voices: Array<{ __typename?: 'NarrationVoice', voiceId: string, name: string, description: string, previewUrl: string }>, models: Array<{ __typename?: 'NarrationModel', modelId: string, name: string }> } | null } };
+
+export type NarrationSelectableVoicesQueryQueryVariables = Exact<{ [key: string]: never; }>;
+
+
+export type NarrationSelectableVoicesQueryQuery = { __typename?: 'Query', narrationSelectableVoices: Array<{ __typename?: 'NarrationVoice', voiceId: string, name: string, description: string, previewUrl: string }> };
+
+export type PrepareNarrationMutationMutationVariables = Exact<{
+  postId: Scalars['String']['input'];
+}>;
+
+
+export type PrepareNarrationMutationMutation = { __typename?: 'Mutation', prepareNarration: (
+    { __typename?: 'NarrationScript' }
+    & NarrationScriptFragment
+  ) };
+
+export type PrepareCommentNarrationMutationMutationVariables = Exact<{
+  commentId: Scalars['String']['input'];
+}>;
+
+
+export type PrepareCommentNarrationMutationMutation = { __typename?: 'Mutation', prepareCommentNarration: (
+    { __typename?: 'NarrationScript' }
+    & NarrationScriptFragment
+  ) };
+
+export type GenerateNarrationSegmentAudioMutationMutationVariables = Exact<{
+  narrationSegmentId: Scalars['String']['input'];
+  voice: NarrationVoiceChoiceInput;
+}>;
+
+
+export type GenerateNarrationSegmentAudioMutationMutation = { __typename?: 'Mutation', generateNarrationSegmentAudio: (
+    { __typename?: 'NarrationSegmentAudio' }
+    & NarrationSegmentAudioFragment
+  ) };
+
+export type AlignNarrationRecordingMutationMutationVariables = Exact<{
+  narrationScriptId: Scalars['String']['input'];
+}>;
+
+
+export type AlignNarrationRecordingMutationMutation = { __typename?: 'Mutation', alignNarrationRecording: (
+    { __typename?: 'NarrationRecordingAlignment' }
+    & NarrationRecordingAlignmentFragment
+  ) };
+
+export type NarrationSegmentAudiosQueryQueryVariables = Exact<{
+  narrationScriptId: Scalars['String']['input'];
+  voice: NarrationVoiceChoiceInput;
+}>;
+
+
+export type NarrationSegmentAudiosQueryQuery = { __typename?: 'Query', narrationSegmentAudios: Array<(
+    { __typename?: 'NarrationSegmentAudio' }
+    & NarrationSegmentAudioFragment
+  )> };
+
 export type CommentOnYourDraftNotificationHoverQueryVariables = Exact<{
   documentId?: InputMaybe<Scalars['String']['input']>;
 }>;
@@ -17584,13 +17875,6 @@ export type AiDigestEmailSamplePreviewQueryQueryVariables = Exact<{
 
 export type AiDigestEmailSamplePreviewQueryQuery = { __typename?: 'Query', AiDigestEmailSamplePreview: { __typename?: 'AiDigestEmailSamplePreview', durationMs: number, email: { __typename?: 'EmailPreview', to: string | null, subject: string, html: string | null, text: string | null }, calls: Array<{ __typename?: 'AiDigestModelCall', purpose: string, modelId: string, promptVersion: string, systemPrompt: string, prompt: string, inputTokenCount: number | null, outputTokenCount: number | null, uncachedInputTokenCount: number | null, cacheReadInputTokenCount: number | null, cacheWriteInputTokenCount: number | null, costUsd: number | null, toolCalls: Array<{ __typename?: 'AiDigestToolCall', toolName: string, input: string }> }> } };
 
-export type SendEmailPreviewToSelfMutationVariables = Exact<{
-  input: AdminSendTestEmailInput;
-}>;
-
-
-export type SendEmailPreviewToSelfMutation = { __typename?: 'Mutation', adminSendTestEmail: { __typename?: 'AdminSendTestEmailResult', ok: boolean, status: number | null, email: string } };
-
 export type EmailPreviewQueryQueryVariables = Exact<{
   notificationIds?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>> | InputMaybe<Scalars['String']['input']>>;
   postId?: InputMaybe<Scalars['String']['input']>;
@@ -17598,6 +17882,13 @@ export type EmailPreviewQueryQueryVariables = Exact<{
 
 
 export type EmailPreviewQueryQuery = { __typename?: 'Query', EmailPreview: Array<{ __typename?: 'EmailPreview', to: string | null, subject: string, html: string | null, text: string | null } | null> | null };
+
+export type SendEmailPreviewToSelfMutationVariables = Exact<{
+  input: AdminSendTestEmailInput;
+}>;
+
+
+export type SendEmailPreviewToSelfMutation = { __typename?: 'Mutation', adminSendTestEmail: { __typename?: 'AdminSendTestEmailResult', ok: boolean, status: number | null, email: string } };
 
 export type multiNotificationNotificationsListQueryQueryVariables = Exact<{
   selector?: InputMaybe<NotificationSelector>;
@@ -17730,7 +18021,7 @@ export type updatePostDraftsListMutationVariables = Exact<{
 }>;
 
 
-export type updatePostDraftsListMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostDraftsListMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -17770,7 +18061,7 @@ export type updatePostExternalPostImporterMutationVariables = Exact<{
 }>;
 
 
-export type updatePostExternalPostImporterMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostExternalPostImporterMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -17875,7 +18166,7 @@ export type updatePostPostFormMutationVariables = Exact<{
 }>;
 
 
-export type updatePostPostFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostPostFormMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', crosspostUpdateWarning: string | null, data: (
       { __typename?: 'Post' }
       & PostsEditMutationFragment
     ) | null } | null };
@@ -18257,6 +18548,17 @@ export type CancelRSVPToEventMutation = { __typename?: 'Mutation', CancelRSVPToE
     & PostsDetails
   ) | null };
 
+export type RestoreRSVPToEventMutationVariables = Exact<{
+  postId: Scalars['String']['input'];
+  rsvp: RSVPInput;
+}>;
+
+
+export type RestoreRSVPToEventMutation = { __typename?: 'Mutation', RestoreRSVPToEvent: (
+    { __typename?: 'Post' }
+    & PostsDetails
+  ) | null };
+
 export type LWPostsPreviewTooltip1QueryVariables = Exact<{
   documentId?: InputMaybe<Scalars['String']['input']>;
   dialogueMessageId?: InputMaybe<Scalars['String']['input']>;
@@ -18297,6 +18599,16 @@ export type PostsPreviewTooltipSingle3QueryVariables = Exact<{
 export type PostsPreviewTooltipSingle3Query = { __typename?: 'Query', comment: { __typename?: 'SingleCommentOutput', result: (
       { __typename?: 'Comment' }
       & CommentsList
+    ) | null } | null };
+
+export type PostsSingleWithoutSlugQueryVariables = Exact<{
+  documentId?: InputMaybe<Scalars['String']['input']>;
+}>;
+
+
+export type PostsSingleWithoutSlugQuery = { __typename?: 'Query', post: { __typename?: 'SinglePostOutput', result: (
+      { __typename?: 'Post' }
+      & PostsMinimumInfo
     ) | null } | null };
 
 export type multiPostPostsTimeBlockQueryQueryVariables = Exact<{
@@ -19208,6 +19520,24 @@ export type petrovDayLaunchResolversQueryVariables = Exact<{ [key: string]: neve
 
 export type petrovDayLaunchResolversQuery = { __typename?: 'Query', PetrovDayCheckIfIncoming: { __typename?: 'PetrovDayCheckIfIncomingData', launched: boolean | null, createdAt: string | null } | null };
 
+export type reviewLibraryWrittenReviewCountQueryQueryVariables = Exact<{
+  selector?: InputMaybe<CommentSelector>;
+  limit?: InputMaybe<Scalars['Int']['input']>;
+  enableTotal?: InputMaybe<Scalars['Boolean']['input']>;
+}>;
+
+
+export type reviewLibraryWrittenReviewCountQueryQuery = { __typename?: 'Query', comments: { __typename?: 'MultiCommentOutput', totalCount: number | null, results: Array<{ __typename?: 'Comment', _id: string }> } | null };
+
+export type reviewLibraryReviewVoteCountQueryQueryVariables = Exact<{
+  selector?: InputMaybe<ReviewVoteSelector>;
+  limit?: InputMaybe<Scalars['Int']['input']>;
+  enableTotal?: InputMaybe<Scalars['Boolean']['input']>;
+}>;
+
+
+export type reviewLibraryReviewVoteCountQueryQuery = { __typename?: 'Query', reviewVotes: { __typename?: 'MultiReviewVoteOutput', totalCount: number | null, results: Array<{ __typename?: 'ReviewVote', _id: string }> } | null };
+
 export type meetupMonthQueryQueryVariables = Exact<{ [key: string]: never; }>;
 
 
@@ -19641,24 +19971,6 @@ export type multiCommentShortformTimeBlockQueryQuery = { __typename?: 'Query', c
       & ShortformComments
     )> } | null };
 
-export type DisplaySpotlightQueryQueryVariables = Exact<{ [key: string]: never; }>;
-
-
-export type DisplaySpotlightQueryQuery = { __typename?: 'Query', currentSpotlight: (
-    { __typename?: 'Spotlight' }
-    & SpotlightDisplay
-  ) | null };
-
-export type DisplaySpotlightByIdQueryQueryVariables = Exact<{
-  spotlightId?: InputMaybe<Scalars['String']['input']>;
-}>;
-
-
-export type DisplaySpotlightByIdQueryQuery = { __typename?: 'Query', spotlight: { __typename?: 'SingleSpotlightOutput', result: (
-      { __typename?: 'Spotlight' }
-      & SpotlightDisplay
-    ) | null } | null };
-
 export type updateSpotlightSpotlightFormMutationVariables = Exact<{
   selector: SelectorInput;
   data: UpdateSpotlightDataInput;
@@ -20044,7 +20356,7 @@ export type updatePostSunshineCuratedSuggestionsItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostSunshineCuratedSuggestionsItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostSunshineCuratedSuggestionsItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & SunshineCurationPostsList
     ) | null } | null };
@@ -20112,7 +20424,7 @@ export type updatePostSunshineNewPostsItemMutationVariables = Exact<{
 }>;
 
 
-export type updatePostSunshineNewPostsItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostSunshineNewPostsItemMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -20231,7 +20543,7 @@ export type updatePostSunshineReportedItem1MutationVariables = Exact<{
 }>;
 
 
-export type updatePostSunshineReportedItem1Mutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostSunshineReportedItem1Mutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -20482,41 +20794,6 @@ export type updateModeratorActionSupermodMutation = { __typename?: 'Mutation', u
       & ModeratorActionDisplay
     ) | null } | null };
 
-export type TeamInboxRejectedContentQueryVariables = Exact<{
-  conversationId: Scalars['String']['input'];
-}>;
-
-
-export type TeamInboxRejectedContentQuery = { __typename?: 'Query', conversation: { __typename?: 'SingleConversationOutput', result: { __typename?: 'Conversation', _id: string, rejectedPosts: Array<(
-        { __typename?: 'Post' }
-        & SunshinePostsList
-      )> | null, rejectedComments: Array<(
-        { __typename?: 'Comment' }
-        & SunshineCommentsList
-      )> | null } | null } | null };
-
-export type updateRejectionAppealTeamInboxThreadViewMutationVariables = Exact<{
-  selector: SelectorInput;
-  data: UpdateRejectionAppealDataInput;
-}>;
-
-
-export type updateRejectionAppealTeamInboxThreadViewMutation = { __typename?: 'Mutation', updateRejectionAppeal: { __typename?: 'RejectionAppealOutput', data: (
-      { __typename?: 'RejectionAppeal' }
-      & RejectionAppealsModerationInfo
-    ) | null } | null };
-
-export type updateConversationTeamInboxThreadViewMutationVariables = Exact<{
-  selector: SelectorInput;
-  data: UpdateConversationDataInput;
-}>;
-
-
-export type updateConversationTeamInboxThreadViewMutation = { __typename?: 'Mutation', updateConversation: { __typename?: 'ConversationOutput', data: (
-      { __typename?: 'Conversation' }
-      & TeamInboxConversation
-    ) | null } | null };
-
 export type SupermodQueueChangesQueryQueryVariables = Exact<{
   userIds: Array<Scalars['String']['input']> | Scalars['String']['input'];
   postIds: Array<Scalars['String']['input']> | Scalars['String']['input'];
@@ -20560,7 +20837,7 @@ export type updatePostPostReviewActionsMutationVariables = Exact<{
 }>;
 
 
-export type updatePostPostReviewActionsMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostPostReviewActionsMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -20597,7 +20874,7 @@ export type updatePostReportActionsMutationVariables = Exact<{
 }>;
 
 
-export type updatePostReportActionsMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'PostOutput', data: (
+export type updatePostReportActionsMutation = { __typename?: 'Mutation', updatePost: { __typename?: 'UpdatePostOutput', data: (
       { __typename?: 'Post' }
       & PostsList
     ) | null } | null };
@@ -20622,6 +20899,28 @@ export type updateTagTagReviewActionsMutationVariables = Exact<{
 export type updateTagTagReviewActionsMutation = { __typename?: 'Mutation', updateTag: { __typename?: 'TagOutput', data: (
       { __typename?: 'Tag' }
       & SunshineTagFragment
+    ) | null } | null };
+
+export type updateRejectionAppealTeamInboxThreadUpdatesMutationVariables = Exact<{
+  selector: SelectorInput;
+  data: UpdateRejectionAppealDataInput;
+}>;
+
+
+export type updateRejectionAppealTeamInboxThreadUpdatesMutation = { __typename?: 'Mutation', updateRejectionAppeal: { __typename?: 'RejectionAppealOutput', data: (
+      { __typename?: 'RejectionAppeal' }
+      & RejectionAppealsModerationInfo
+    ) | null } | null };
+
+export type updateConversationTeamInboxThreadUpdatesMutationVariables = Exact<{
+  selector: SelectorInput;
+  data: UpdateConversationDataInput;
+}>;
+
+
+export type updateConversationTeamInboxThreadUpdatesMutation = { __typename?: 'Mutation', updateConversation: { __typename?: 'ConversationOutput', data: (
+      { __typename?: 'Conversation' }
+      & TeamInboxConversation
     ) | null } | null };
 
 export type updateUserContentPermissionsMutationVariables = Exact<{
@@ -21698,6 +21997,13 @@ export type multiUserUsersProfileQueryQuery = { __typename?: 'Query', users: { _
       & UsersProfile
     )> } | null };
 
+export type CommentNotificationFilterSettingsHistoryQueryVariables = Exact<{
+  userId: Scalars['String']['input'];
+}>;
+
+
+export type CommentNotificationFilterSettingsHistoryQuery = { __typename?: 'Query', commentNotificationFilterHistory: Array<{ __typename?: 'CommentNotificationFilterFacts', commentKarma: number, commenterKarma: number, commenterIsFollowed: boolean, topLevelOnMyPost: boolean, downthreadOnMyPost: boolean, replyToMyComment: boolean }> };
+
 export type updateUserDeactivateAccountSectionMutationVariables = Exact<{
   selector: SelectorInput;
   data: UpdateUserDataInput;
@@ -22277,7 +22583,10 @@ export type ConversationsListWithReadStatus = (
 );
 
 export type TeamInboxConversation = (
-  { __typename?: 'Conversation', awaitingModeratorReply: boolean | null, moderatorReplyWaitingSince: string | null }
+  { __typename?: 'Conversation', awaitingModeratorReply: boolean | null, moderatorReplyWaitingSince: string | null, nonStaffParticipants: Array<(
+    { __typename?: 'User' }
+    & SunshineUsersList
+  )> | null }
   & ConversationsList
 );
 
@@ -22453,6 +22762,14 @@ export type WithVoteMultiDocument = (
   & MultiDocumentMinimumInfo
 );
 
+export type NarrationRecordingAlignmentFragment = { __typename?: 'NarrationRecordingAlignment', _id: string, timingsUrl: string | null };
+
+export type NarrationRecordingFragment = { __typename?: 'NarrationRecording', _id: string, audioUrl: string, durationMs: number };
+
+export type NarrationScriptFragment = { __typename?: 'NarrationScript', _id: string, scriptUrl: string | null, segments: Array<{ __typename?: 'NarrationSegment', _id: string, segmentIndex: number, startBlockIndex: number, endBlockIndex: number, characterCount: number }> };
+
+export type NarrationSegmentAudioFragment = { __typename?: 'NarrationSegmentAudio', _id: string, narrationSegmentId: string, audioUrl: string | null, timingsUrl: string | null, durationMs: number | null };
+
 export type NotificationsList = { __typename?: 'Notification', _id: string, documentId: string | null, documentType: string | null, deleted: boolean | null, userId: string | null, createdAt: string | null, link: string | null, message: string | null, type: string | null, viewed: boolean | null, extraData: any | null };
 
 export type PetrovDayActionInfo = { __typename?: 'PetrovDayAction', _id: string, createdAt: string, userId: string | null, actionType: string, data: any | null };
@@ -22484,6 +22801,11 @@ export type PostsWithVotes = (
 );
 
 export type PostPodcastEpisode = { __typename?: 'Post', podcastEpisode: { __typename?: 'PodcastEpisode', _id: string, title: string, episodeLink: string, externalEpisodeId: string, podcast: { __typename?: 'Podcast', _id: string, title: string, applePodcastLink: string | null, spotifyPodcastLink: string | null } } | null };
+
+export type PostNarrationRecording = { __typename?: 'Post', narrationRecording: (
+    { __typename?: 'NarrationRecording' }
+    & NarrationRecordingFragment
+  ) | null };
 
 export type PostsListWithVotes = (
   { __typename?: 'Post', currentUserVote: string | null, currentUserExtendedVote: any | null }
@@ -22620,6 +22942,7 @@ export type PostsWithNavigationAndRevision = (
   & PostsRevision
   & PostSequenceNavigation
   & PostPodcastEpisode
+  & PostNarrationRecording
 );
 
 export type PostsWithNavigation = (
@@ -22633,6 +22956,7 @@ export type PostsWithNavigation = (
   & PostsPage
   & PostSequenceNavigation
   & PostPodcastEpisode
+  & PostNarrationRecording
 );
 
 export type PostSequenceNavigation = { __typename?: 'Post', sequence: (
@@ -23267,7 +23591,7 @@ export type UsersProfile = (
 );
 
 export type UsersCurrent = (
-  { __typename?: 'User', oldSlugs: Array<string>, groups: Array<string> | null, organizerOfGroupIds: Array<string>, moderationStyle: string | null, bannedUserIds: Array<string> | null, location: string | null, googleLocation: any | null, mapLocation: any | null, mapLocationSet: boolean | null, mapMarkerText: string | null, mongoLocation: any | null, shortformFeedId: string | null, sortDraftsBy: string | null, email: string | null, emails: Array<any> | null, banned: string | null, deleteContent: boolean | null, paymentEmail: string | null, paymentInfo: string | null, postingDisabled: boolean | null, allCommentingDisabled: boolean | null, commentingOnOtherUsersDisabled: boolean | null, conversationsDisabled: boolean | null, usernameUnset: boolean | null, taggingDashboardCollapsed: boolean | null, beta: boolean | null, acceptedTos: boolean | null, pageUrl: string | null, isReviewed: boolean | null, nullifyVotes: boolean | null, hideIntercom: boolean, hailboxOptIn: boolean | null, hideNavigationSidebar: boolean | null, hideCommunitySection: boolean, hasContinueReading: boolean | null, currentFrontpageFilter: string | null, frontpageSelectedTab: string | null, frontpageFilterSettings: any | null, ultraFeedSettings: any | null, hideFrontpageFilterSettingsDesktop: boolean | null, allPostsTimeframe: string | null, allPostsSorting: string | null, allPostsFilter: string | null, allPostsShowLowKarma: boolean | null, allPostsIncludeEvents: boolean | null, allPostsOpenSettings: boolean | null, draftsListSorting: string | null, draftsListShowArchived: boolean | null, draftsListShowShared: boolean | null, lastNotificationsCheck: string | null, bannedPersonalUserIds: Array<string> | null, noKibitz: boolean | null, showHideKarmaOption: boolean | null, markDownPostEditor: boolean, hideElicitPredictions: boolean | null, hideAFNonMemberInitialWarning: boolean | null, commentSorting: string | null, htmlMapMarkerText: string | null, nearbyEventsNotifications: boolean, nearbyEventsNotificationsLocation: any | null, nearbyEventsNotificationsRadius: number | null, nearbyPeopleNotificationThreshold: number | null, hideFrontpageMap: boolean | null, emailSubscribedToCurated: boolean | null, emailSubscribedToAiDigest: boolean | null, unsubscribeFromAll: boolean | null, whenConfirmationEmailSent: string | null, hideSubscribePoke: boolean | null, hideMeetupsPoke: boolean | null, hideHomeRHS: boolean | null, noCollapseCommentsFrontpage: boolean, noCollapseCommentsPosts: boolean, noSingleLineComments: boolean, showCommunityInRecentDiscussion: boolean, karmaChangeNotifierSettings: any | null, karmaChangeLastOpened: string | null, viewUnreviewedComments: boolean | null, recommendationSettings: any | null, theme: any | null, hasAnyBookmarks: boolean | null, auto_subscribe_to_my_posts: boolean, auto_subscribe_to_my_comments: boolean, autoSubscribeAsOrganizer: boolean, noExpandUnreadCommentsReview: boolean, hideFrontpageBookAd: boolean | null, abTestKey: string | null, abTestOverrides: any | null, reactPaletteStyle: ReactPaletteStyle | null, petrovPressedButtonDate: string | null, petrovLaunchCodeDate: string | null, petrovOptOut: boolean, lastUsedTimezone: string | null, acknowledgedNewUserGuidelines: boolean | null, notificationSubforumUnread: any | null, notificationRepliesToMyComments: any | null, subforumPreferredLayout: SubforumPreferredLayout | null, hideFrontpageBook2020Ad: boolean | null, showDialoguesList: boolean | null, showMyDialogues: boolean | null, showMatches: boolean | null, showRecommendedPartners: boolean | null, hideActiveDialogueUsers: boolean | null, hideSunshineSidebar: boolean | null, postGlossariesPinned: boolean | null, generateJargonForDrafts: boolean | null, generateJargonForPublishedPosts: boolean | null, claudeLinkedAt: string | null, moderationGuidelines: (
+  { __typename?: 'User', oldSlugs: Array<string>, groups: Array<string> | null, organizerOfGroupIds: Array<string>, moderationStyle: string | null, bannedUserIds: Array<string> | null, location: string | null, googleLocation: any | null, mapLocation: any | null, mapLocationSet: boolean | null, mapMarkerText: string | null, mongoLocation: any | null, shortformFeedId: string | null, sortDraftsBy: string | null, email: string | null, emails: Array<any> | null, banned: string | null, deleteContent: boolean | null, paymentEmail: string | null, paymentInfo: string | null, postingDisabled: boolean | null, allCommentingDisabled: boolean | null, commentingOnOtherUsersDisabled: boolean | null, conversationsDisabled: boolean | null, usernameUnset: boolean | null, taggingDashboardCollapsed: boolean | null, beta: boolean | null, acceptedTos: boolean | null, pageUrl: string | null, isReviewed: boolean | null, nullifyVotes: boolean | null, hideIntercom: boolean, hailboxOptIn: boolean | null, hideNavigationSidebar: boolean | null, hideCommunitySection: boolean, hasContinueReading: boolean | null, currentFrontpageFilter: string | null, frontpageSelectedTab: string | null, frontpageFilterSettings: any | null, ultraFeedSettings: any | null, hideFrontpageFilterSettingsDesktop: boolean | null, allPostsTimeframe: string | null, allPostsSorting: string | null, allPostsFilter: string | null, allPostsShowLowKarma: boolean | null, allPostsIncludeEvents: boolean | null, allPostsOpenSettings: boolean | null, draftsListSorting: string | null, draftsListShowArchived: boolean | null, draftsListShowShared: boolean | null, lastNotificationsCheck: string | null, hideCommentNotificationFilterSuggestion: boolean | null, bannedPersonalUserIds: Array<string> | null, noKibitz: boolean | null, showHideKarmaOption: boolean | null, markDownPostEditor: boolean, hideElicitPredictions: boolean | null, hideAFNonMemberInitialWarning: boolean | null, commentSorting: string | null, htmlMapMarkerText: string | null, nearbyEventsNotifications: boolean, nearbyEventsNotificationsLocation: any | null, nearbyEventsNotificationsRadius: number | null, nearbyPeopleNotificationThreshold: number | null, hideFrontpageMap: boolean | null, emailSubscribedToCurated: boolean | null, emailSubscribedToAiDigest: boolean | null, unsubscribeFromAll: boolean | null, whenConfirmationEmailSent: string | null, hideSubscribePoke: boolean | null, hideMeetupsPoke: boolean | null, hideHomeRHS: boolean | null, noCollapseCommentsFrontpage: boolean, noCollapseCommentsPosts: boolean, noSingleLineComments: boolean, justifiedText: boolean, showCommunityInRecentDiscussion: boolean, karmaChangeNotifierSettings: any | null, karmaChangeLastOpened: string | null, viewUnreviewedComments: boolean | null, recommendationSettings: any | null, theme: any | null, hasAnyBookmarks: boolean | null, auto_subscribe_to_my_posts: boolean, auto_subscribe_to_my_comments: boolean, autoSubscribeAsOrganizer: boolean, noExpandUnreadCommentsReview: boolean, hideFrontpageBookAd: boolean | null, abTestKey: string | null, abTestOverrides: any | null, reactPaletteStyle: ReactPaletteStyle | null, petrovPressedButtonDate: string | null, petrovLaunchCodeDate: string | null, petrovOptOut: boolean, lastUsedTimezone: string | null, acknowledgedNewUserGuidelines: boolean | null, notificationSubforumUnread: any | null, notificationRepliesToMyComments: any | null, subforumPreferredLayout: SubforumPreferredLayout | null, hideFrontpageBook2020Ad: boolean | null, showDialoguesList: boolean | null, showMyDialogues: boolean | null, showMatches: boolean | null, showRecommendedPartners: boolean | null, hideActiveDialogueUsers: boolean | null, hideSunshineSidebar: boolean | null, postGlossariesPinned: boolean | null, generateJargonForDrafts: boolean | null, generateJargonForPublishedPosts: boolean | null, claudeLinkedAt: string | null, moderationGuidelines: (
     { __typename?: 'Revision' }
     & RevisionDisplay
   ) | null, expandedFrontpageSections: { __typename?: 'ExpandedFrontpageSectionsSettingsOutput', community: boolean | null, recommendations: boolean | null, quickTakes: boolean | null, quickTakesCommunity: boolean | null, popularComments: boolean | null } | null, hiddenPostsMetadata: Array<{ __typename?: 'PostMetadataOutput', postId: string }> | null }
@@ -23301,7 +23625,7 @@ export type UserClientIdsInfo = { __typename?: 'User', _id: string, slug: string
 export type UsersMapEntry = { __typename?: 'User', _id: string, displayName: string, username: string | null, fullName: string | null, slug: string, mapLocationSet: boolean | null, htmlMapMarkerText: string | null, mapLocationLatLng: { __typename?: 'LatLng', lat: number, lng: number } | null };
 
 export type UsersEdit = (
-  { __typename?: 'User', markDownPostEditor: boolean, hideElicitPredictions: boolean | null, hideAFNonMemberInitialWarning: boolean | null, hideIntercom: boolean, hailboxOptIn: boolean | null, commentSorting: string | null, currentFrontpageFilter: string | null, noCollapseCommentsPosts: boolean, noCollapseCommentsFrontpage: boolean, noSingleLineComments: boolean, hideCommunitySection: boolean, showCommunityInRecentDiscussion: boolean, beta: boolean | null, theme: any | null, email: string | null, whenConfirmationEmailSent: string | null, emailSubscribedToCurated: boolean | null, emailSubscribedToAiDigest: boolean | null, unsubscribeFromAll: boolean | null, moderatorAssistance: boolean | null, collapseModerationGuidelines: boolean | null, bannedUserIds: Array<string> | null, bannedPersonalUserIds: Array<string> | null, noKibitz: boolean | null, showHideKarmaOption: boolean | null, nullifyVotes: boolean | null, deleteContent: boolean | null, banned: string | null, associatedOAuthServices: Array<string> | null, username: string | null, displayName: string, fullName: string | null, mongoLocation: any | null, googleLocation: any | null, location: string | null, mapLocation: any | null, hideFromPeopleDirectory: boolean, reviewedByUserId: string | null, reviewForAlignmentForumUserId: string | null, groups: Array<string> | null, afApplicationText: string | null, afSubmittedApplication: boolean | null, karmaChangeLastOpened: string | null, karmaChangeNotifierSettings: any | null, notificationShortformContent: any | null, notificationCommentsOnSubscribedPost: any | null, notificationRepliesToMyComments: any | null, notificationRepliesToSubscribedComments: any | null, notificationSubscribedUserPost: any | null, notificationSubscribedUserComment: any | null, notificationSubscribedTagPost: any | null, notificationSubscribedSequencePost: any | null, notificationPostsInGroups: any | null, notificationPrivateMessage: any | null, notificationSharedWithMe: any | null, notificationAlignmentSubmissionApproved: any | null, notificationEventInRadius: any | null, notificationRSVPs: any | null, notificationCommentsOnDraft: any | null, notificationPostsNominatedReview: any | null, notificationGroupAdministration: any | null, notificationSubforumUnread: any | null, notificationNewMention: any | null, notificationTypoSuggestions: any | null, notificationNewDialogueChecks: any | null, notificationYourTurnMatchForm: any | null, notificationDialogueMessages: any | null, notificationPublishedDialogueMessages: any | null, hideFrontpageMap: boolean | null, hideTaggingProgressBar: boolean | null, hideFrontpageBookAd: boolean | null, hideFrontpageBook2020Ad: boolean | null, deleted: boolean, permanentDeletionRequestedAt: string | null, twitterProfileURLAdmin: string | null, biography: (
+  { __typename?: 'User', markDownPostEditor: boolean, hideElicitPredictions: boolean | null, hideAFNonMemberInitialWarning: boolean | null, hideIntercom: boolean, hailboxOptIn: boolean | null, commentSorting: string | null, currentFrontpageFilter: string | null, noCollapseCommentsPosts: boolean, noCollapseCommentsFrontpage: boolean, noSingleLineComments: boolean, justifiedText: boolean, hideCommunitySection: boolean, showCommunityInRecentDiscussion: boolean, beta: boolean | null, theme: any | null, narrationVoiceId: string | null, narrationNamePronunciation: string | null, email: string | null, whenConfirmationEmailSent: string | null, emailSubscribedToCurated: boolean | null, emailSubscribedToAiDigest: boolean | null, unsubscribeFromAll: boolean | null, moderatorAssistance: boolean | null, collapseModerationGuidelines: boolean | null, bannedUserIds: Array<string> | null, bannedPersonalUserIds: Array<string> | null, noKibitz: boolean | null, showHideKarmaOption: boolean | null, nullifyVotes: boolean | null, deleteContent: boolean | null, banned: string | null, associatedOAuthServices: Array<string> | null, username: string | null, displayName: string, fullName: string | null, mongoLocation: any | null, googleLocation: any | null, location: string | null, mapLocation: any | null, hideFromPeopleDirectory: boolean, reviewedByUserId: string | null, reviewForAlignmentForumUserId: string | null, groups: Array<string> | null, afApplicationText: string | null, afSubmittedApplication: boolean | null, karmaChangeLastOpened: string | null, karmaChangeNotifierSettings: any | null, notificationShortformContent: any | null, notificationCommentsOnSubscribedPost: any | null, notificationRepliesToMyComments: any | null, commentNotificationFilter: string | null, notificationRepliesToSubscribedComments: any | null, notificationSubscribedUserPost: any | null, notificationSubscribedUserComment: any | null, notificationSubscribedTagPost: any | null, notificationSubscribedSequencePost: any | null, notificationPostsInGroups: any | null, notificationPrivateMessage: any | null, notificationSharedWithMe: any | null, notificationAlignmentSubmissionApproved: any | null, notificationEventInRadius: any | null, notificationRSVPs: any | null, notificationCommentsOnDraft: any | null, notificationPostsNominatedReview: any | null, notificationGroupAdministration: any | null, notificationSubforumUnread: any | null, notificationNewMention: any | null, notificationTypoSuggestions: any | null, notificationNewDialogueChecks: any | null, notificationYourTurnMatchForm: any | null, notificationDialogueMessages: any | null, notificationPublishedDialogueMessages: any | null, hideFrontpageMap: boolean | null, hideTaggingProgressBar: boolean | null, hideFrontpageBookAd: boolean | null, hideFrontpageBook2020Ad: boolean | null, deleted: boolean, permanentDeletionRequestedAt: string | null, twitterProfileURLAdmin: string | null, biography: (
     { __typename?: 'Revision' }
     & RevisionEdit
   ) | null, moderationGuidelines: (
@@ -23664,6 +23988,14 @@ export type postsWithMarkdownForCoverImageQueryVariables = Exact<{
 
 export type postsWithMarkdownForCoverImageQuery = { __typename?: 'Query', posts: { __typename?: 'MultiPostOutput', results: Array<{ __typename?: 'Post', _id: string, title: string, contents: { __typename?: 'Revision', markdown: string | null } | null }> } | null };
 
+export type DisplaySpotlightQueryQueryVariables = Exact<{ [key: string]: never; }>;
+
+
+export type DisplaySpotlightQueryQuery = { __typename?: 'Query', currentSpotlight: (
+    { __typename?: 'Spotlight' }
+    & SpotlightDisplay
+  ) | null };
+
 export type CommentsForEmbeddingsQueryVariables = Exact<{
   selector?: InputMaybe<CommentSelector>;
 }>;
@@ -23725,881 +24057,896 @@ export const ConversationsMinimumInfoDoc = _o1(_1,[_354]) as unknown as Document
 export const messageListFragmentDoc = _o1(_1,[_359,_62]) as unknown as DocumentNode<messageListFragment, unknown>;
 export const ConversationsListDoc = _o1(_1,[_363,_62,_354,_359]) as unknown as DocumentNode<ConversationsList, unknown>;
 export const ConversationsListWithReadStatusDoc = _o1(_1,[_366,_354,_62,_359,_363]) as unknown as DocumentNode<ConversationsListWithReadStatus, unknown>;
-export const TeamInboxConversationDoc = _o1(_1,[_368,_354,_62,_359,_363]) as unknown as DocumentNode<TeamInboxConversation, unknown>;
-export const RejectionAppealsUserInfoDoc = _o1(_1,[_373]) as unknown as DocumentNode<RejectionAppealsUserInfo, unknown>;
-export const AutomatedContentEvaluationsFragmentDoc = _o1(_1,[_386]) as unknown as DocumentNode<AutomatedContentEvaluationsFragment, unknown>;
-export const ModeratorActionDisplayDoc = _o1(_1,[_388,_62]) as unknown as DocumentNode<ModeratorActionDisplay, unknown>;
-export const TagRelBasicInfoDoc = _o1(_1,[_391]) as unknown as DocumentNode<TagRelBasicInfo, unknown>;
-export const TagPreviewFragmentDoc = _o1(_1,[_401,_154]) as unknown as DocumentNode<TagPreviewFragment, unknown>;
-export const TagRelMinimumFragmentDoc = _o1(_1,[_407,_154,_391,_401]) as unknown as DocumentNode<TagRelMinimumFragment, unknown>;
-export const SunshinePostsListDoc = _o1(_1,[_421,_23,_135,_62,_144,_154,_180,_391,_401,_188,_386,_230,_388,_407]) as unknown as DocumentNode<SunshinePostsList, unknown>;
-export const SunshineCommentsListDoc = _o1(_1,[_423,_154,_62,_180,_23,_213,_386]) as unknown as DocumentNode<SunshineCommentsList, unknown>;
-export const RejectionAppealsModerationInfoDoc = _o1(_1,[_433,_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_213,_354,_359,_363,_373,_421,_423,_368]) as unknown as DocumentNode<RejectionAppealsModerationInfo, unknown>;
-export const DoneTeamInboxConversationDoc = _o1(_1,[_436,_354,_62,_359,_363,_373,_23,_135,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421,_213,_423,_368,_433]) as unknown as DocumentNode<DoneTeamInboxConversation, unknown>;
-export const ElicitQuestionFragmentDoc = _o1(_1,[_441]) as unknown as DocumentNode<ElicitQuestionFragment, unknown>;
-export const FieldChangeFragmentDoc = _o1(_1,[_445]) as unknown as DocumentNode<FieldChangeFragment, unknown>;
-export const GoogleServiceAccountSessionAdminInfoDoc = _o1(_1,[_o2(_2,_o3(_3,"GoogleServiceAccountSessionAdminInfo"),_o4(_5,_o3(_3,"GoogleServiceAccountSession")),_o5(_7,[_10,_447,_o4(_8,_o3(_3,"estimatedExpiry"))]))]) as unknown as DocumentNode<GoogleServiceAccountSessionAdminInfo, unknown>;
-export const JargonTermsDoc = _o1(_1,[_455,_230,_275]) as unknown as DocumentNode<JargonTerms, unknown>;
-export const LlmConversationsFragmentDoc = _o1(_1,[_458]) as unknown as DocumentNode<LlmConversationsFragment, unknown>;
-export const LlmConversationsViewingPageFragmentDoc = _o1(_1,[_461,_458,_62]) as unknown as DocumentNode<LlmConversationsViewingPageFragment, unknown>;
-export const LlmMessagesFragmentDoc = _o1(_1,[_464]) as unknown as DocumentNode<LlmMessagesFragment, unknown>;
-export const LlmConversationsWithMessagesFragmentDoc = _o1(_1,[_467,_458,_464]) as unknown as DocumentNode<LlmConversationsWithMessagesFragment, unknown>;
-export const LlmRunTranscriptEntryFragmentDoc = _o1(_1,[_472]) as unknown as DocumentNode<LlmRunTranscriptEntryFragment, unknown>;
-export const LlmRunPageFragmentDoc = _o1(_1,[_478,_472]) as unknown as DocumentNode<LlmRunPageFragment, unknown>;
-export const localGroupsBaseDoc = _o1(_1,[_483,_62]) as unknown as DocumentNode<localGroupsBase, unknown>;
-export const localGroupsHomeFragmentDoc = _o1(_1,[_486,_62,_483,_230]) as unknown as DocumentNode<localGroupsHomeFragment, unknown>;
-export const localGroupsEditDoc = _o1(_1,[_488,_62,_230,_483,_275]) as unknown as DocumentNode<localGroupsEdit, unknown>;
-export const localGroupsIsOnlineDoc = _o1(_1,[_490]) as unknown as DocumentNode<localGroupsIsOnline, unknown>;
-export const newEventFragmentDoc = _o1(_1,[_496]) as unknown as DocumentNode<newEventFragment, unknown>;
-export const lastEventFragmentDoc = _o1(_1,[_498]) as unknown as DocumentNode<lastEventFragment, unknown>;
-export const emailHistoryFragmentDoc = _o1(_1,[_500]) as unknown as DocumentNode<emailHistoryFragment, unknown>;
-export const WithVoteMessageDoc = _o1(_1,[_503]) as unknown as DocumentNode<WithVoteMessage, unknown>;
-export const ModerationTemplateFragmentDoc = _o1(_1,[_506,_230,_275]) as unknown as DocumentNode<ModerationTemplateFragment, unknown>;
-export const MultiDocumentMinimumInfoDoc = _o1(_1,[_514]) as unknown as DocumentNode<MultiDocumentMinimumInfo, unknown>;
-export const WithVoteMultiDocumentDoc = _o1(_1,[_518,_514]) as unknown as DocumentNode<WithVoteMultiDocument, unknown>;
-export const NotificationsListDoc = _o1(_1,[_524]) as unknown as DocumentNode<NotificationsList, unknown>;
-export const PetrovDayActionInfoDoc = _o1(_1,[_526]) as unknown as DocumentNode<PetrovDayActionInfo, unknown>;
-export const PodcastEpisodeCreateFragmentDoc = _o1(_1,[_531]) as unknown as DocumentNode<PodcastEpisodeCreateFragment, unknown>;
-export const PodcastEpisodeFullDoc = _o1(_1,[_533]) as unknown as DocumentNode<PodcastEpisodeFull, unknown>;
-export const PodcastSelectDoc = _o1(_1,[_535]) as unknown as DocumentNode<PodcastSelect, unknown>;
-export const SplashArtCoordinatesDoc = _o1(_1,[_539]) as unknown as DocumentNode<SplashArtCoordinates, unknown>;
-export const SplashArtCoordinatesEditDoc = _o1(_1,[_542,_539]) as unknown as DocumentNode<SplashArtCoordinatesEdit, unknown>;
-export const ReviewWinnerTopPostsPageDoc = _o1(_1,[_552,_539,_542]) as unknown as DocumentNode<ReviewWinnerTopPostsPage, unknown>;
-export const PostsTopItemInfoDoc = _o1(_1,[_556,_539,_542,_23,_552]) as unknown as DocumentNode<PostsTopItemInfo, unknown>;
+export const ModeratorActionDisplayDoc = _o1(_1,[_368,_62]) as unknown as DocumentNode<ModeratorActionDisplay, unknown>;
+export const UserRateLimitDisplayDoc = _o1(_1,[_374,_62]) as unknown as DocumentNode<UserRateLimitDisplay, unknown>;
+export const SunshineUsersListDoc = _o1(_1,[_398,_62,_368,_374]) as unknown as DocumentNode<SunshineUsersList, unknown>;
+export const TeamInboxConversationDoc = _o1(_1,[_402,_354,_62,_359,_368,_374,_363,_398]) as unknown as DocumentNode<TeamInboxConversation, unknown>;
+export const RejectionAppealsUserInfoDoc = _o1(_1,[_407]) as unknown as DocumentNode<RejectionAppealsUserInfo, unknown>;
+export const AutomatedContentEvaluationsFragmentDoc = _o1(_1,[_420]) as unknown as DocumentNode<AutomatedContentEvaluationsFragment, unknown>;
+export const TagRelBasicInfoDoc = _o1(_1,[_423]) as unknown as DocumentNode<TagRelBasicInfo, unknown>;
+export const TagPreviewFragmentDoc = _o1(_1,[_433,_154]) as unknown as DocumentNode<TagPreviewFragment, unknown>;
+export const TagRelMinimumFragmentDoc = _o1(_1,[_439,_154,_423,_433]) as unknown as DocumentNode<TagRelMinimumFragment, unknown>;
+export const SunshinePostsListDoc = _o1(_1,[_451,_23,_135,_62,_144,_154,_180,_423,_433,_188,_420,_230,_368,_439]) as unknown as DocumentNode<SunshinePostsList, unknown>;
+export const SunshineCommentsListDoc = _o1(_1,[_453,_154,_62,_180,_23,_213,_420]) as unknown as DocumentNode<SunshineCommentsList, unknown>;
+export const RejectionAppealsModerationInfoDoc = _o1(_1,[_463,_23,_135,_62,_144,_154,_180,_188,_420,_230,_368,_423,_433,_439,_213,_354,_359,_363,_374,_398,_407,_451,_453,_402]) as unknown as DocumentNode<RejectionAppealsModerationInfo, unknown>;
+export const DoneTeamInboxConversationDoc = _o1(_1,[_466,_354,_62,_359,_363,_368,_374,_398,_407,_23,_135,_144,_154,_180,_188,_420,_230,_423,_433,_439,_451,_213,_453,_402,_463]) as unknown as DocumentNode<DoneTeamInboxConversation, unknown>;
+export const ElicitQuestionFragmentDoc = _o1(_1,[_471]) as unknown as DocumentNode<ElicitQuestionFragment, unknown>;
+export const FieldChangeFragmentDoc = _o1(_1,[_475]) as unknown as DocumentNode<FieldChangeFragment, unknown>;
+export const GoogleServiceAccountSessionAdminInfoDoc = _o1(_1,[_o2(_2,_o3(_3,"GoogleServiceAccountSessionAdminInfo"),_o4(_5,_o3(_3,"GoogleServiceAccountSession")),_o5(_7,[_10,_377,_o4(_8,_o3(_3,"estimatedExpiry"))]))]) as unknown as DocumentNode<GoogleServiceAccountSessionAdminInfo, unknown>;
+export const JargonTermsDoc = _o1(_1,[_483,_230,_275]) as unknown as DocumentNode<JargonTerms, unknown>;
+export const LlmConversationsFragmentDoc = _o1(_1,[_486]) as unknown as DocumentNode<LlmConversationsFragment, unknown>;
+export const LlmConversationsViewingPageFragmentDoc = _o1(_1,[_489,_486,_62]) as unknown as DocumentNode<LlmConversationsViewingPageFragment, unknown>;
+export const LlmMessagesFragmentDoc = _o1(_1,[_492]) as unknown as DocumentNode<LlmMessagesFragment, unknown>;
+export const LlmConversationsWithMessagesFragmentDoc = _o1(_1,[_495,_486,_492]) as unknown as DocumentNode<LlmConversationsWithMessagesFragment, unknown>;
+export const LlmRunTranscriptEntryFragmentDoc = _o1(_1,[_500]) as unknown as DocumentNode<LlmRunTranscriptEntryFragment, unknown>;
+export const LlmRunPageFragmentDoc = _o1(_1,[_505,_500]) as unknown as DocumentNode<LlmRunPageFragment, unknown>;
+export const localGroupsBaseDoc = _o1(_1,[_510,_62]) as unknown as DocumentNode<localGroupsBase, unknown>;
+export const localGroupsHomeFragmentDoc = _o1(_1,[_513,_62,_510,_230]) as unknown as DocumentNode<localGroupsHomeFragment, unknown>;
+export const localGroupsEditDoc = _o1(_1,[_515,_62,_230,_510,_275]) as unknown as DocumentNode<localGroupsEdit, unknown>;
+export const localGroupsIsOnlineDoc = _o1(_1,[_517]) as unknown as DocumentNode<localGroupsIsOnline, unknown>;
+export const newEventFragmentDoc = _o1(_1,[_523]) as unknown as DocumentNode<newEventFragment, unknown>;
+export const lastEventFragmentDoc = _o1(_1,[_525]) as unknown as DocumentNode<lastEventFragment, unknown>;
+export const emailHistoryFragmentDoc = _o1(_1,[_527]) as unknown as DocumentNode<emailHistoryFragment, unknown>;
+export const WithVoteMessageDoc = _o1(_1,[_530]) as unknown as DocumentNode<WithVoteMessage, unknown>;
+export const ModerationTemplateFragmentDoc = _o1(_1,[_533,_230,_275]) as unknown as DocumentNode<ModerationTemplateFragment, unknown>;
+export const MultiDocumentMinimumInfoDoc = _o1(_1,[_541]) as unknown as DocumentNode<MultiDocumentMinimumInfo, unknown>;
+export const WithVoteMultiDocumentDoc = _o1(_1,[_545,_541]) as unknown as DocumentNode<WithVoteMultiDocument, unknown>;
+export const NarrationRecordingAlignmentFragmentDoc = _o1(_1,[_548]) as unknown as DocumentNode<NarrationRecordingAlignmentFragment, unknown>;
+export const NarrationScriptFragmentDoc = _o1(_1,[_550]) as unknown as DocumentNode<NarrationScriptFragment, unknown>;
+export const NarrationSegmentAudioFragmentDoc = _o1(_1,[_555]) as unknown as DocumentNode<NarrationSegmentAudioFragment, unknown>;
+export const NotificationsListDoc = _o1(_1,[_561]) as unknown as DocumentNode<NotificationsList, unknown>;
+export const PetrovDayActionInfoDoc = _o1(_1,[_563]) as unknown as DocumentNode<PetrovDayActionInfo, unknown>;
+export const PodcastEpisodeCreateFragmentDoc = _o1(_1,[_568]) as unknown as DocumentNode<PodcastEpisodeCreateFragment, unknown>;
+export const PodcastEpisodeFullDoc = _o1(_1,[_570]) as unknown as DocumentNode<PodcastEpisodeFull, unknown>;
+export const PodcastSelectDoc = _o1(_1,[_572]) as unknown as DocumentNode<PodcastSelect, unknown>;
+export const SplashArtCoordinatesDoc = _o1(_1,[_576]) as unknown as DocumentNode<SplashArtCoordinates, unknown>;
+export const SplashArtCoordinatesEditDoc = _o1(_1,[_579,_576]) as unknown as DocumentNode<SplashArtCoordinatesEdit, unknown>;
+export const ReviewWinnerTopPostsPageDoc = _o1(_1,[_589,_576,_579]) as unknown as DocumentNode<ReviewWinnerTopPostsPage, unknown>;
+export const PostsTopItemInfoDoc = _o1(_1,[_593,_576,_579,_23,_589]) as unknown as DocumentNode<PostsTopItemInfo, unknown>;
 export const PostsWithVotesDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsWithVotes"),_6,_o5(_7,[_182,_152,_153])),_23,_135]) as unknown as DocumentNode<PostsWithVotes, unknown>;
-export const PostsListWithVotesAndSequenceDoc = _o1(_1,[_560,_23,_135,_62,_144,_154,_180,_188,_194,_199,_234,_230,_203,_243]) as unknown as DocumentNode<PostsListWithVotesAndSequence, unknown>;
-export const RSSFeedMinimumInfoDoc = _o1(_1,[_567,_62]) as unknown as DocumentNode<RSSFeedMinimumInfo, unknown>;
-export const PostsDetailsDoc = _o1(_1,[_574,_23,_135,_62,_144,_154,_180,_188,_194,_199,_401,_567,_203]) as unknown as DocumentNode<PostsDetails, unknown>;
-export const UltraFeedPostFragmentDoc = _o1(_1,[_577,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574]) as unknown as DocumentNode<UltraFeedPostFragment, unknown>;
-export const PostsReviewVotingListDoc = _o1(_1,[_583,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsReviewVotingList, unknown>;
-export const PostsModerationGuidelinesDoc = _o1(_1,[_585,_23]) as unknown as DocumentNode<PostsModerationGuidelines, unknown>;
-export const MarkdownPostsListDoc = _o1(_1,[_587,_23,_135,_62,_144,_154,_180,_188]) as unknown as DocumentNode<MarkdownPostsList, unknown>;
-export const CurationNoticesFragmentDoc = _o1(_1,[_589,_154,_62,_230,_180,_23,_275]) as unknown as DocumentNode<CurationNoticesFragment, unknown>;
-export const SunshineCurationPostsListDoc = _o1(_1,[_593,_23,_135,_62,_144,_154,_180,_188,_230,_275,_194,_589]) as unknown as DocumentNode<SunshineCurationPostsList, unknown>;
-export const SunshineCurationPostsListItemDoc = _o1(_1,[_595]) as unknown as DocumentNode<SunshineCurationPostsListItem, unknown>;
-export const WithVoteTagRelDoc = _o1(_1,[_597]) as unknown as DocumentNode<WithVoteTagRel, unknown>;
-export const PostsListTagDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsListTag"),_6,_o5(_7,[_201,_604])),_23,_135,_62,_144,_154,_180,_188,_194,_597]) as unknown as DocumentNode<PostsListTag, unknown>;
-export const PostsListTagWithVotesDoc = _o1(_1,[_606,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_597]) as unknown as DocumentNode<PostsListTagWithVotes, unknown>;
-export const PostsExpandedHighlightDoc = _o1(_1,[_608]) as unknown as DocumentNode<PostsExpandedHighlight, unknown>;
-export const PostsPlaintextDescriptionDoc = _o1(_1,[_611]) as unknown as DocumentNode<PostsPlaintextDescription, unknown>;
-export const RevisionMetadataDoc = _o1(_1,[_613]) as unknown as DocumentNode<RevisionMetadata, unknown>;
-export const PostsRevisionDoc = _o1(_1,[_621,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613]) as unknown as DocumentNode<PostsRevision, unknown>;
-export const PostSequenceNavigationDoc = _o1(_1,[_631,_234,_62,_230,_23,_135,_144,_154,_180,_188,_194,_199,_243,_203]) as unknown as DocumentNode<PostSequenceNavigation, unknown>;
-export const ReviewWinnerArtImagesDoc = _o1(_1,[_633,_539,_542]) as unknown as DocumentNode<ReviewWinnerArtImages, unknown>;
-export const ReviewWinnerAllDoc = _o1(_1,[_637,_539,_542,_633]) as unknown as DocumentNode<ReviewWinnerAll, unknown>;
-export const JargonTermsPostDoc = _o1(_1,[_639,_230]) as unknown as DocumentNode<JargonTermsPost, unknown>;
-export const PostsWithNavigationAndRevisionDoc = _o1(_1,[_645,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_234,_243,_539,_542,_633,_621,_631,_637,_639]) as unknown as DocumentNode<PostsWithNavigationAndRevision, unknown>;
-export const PostsPageDoc = _o1(_1,[_649,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230]) as unknown as DocumentNode<PostsPage, unknown>;
-export const PostsWithNavigationDoc = _o1(_1,[_654,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_234,_243,_539,_542,_633,_649,_631,_637,_639]) as unknown as DocumentNode<PostsWithNavigation, unknown>;
-export const PostsEditDoc = _o1(_1,[_658,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_230,_574,_275]) as unknown as DocumentNode<PostsEdit, unknown>;
-export const PostsEditQueryFragmentDoc = _o1(_1,[_662,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<PostsEditQueryFragment, unknown>;
-export const PostsEditMutationFragmentDoc = _o1(_1,[_664,_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<PostsEditMutationFragment, unknown>;
-export const PostsRevisionsListDoc = _o1(_1,[_666,_613]) as unknown as DocumentNode<PostsRevisionsList, unknown>;
-export const PostsRecentDiscussionDoc = _o1(_1,[_677,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsRecentDiscussion, unknown>;
-export const CommentsListWithTopLevelCommentDoc = _o1(_1,[_680,_154,_62,_180]) as unknown as DocumentNode<CommentsListWithTopLevelComment, unknown>;
-export const ShortformRecentDiscussionDoc = _o1(_1,[_683,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_680]) as unknown as DocumentNode<ShortformRecentDiscussion, unknown>;
+export const PostsListWithVotesAndSequenceDoc = _o1(_1,[_597,_23,_135,_62,_144,_154,_180,_188,_194,_199,_234,_230,_203,_243]) as unknown as DocumentNode<PostsListWithVotesAndSequence, unknown>;
+export const RSSFeedMinimumInfoDoc = _o1(_1,[_604,_62]) as unknown as DocumentNode<RSSFeedMinimumInfo, unknown>;
+export const PostsDetailsDoc = _o1(_1,[_611,_23,_135,_62,_144,_154,_180,_188,_194,_199,_433,_604,_203]) as unknown as DocumentNode<PostsDetails, unknown>;
+export const UltraFeedPostFragmentDoc = _o1(_1,[_614,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<UltraFeedPostFragment, unknown>;
+export const PostsReviewVotingListDoc = _o1(_1,[_620,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsReviewVotingList, unknown>;
+export const PostsModerationGuidelinesDoc = _o1(_1,[_622,_23]) as unknown as DocumentNode<PostsModerationGuidelines, unknown>;
+export const MarkdownPostsListDoc = _o1(_1,[_624,_23,_135,_62,_144,_154,_180,_188]) as unknown as DocumentNode<MarkdownPostsList, unknown>;
+export const CurationNoticesFragmentDoc = _o1(_1,[_626,_154,_62,_230,_180,_23,_275]) as unknown as DocumentNode<CurationNoticesFragment, unknown>;
+export const SunshineCurationPostsListDoc = _o1(_1,[_630,_23,_135,_62,_144,_154,_180,_188,_230,_275,_194,_626]) as unknown as DocumentNode<SunshineCurationPostsList, unknown>;
+export const SunshineCurationPostsListItemDoc = _o1(_1,[_632]) as unknown as DocumentNode<SunshineCurationPostsListItem, unknown>;
+export const WithVoteTagRelDoc = _o1(_1,[_634]) as unknown as DocumentNode<WithVoteTagRel, unknown>;
+export const PostsListTagDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsListTag"),_6,_o5(_7,[_201,_641])),_23,_135,_62,_144,_154,_180,_188,_194,_634]) as unknown as DocumentNode<PostsListTag, unknown>;
+export const PostsListTagWithVotesDoc = _o1(_1,[_643,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_634]) as unknown as DocumentNode<PostsListTagWithVotes, unknown>;
+export const PostsExpandedHighlightDoc = _o1(_1,[_645]) as unknown as DocumentNode<PostsExpandedHighlight, unknown>;
+export const PostsPlaintextDescriptionDoc = _o1(_1,[_648]) as unknown as DocumentNode<PostsPlaintextDescription, unknown>;
+export const RevisionMetadataDoc = _o1(_1,[_650]) as unknown as DocumentNode<RevisionMetadata, unknown>;
+export const PostsRevisionDoc = _o1(_1,[_658,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650]) as unknown as DocumentNode<PostsRevision, unknown>;
+export const PostSequenceNavigationDoc = _o1(_1,[_668,_234,_62,_230,_23,_135,_144,_154,_180,_188,_194,_199,_243,_203]) as unknown as DocumentNode<PostSequenceNavigation, unknown>;
+export const ReviewWinnerArtImagesDoc = _o1(_1,[_670,_576,_579]) as unknown as DocumentNode<ReviewWinnerArtImages, unknown>;
+export const ReviewWinnerAllDoc = _o1(_1,[_674,_576,_579,_670]) as unknown as DocumentNode<ReviewWinnerAll, unknown>;
+export const NarrationRecordingFragmentDoc = _o1(_1,[_676]) as unknown as DocumentNode<NarrationRecordingFragment, unknown>;
+export const PostNarrationRecordingDoc = _o1(_1,[_678,_676]) as unknown as DocumentNode<PostNarrationRecording, unknown>;
+export const JargonTermsPostDoc = _o1(_1,[_680,_230]) as unknown as DocumentNode<JargonTermsPost, unknown>;
+export const PostsWithNavigationAndRevisionDoc = _o1(_1,[_687,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_234,_243,_576,_579,_670,_676,_658,_668,_674,_678,_680]) as unknown as DocumentNode<PostsWithNavigationAndRevision, unknown>;
+export const PostsPageDoc = _o1(_1,[_691,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230]) as unknown as DocumentNode<PostsPage, unknown>;
+export const PostsWithNavigationDoc = _o1(_1,[_696,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_234,_243,_576,_579,_670,_676,_691,_668,_674,_678,_680]) as unknown as DocumentNode<PostsWithNavigation, unknown>;
+export const PostsEditDoc = _o1(_1,[_700,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_230,_611,_275]) as unknown as DocumentNode<PostsEdit, unknown>;
+export const PostsEditQueryFragmentDoc = _o1(_1,[_704,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<PostsEditQueryFragment, unknown>;
+export const PostsEditMutationFragmentDoc = _o1(_1,[_706,_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<PostsEditMutationFragment, unknown>;
+export const PostsRevisionsListDoc = _o1(_1,[_708,_650]) as unknown as DocumentNode<PostsRevisionsList, unknown>;
+export const PostsRecentDiscussionDoc = _o1(_1,[_719,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsRecentDiscussion, unknown>;
+export const CommentsListWithTopLevelCommentDoc = _o1(_1,[_722,_154,_62,_180]) as unknown as DocumentNode<CommentsListWithTopLevelComment, unknown>;
+export const ShortformRecentDiscussionDoc = _o1(_1,[_725,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_722]) as unknown as DocumentNode<ShortformRecentDiscussion, unknown>;
 export const UsersBannedFromPostsModerationLogDoc = _o1(_1,[_o2(_2,_o3(_3,"UsersBannedFromPostsModerationLog"),_6,_o5(_7,[_69,_14,_12,_10,_137])),_62]) as unknown as DocumentNode<UsersBannedFromPostsModerationLog, unknown>;
-export const WithVotePostDoc = _o1(_1,[_685]) as unknown as DocumentNode<WithVotePost, unknown>;
-export const HighlightWithHashDoc = _o1(_1,[_691]) as unknown as DocumentNode<HighlightWithHash, unknown>;
-export const PostWithDialogueMessageDoc = _o1(_1,[_695]) as unknown as DocumentNode<PostWithDialogueMessage, unknown>;
-export const PostsBestOfListDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsBestOfList"),_6,_o5(_7,[_207,_198,_571,_o4(_8,_o3(_3,"firstVideoAttribsForPreview"))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsBestOfList, unknown>;
-export const PostsRSSFeedDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsRSSFeed"),_6,_o5(_7,[_576,_239,_o4(_8,_o3(_3,"scoreExceeded2Date")),_o4(_8,_o3(_3,"scoreExceeded30Date")),_o4(_8,_o3(_3,"scoreExceeded45Date")),_o4(_8,_o3(_3,"scoreExceeded75Date")),_o4(_8,_o3(_3,"scoreExceeded125Date")),_o4(_8,_o3(_3,"scoreExceeded200Date")),_o4(_8,_o3(_3,"metaDate"))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230]) as unknown as DocumentNode<PostsRSSFeed, unknown>;
+export const WithVotePostDoc = _o1(_1,[_727]) as unknown as DocumentNode<WithVotePost, unknown>;
+export const HighlightWithHashDoc = _o1(_1,[_733]) as unknown as DocumentNode<HighlightWithHash, unknown>;
+export const PostWithDialogueMessageDoc = _o1(_1,[_737]) as unknown as DocumentNode<PostWithDialogueMessage, unknown>;
+export const PostsBestOfListDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsBestOfList"),_6,_o5(_7,[_207,_198,_608,_o4(_8,_o3(_3,"firstVideoAttribsForPreview"))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<PostsBestOfList, unknown>;
+export const PostsRSSFeedDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsRSSFeed"),_6,_o5(_7,[_613,_239,_o4(_8,_o3(_3,"scoreExceeded2Date")),_o4(_8,_o3(_3,"scoreExceeded30Date")),_o4(_8,_o3(_3,"scoreExceeded45Date")),_o4(_8,_o3(_3,"scoreExceeded75Date")),_o4(_8,_o3(_3,"scoreExceeded125Date")),_o4(_8,_o3(_3,"scoreExceeded200Date")),_o4(_8,_o3(_3,"metaDate"))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230]) as unknown as DocumentNode<PostsRSSFeed, unknown>;
 export const PostsOriginalContentsDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsOriginalContents"),_6,_o5(_7,[_10,_o6(_8,_36,_o5(_7,[_10,_272]))]))]) as unknown as DocumentNode<PostsOriginalContents, unknown>;
-export const RevisionHTMLDoc = _o1(_1,[_697]) as unknown as DocumentNode<RevisionHTML, unknown>;
-export const PostsHTMLDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsHTML"),_6,_o5(_7,[_10,_o6(_8,_36,_o5(_7,[_o4(_25,_696)]))])),_697]) as unknown as DocumentNode<PostsHTML, unknown>;
-export const SuggestAlignmentPostDoc = _o1(_1,[_699,_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SuggestAlignmentPost, unknown>;
-export const AiDigestEmailPostDoc = _o1(_1,[_701]) as unknown as DocumentNode<AiDigestEmailPost, unknown>;
-export const UserRateLimitDisplayDoc = _o1(_1,[_707,_62]) as unknown as DocumentNode<UserRateLimitDisplay, unknown>;
-export const SunshineUsersListDoc = _o1(_1,[_726,_62,_388,_707]) as unknown as DocumentNode<SunshineUsersList, unknown>;
-export const UnclaimedReportsListDoc = _o1(_1,[_736,_154,_62,_23,_135,_144,_180,_188,_388,_707,_194,_726]) as unknown as DocumentNode<UnclaimedReportsList, unknown>;
-export const reviewVoteFragmentDoc = _o1(_1,[_742]) as unknown as DocumentNode<reviewVoteFragment, unknown>;
-export const reviewAdminDashboardDoc = _o1(_1,[_744]) as unknown as DocumentNode<reviewAdminDashboard, unknown>;
-export const ReviewWinnerAnnouncementDoc = _o1(_1,[_746]) as unknown as DocumentNode<ReviewWinnerAnnouncement, unknown>;
-export const RevisionMetadataWithChangeMetricsDoc = _o1(_1,[_749,_613,_62]) as unknown as DocumentNode<RevisionMetadataWithChangeMetrics, unknown>;
-export const RevisionHistoryEntryDoc = _o1(_1,[_751,_613,_62]) as unknown as DocumentNode<RevisionHistoryEntry, unknown>;
-export const RevisionHistorySummaryEditDoc = _o1(_1,[_754,_613,_62,_751,_514]) as unknown as DocumentNode<RevisionHistorySummaryEdit, unknown>;
-export const TagDetailsFragmentDoc = _o1(_1,[_756,_234,_62,_230,_154,_243]) as unknown as DocumentNode<TagDetailsFragment, unknown>;
-export const TagFragmentDoc = _o1(_1,[_759,_154,_62,_234,_230,_243,_756]) as unknown as DocumentNode<TagFragment, unknown>;
-export const MultiDocumentContentDisplayDoc = _o1(_1,[_762,_230,_514,_275]) as unknown as DocumentNode<MultiDocumentContentDisplay, unknown>;
-export const TagHistoryFragmentDoc = _o1(_1,[_767,_154,_62,_234,_230,_243,_756,_514,_275,_759,_762]) as unknown as DocumentNode<TagHistoryFragment, unknown>;
-export const ArbitalLinkedPagesFragmentDoc = _o1(_1,[_770]) as unknown as DocumentNode<ArbitalLinkedPagesFragment, unknown>;
-export const MultiDocumentEditDoc = _o1(_1,[_774,_514,_230,_275,_762,_770]) as unknown as DocumentNode<MultiDocumentEdit, unknown>;
-export const MultiDocumentParentDocumentDoc = _o1(_1,[_778,_514,_230,_275,_762,_770,_154,_62,_234,_243,_756,_759,_774,_767]) as unknown as DocumentNode<MultiDocumentParentDocument, unknown>;
-export const RevisionTagFragmentDoc = _o1(_1,[_783,_613,_62,_154,_234,_230,_243,_756,_759,_514,_275,_762,_770,_774,_767,_751,_778]) as unknown as DocumentNode<RevisionTagFragment, unknown>;
-export const TagRecentDiscussionDoc = _o1(_1,[_787,_154,_62,_234,_230,_243,_756,_759,_180]) as unknown as DocumentNode<TagRecentDiscussion, unknown>;
-export const RecentDiscussionRevisionTagFragmentDoc = _o1(_1,[_790,_613,_62,_154,_234,_230,_243,_756,_759,_180,_751,_787]) as unknown as DocumentNode<RecentDiscussionRevisionTagFragment, unknown>;
-export const WithVoteRevisionDoc = _o1(_1,[_792]) as unknown as DocumentNode<WithVoteRevision, unknown>;
-export const newRSSFeedFragmentDoc = _o1(_1,[_794]) as unknown as DocumentNode<newRSSFeedFragment, unknown>;
-export const SequenceContinueReadingFragmentDoc = _o1(_1,[_796]) as unknown as DocumentNode<SequenceContinueReadingFragment, unknown>;
-export const SequencesEditDoc = _o1(_1,[_798,_234,_62,_230,_243,_275]) as unknown as DocumentNode<SequencesEdit, unknown>;
-export const SpotlightMinimumInfoDoc = _o1(_1,[_803]) as unknown as DocumentNode<SpotlightMinimumInfo, unknown>;
-export const SpotlightHeaderEventSubtitleDoc = _o1(_1,[_o2(_2,_o3(_3,"SpotlightHeaderEventSubtitle"),_800,_o5(_7,[_804,_o6(_8,_206,_162),_o6(_8,_623,_629),_163])),_803]) as unknown as DocumentNode<SpotlightHeaderEventSubtitle, unknown>;
-export const SpotlightEditQueryFragmentDoc = _o1(_1,[_807,_230,_803,_275]) as unknown as DocumentNode<SpotlightEditQueryFragment, unknown>;
-export const SubscriptionStateDoc = _o1(_1,[_810]) as unknown as DocumentNode<SubscriptionState, unknown>;
-export const MembersOfGroupFragmentDoc = _o1(_1,[_812,_62]) as unknown as DocumentNode<MembersOfGroupFragment, unknown>;
-export const TagFlagFragmentDoc = _o1(_1,[_815]) as unknown as DocumentNode<TagFlagFragment, unknown>;
-export const TagFlagEditFragmentDoc = _o1(_1,[_818,_230,_815,_275]) as unknown as DocumentNode<TagFlagEditFragment, unknown>;
-export const TagRelHistoryFragmentDoc = _o1(_1,[_820,_23,_135,_62,_144,_154,_180,_188,_391,_194]) as unknown as DocumentNode<TagRelHistoryFragment, unknown>;
-export const TagRelCreationFragmentDoc = _o1(_1,[_822,_154,_23,_135,_62,_144,_180,_188,_391,_401,_194,_597]) as unknown as DocumentNode<TagRelCreationFragment, unknown>;
-export const TagCreationHistoryFragmentDoc = _o1(_1,[_825,_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<TagCreationHistoryFragment, unknown>;
-export const TagSectionPreviewFragmentDoc = _o1(_1,[_827,_154]) as unknown as DocumentNode<TagSectionPreviewFragment, unknown>;
-export const TagWithFlagsFragmentDoc = _o1(_1,[_833,_154,_62,_234,_230,_243,_756,_759,_815]) as unknown as DocumentNode<TagWithFlagsFragment, unknown>;
-export const TagPageFragmentDoc = _o1(_1,[_849,_154,_62,_234,_230,_243,_756,_759,_815,_23,_135,_144,_180,_188,_194,_199,_833,_203]) as unknown as DocumentNode<TagPageFragment, unknown>;
-export const MultiDocumentWithContributorsDoc = _o1(_1,[_851,_514,_230,_275,_762,_770,_774,_62]) as unknown as DocumentNode<MultiDocumentWithContributors, unknown>;
-export const TagPageArbitalContentFragmentDoc = _o1(_1,[_854,_514,_230,_275,_762,_770,_774,_62,_851]) as unknown as DocumentNode<TagPageArbitalContentFragment, unknown>;
-export const TagPageWithArbitalContentFragmentDoc = _o1(_1,[_858,_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_514,_275,_762,_770,_774,_851,_849,_854]) as unknown as DocumentNode<TagPageWithArbitalContentFragment, unknown>;
-export const AllTagsPageFragmentDoc = _o1(_1,[_860,_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<AllTagsPageFragment, unknown>;
-export const TagRevisionFragmentDoc = _o1(_1,[_862,_154,_62,_234,_230,_243,_756]) as unknown as DocumentNode<TagRevisionFragment, unknown>;
-export const TagWithFlagsAndRevisionFragmentDoc = _o1(_1,[_864,_154,_62,_234,_230,_243,_756,_862,_815]) as unknown as DocumentNode<TagWithFlagsAndRevisionFragment, unknown>;
-export const TagPageWithRevisionFragmentDoc = _o1(_1,[_867,_154,_62,_234,_230,_243,_756,_862,_815,_23,_135,_144,_180,_188,_194,_199,_864,_203]) as unknown as DocumentNode<TagPageWithRevisionFragment, unknown>;
-export const TagPageRevisionWithArbitalContentFragmentDoc = _o1(_1,[_870,_154,_62,_234,_230,_243,_756,_862,_815,_864,_23,_135,_144,_180,_188,_194,_199,_203,_514,_275,_762,_770,_774,_851,_867,_854]) as unknown as DocumentNode<TagPageRevisionWithArbitalContentFragment, unknown>;
-export const TagFullContributorsListDoc = _o1(_1,[_872,_62]) as unknown as DocumentNode<TagFullContributorsList, unknown>;
-export const TagEditFragmentDoc = _o1(_1,[_874,_154,_62,_234,_230,_243,_756,_275]) as unknown as DocumentNode<TagEditFragment, unknown>;
-export const SunshineTagFragmentDoc = _o1(_1,[_876,_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<SunshineTagFragment, unknown>;
-export const ExplorePageTagFragmentDoc = _o1(_1,[_878,_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<ExplorePageTagFragment, unknown>;
-export const ConceptItemFragmentDoc = _o1(_1,[_881]) as unknown as DocumentNode<ConceptItemFragment, unknown>;
-export const MultiDocumentRevisionDoc = _o1(_1,[_883,_230,_514,_275]) as unknown as DocumentNode<MultiDocumentRevision, unknown>;
-export const MultiDocumentWithContributorsRevisionDoc = _o1(_1,[_885,_514,_230,_275,_883,_62,_770]) as unknown as DocumentNode<MultiDocumentWithContributorsRevision, unknown>;
-export const TagPageWithArbitalContentAndLensRevisionFragmentDoc = _o1(_1,[_889,_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_514,_275,_883,_770,_849,_885]) as unknown as DocumentNode<TagPageWithArbitalContentAndLensRevisionFragment, unknown>;
-export const WithVoteTagDoc = _o1(_1,[_891,_154]) as unknown as DocumentNode<WithVoteTag, unknown>;
-export const TypoSuggestionsDefaultFragmentDoc = _o1(_1,[_894,_62]) as unknown as DocumentNode<TypoSuggestionsDefaultFragment, unknown>;
-export const UserMostValuablePostInfoDoc = _o1(_1,[_896]) as unknown as DocumentNode<UserMostValuablePostInfo, unknown>;
-export const UserRateLimitMutationFragmentDoc = _o1(_1,[_898]) as unknown as DocumentNode<UserRateLimitMutationFragment, unknown>;
-export const UsersCurrentCommentRateLimitDoc = _o1(_1,[_903]) as unknown as DocumentNode<UsersCurrentCommentRateLimit, unknown>;
-export const UsersCurrentPostRateLimitDoc = _o1(_1,[_907]) as unknown as DocumentNode<UsersCurrentPostRateLimit, unknown>;
-export const UserKarmaChangesDoc = _o1(_1,[_926]) as unknown as DocumentNode<UserKarmaChanges, unknown>;
-export const UserAltAccountsFragmentDoc = _o1(_1,[_931,_62,_388,_707,_726]) as unknown as DocumentNode<UserAltAccountsFragment, unknown>;
-export const UserClientIdsInfoDoc = _o1(_1,[_933]) as unknown as DocumentNode<UserClientIdsInfo, unknown>;
-export const UsersMapEntryDoc = _o1(_1,[_941]) as unknown as DocumentNode<UsersMapEntry, unknown>;
-export const UsersProfileDoc = _o1(_1,[_955,_62,_230]) as unknown as DocumentNode<UsersProfile, unknown>;
-export const UsersCurrentDoc = _o1(_1,[_985,_62,_230]) as unknown as DocumentNode<UsersCurrent, unknown>;
-export const UsersEditDoc = _o1(_1,[_994,_62,_230,_955,_985,_275]) as unknown as DocumentNode<UsersEdit, unknown>;
-export const UsersWithReviewInfoDoc = _o1(_1,[_o2(_2,_o3(_3,"UsersWithReviewInfo"),_47,_o5(_7,[_67,_127,_447])),_62]) as unknown as DocumentNode<UsersWithReviewInfo, unknown>;
-export const UsersProfileEditDoc = _o1(_1,[_o2(_2,_o3(_3,"UsersProfileEdit"),_47,_o5(_7,[_10,_12,_31,_51,_989,_943,_o6(_8,_o3(_3,"organizerOfGroups"),_995),_o4(_8,_o3(_3,"programParticipation")),_713,_111,_944,_945,_946,_947,_948])),_230,_62,_275,_483]) as unknown as DocumentNode<UsersProfileEdit, unknown>;
-export const UsersCrosspostInfoDoc = _o1(_1,[_997]) as unknown as DocumentNode<UsersCrosspostInfo, unknown>;
-export const SuggestAlignmentUserDoc = _o1(_1,[_999,_62]) as unknown as DocumentNode<SuggestAlignmentUser, unknown>;
-export const UsersMergeSearchResultDoc = _o1(_1,[_1001,_62]) as unknown as DocumentNode<UsersMergeSearchResult, unknown>;
-export const TagRelVotesDoc = _o1(_1,[_1009,_597]) as unknown as DocumentNode<TagRelVotes, unknown>;
-export const TagRelFragmentDoc = _o1(_1,[_1011,_154,_23,_135,_62,_144,_180,_188,_391,_401,_194]) as unknown as DocumentNode<TagRelFragment, unknown>;
-export const TagVotingActivityDoc = _o1(_1,[_1014,_597,_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1009,_1011]) as unknown as DocumentNode<TagVotingActivity, unknown>;
-export const UserVotesDoc = _o1(_1,[_1016]) as unknown as DocumentNode<UserVotes, unknown>;
-export const UserVotesWithDocumentDoc = _o1(_1,[_1019,_154,_62,_180,_23,_135,_144,_188,_194,_199,_1016,_213,_203]) as unknown as DocumentNode<UserVotesWithDocument, unknown>;
-export const FeedPostFragmentDoc = _o1(_1,[_1022,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<FeedPostFragment, unknown>;
-export const FeedCommentThreadFragmentDoc = _o1(_1,[_1024,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222]) as unknown as DocumentNode<FeedCommentThreadFragment, unknown>;
-export const SpotlightDisplayDoc = _o1(_1,[_1026,_803,_62]) as unknown as DocumentNode<SpotlightDisplay, unknown>;
-export const FeedSpotlightFragmentDoc = _o1(_1,[_1031,_803,_62,_23,_135,_144,_154,_180,_188,_194,_199,_1026,_203]) as unknown as DocumentNode<FeedSpotlightFragment, unknown>;
-export const FeedSubscriptionSuggestionsFragmentDoc = _o1(_1,[_1033,_62]) as unknown as DocumentNode<FeedSubscriptionSuggestionsFragment, unknown>;
-export const FeedMarkerFragmentDoc = _o1(_1,[_1035]) as unknown as DocumentNode<FeedMarkerFragment, unknown>;
-export const RunPangramOnTextDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RunPangramOnText"),[_o12(_1038,_1039,_1042),_o12(_1038,_1044,_o4(_5,_o3(_3,"PangramModel")))],_o5(_7,[_o7(_8,_o3(_3,"runPangramOnText"),[_o8(_599,_380,_1039),_o8(_599,_1043,_1044)],_o5(_7,[_o4(_8,_o3(_3,"analyzedText")),_375,_376,_377,_378,_o6(_8,_379,_o5(_7,[_381,_96,_382,_383]))]))]))]) as unknown as DocumentNode<RunPangramOnTextMutation, RunPangramOnTextMutationVariables>;
-export const MarkdownCollectionByDocumentIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownCollectionByDocumentId"),_1047,_o5(_7,[_o7(_8,_1048,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_12,_14,_300,_1058,_o6(_8,_301,_o5(_7,[_10,_14,_249,_253,_262,_o6(_8,_263,_232)]))]))]))]))]) as unknown as DocumentNode<MarkdownCollectionByDocumentIdQuery, MarkdownCollectionByDocumentIdQueryVariables>;
-export const MarkdownCollectionPostsByDocumentIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownCollectionPostsByDocumentId"),_1047,_o5(_7,[_o7(_8,_1048,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_o6(_8,_301,_o5(_7,[_10,_1059,_o6(_8,_263,_o5(_7,[_10,_o6(_8,_258,_o5(_7,[_10,_1059]))]))]))]))]))]))]) as unknown as DocumentNode<MarkdownCollectionPostsByDocumentIdQuery, MarkdownCollectionPostsByDocumentIdQueryVariables>;
-export const MarkdownCommunityPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownCommunityPage"),[_o12(_1038,_1060,_1061),_o12(_1038,_1062,_1061),_o12(_1038,_1063,_1064),_o12(_1038,_1065,_1064),_o12(_1038,_1066,_1068)],_o5(_7,[_o15(_8,_o3(_3,"upcomingInPerson"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1069,_o14(_1050,[_1072,_o8(_1051,_105,_1071)]))])),_1073],_1076),_o15(_8,_1077,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1077,_1078)])),_1073],_1076),_o16(_8,_o3(_3,"nearbyInPerson"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"nearbyEvents"),_o14(_1050,[_o8(_1051,_936,_1063),_o8(_1051,_938,_1065),_1072]))])),_o8(_599,_841,_1062)],[_o10(_1079,_1080,[_o8(_599,_1081,_1066)])],_1076)]))]) as unknown as DocumentNode<MarkdownCommunityPageQuery, MarkdownCommunityPageQueryVariables>;
-export const MarkdownFrontPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownFrontPage"),[_o12(_1038,_1082,_1061),_o12(_1038,_1083,_1061)],_o5(_7,[_o6(_8,_1084,_o5(_7,[_10,_801,_802,_348,_o6(_8,_623,_232),_o6(_8,_161,_769)])),_o15(_8,_1085,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1085,_1078)])),_1087],_1089),_o15(_8,_o3(_3,"recent"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"magic"),_1078)])),_o8(_599,_841,_1082)],_1089),_o15(_8,_o3(_3,"latest"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,_1090),_1078)])),_o8(_599,_841,_1083)],_1089)])),_23,_135,_62,_144,_154,_180,_188,_587]) as unknown as DocumentNode<MarkdownFrontPageQuery, MarkdownFrontPageQueryVariables>;
-export const PostMarkdownCommentByIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMarkdownCommentById"),[_1092,_o12(_1038,_1093,_1068)],_o5(_7,[_o7(_8,_215,_1095,_o5(_7,[_o6(_8,_1057,_o5(_7,[_1096,_o6(_8,_36,_o5(_7,[_o17(_8,_273,[_o10(_1079,_1080,[_o8(_599,_1081,_1093)])])]))]))]))])),_345]) as unknown as DocumentNode<PostMarkdownCommentByIdQuery, PostMarkdownCommentByIdQueryVariables>;
-export const PostMarkdownCommentsPostDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMarkdownCommentsPost"),_1099,_o5(_7,[_o7(_8,_206,_1100,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_12,_14,_58]))]))]))]) as unknown as DocumentNode<PostMarkdownCommentsPostQuery, PostMarkdownCommentsPostQueryVariables>;
-export const PostMarkdownCommentsTopDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMarkdownCommentsTop"),_1103,_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"postCommentsTop"),_1104)])),_1105],_1106)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsTopQuery, PostMarkdownCommentsTopQueryVariables>;
-export const PostMarkdownCommentsNewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMarkdownCommentsNew"),_1103,_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"postCommentsNew"),_1104)])),_1105],_1106)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsNewQuery, PostMarkdownCommentsNewQueryVariables>;
-export const PostMarkdownCommentsOldDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMarkdownCommentsOld"),_1103,_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"postCommentsOld"),_1104)])),_1105],_1106)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsOldQuery, PostMarkdownCommentsOldQueryVariables>;
-export const MarkdownLatestPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownLatestPosts"),_1110,_o5(_7,[_o7(_8,_254,_1112,_1089)])),_23,_135,_62,_144,_154,_180,_188,_587]) as unknown as DocumentNode<MarkdownLatestPostsQuery, MarkdownLatestPostsQueryVariables>;
-export const MarkdownSequenceByIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownSequenceById"),[_1115,_o12(_1038,_1116,_1061)],_o5(_7,[_o7(_8,_623,[_1117],_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_48,_65,_1075,_1058]))])),_o7(_8,_258,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"SequenceChapters"),_o14(_1050,[_o8(_1051,_250,_1114)]))])),_o8(_599,_841,_1116)],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_14,_249,_o6(_8,_254,_1088)]))]))])),_23,_135,_62,_144,_154,_180,_188,_587]) as unknown as DocumentNode<MarkdownSequenceByIdQuery, MarkdownSequenceByIdQueryVariables>;
-export const MarkdownTagBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownTagBySlug"),_1120,_o5(_7,[_o7(_8,_187,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1121,_1122)])),_1123],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_131,_12,_248,_149,_o6(_8,_393,_769),_o6(_8,_395,_769),_o6(_8,_397,_o5(_7,[_10,_343]))]))]))]))]) as unknown as DocumentNode<MarkdownTagBySlugQuery, MarkdownTagBySlugQueryVariables>;
-export const MarkdownTagPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownTagPosts"),[_1124,_1102],_o5(_7,[_o7(_8,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_91,_o14(_1050,[_o8(_1051,_159,_601)]))])),_1105],_1089)])),_23,_135,_62,_144,_154,_180,_188,_587]) as unknown as DocumentNode<MarkdownTagPostsQuery, MarkdownTagPostsQueryVariables>;
-export const MarkdownUserProfileDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownUserProfile"),_1120,_o5(_7,[_o7(_8,_293,[_1126,_1123],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_12,_31,_50,_o4(_8,_o3(_3,"bio")),_52,_53,_57,_58,_48]))]))]))]) as unknown as DocumentNode<MarkdownUserProfileQuery, MarkdownUserProfileQueryVariables>;
-export const MarkdownUserProfilePostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownUserProfilePosts"),[_1128,_o12(_1038,_1129,_1061)],_o5(_7,[_o15(_8,_o3(_3,"topPosts"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1130,_o14(_1050,[_1131,_o8(_1051,_1132,_o9(_628,"top",false)),_1134]))])),_1087],_1089),_o15(_8,_o3(_3,"recentPosts"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1130,_o14(_1050,[_1131,_1136,_1134]))])),_o8(_599,_841,_1129)],_1089)])),_23,_135,_62,_144,_154,_180,_188,_587]) as unknown as DocumentNode<MarkdownUserProfilePostsQuery, MarkdownUserProfilePostsQueryVariables>;
-export const MarkdownUserProfileRecentCommentsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MarkdownUserProfileRecentComments"),[_1128,_1137],_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1138,_o14(_1050,[_1131,_o8(_1051,_1139,_1135)]))])),_o8(_599,_841,_670)],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_28,_27,_94,_168,_1075,_348,_344]))]))]))]) as unknown as DocumentNode<MarkdownUserProfileRecentCommentsQuery, MarkdownUserProfileRecentCommentsQueryVariables>;
-export const HocuspocusAuthQueryServerDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HocuspocusAuthQueryServer"),_1143,_1149)]) as unknown as DocumentNode<HocuspocusAuthQueryServerQuery, HocuspocusAuthQueryServerQueryVariables>;
-export const McpPostMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"McpPostMetadata"),_1099,_o5(_7,[_o7(_8,_206,_1100,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_15]))]))]))]) as unknown as DocumentNode<McpPostMetadataQuery, McpPostMetadataQueryVariables>;
-export const LocalgroupMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LocalgroupMetadata"),[_o12(_1038,_1150,_1041)],_o5(_7,[_o7(_8,_1151,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1150)]))],_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_131,_241,_39]))]))]))]) as unknown as DocumentNode<LocalgroupMetadataQuery, LocalgroupMetadataQueryVariables>;
-export const multiModeratorCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModeratorCommentsQuery"),[_o12(_1038,_1153,_1156)],_o5(_7,[_o7(_8,_919,[_1158],_o5(_7,[_1159]))])),_154,_62,_180,_23,_310]) as unknown as DocumentNode<multiModeratorCommentsQueryQuery, multiModeratorCommentsQueryQueryVariables>;
-export const RejectionAppealPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"RejectionAppealPageQuery"),[_1160,_1161],_o5(_7,[_o7(_8,_o3(_3,"rejectionReview"),[_901,_1162],_o5(_7,[_o6(_8,_206,_o5(_7,[_10,_12,_14,_179])),_o6(_8,_215,_o5(_7,[_10,_179,_348])),_o6(_8,_o3(_3,"appeal"),_1163),_427,_o4(_8,_o3(_3,"unavailableReason"))]))])),_373]) as unknown as DocumentNode<RejectionAppealPageQueryQuery, RejectionAppealPageQueryQueryVariables>;
-export const createRejectionAppealRejectionAppealPageDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createRejectionAppealRejectionAppealPage"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateRejectionAppealDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createRejectionAppeal"),_1166,_o5(_7,[_o6(_8,_270,_1163)]))])),_373]) as unknown as DocumentNode<createRejectionAppealRejectionAppealPageMutation, createRejectionAppealRejectionAppealPageMutationVariables>;
-export const ProfilePostDiamondDataQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfilePostDiamondDataQuery"),_1169,_o5(_7,[_o7(_8,_o3(_3,"ProfileDiamondPosts"),_1171,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_12,_1172,_52,_o4(_8,_o3(_3,"isReviewWinner")),_o4(_8,_o3(_3,"isCurated"))])),_844]))]))]) as unknown as DocumentNode<ProfilePostDiamondDataQueryQuery, ProfilePostDiamondDataQueryQueryVariables>;
-export const ProfileCommentDiamondDataQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfileCommentDiamondDataQuery"),_1169,_o5(_7,[_o7(_8,_o3(_3,"ProfileDiamondComments"),_1171,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_8,_1113),_1172,_52,_158])),_844]))]))]) as unknown as DocumentNode<ProfileCommentDiamondDataQueryQuery, ProfileCommentDiamondDataQueryQueryVariables>;
-export const ProfileUserQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfileUserQuery"),_1176,_1179),_62,_230,_955]) as unknown as DocumentNode<ProfileUserQueryQuery, ProfileUserQueryQueryVariables>;
-export const ProfilePostsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfilePostsQuery"),_1180,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_24)])),_844]))])),_23,_40]) as unknown as DocumentNode<ProfilePostsQueryQuery, ProfilePostsQueryQueryVariables>;
-export const ProfilePageCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfilePageCommentsQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<ProfilePageCommentsQueryQuery, ProfilePageCommentsQueryQueryVariables>;
-export const ProfilePageQuickTakesTabDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfilePageQuickTakesTab"),_1182,_1185),_154,_62,_180,_23,_310,_314]) as unknown as DocumentNode<ProfilePageQuickTakesTabQuery, ProfilePageQuickTakesTabQueryVariables>;
-export const ProfileSequencesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfileSequencesQuery"),_1186,_o5(_7,[_o7(_8,_263,_1177,_o5(_7,[_o6(_8,_1074,_1187),_844]))])),_796]) as unknown as DocumentNode<ProfileSequencesQueryQuery, ProfileSequencesQueryQueryVariables>;
-export const ProfilePageWikiEditsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfilePageWikiEditsQuery"),_1188,_1191),_613,_62,_751,_154,_234,_230,_243,_756,_759,_514,_275,_762,_767,_770,_774,_778,_783]) as unknown as DocumentNode<ProfilePageWikiEditsQueryQuery, ProfilePageWikiEditsQueryQueryVariables>;
-export const ProfileTopPostsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfileTopPostsQuery"),_1180,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_41)])),_844]))])),_23,_45]) as unknown as DocumentNode<ProfileTopPostsQueryQuery, ProfileTopPostsQueryQueryVariables>;
-export const AdminMetadataQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"AdminMetadataQuery"),_o5(_7,[_o4(_8,_o3(_3,"AdminMetadata"))]))]) as unknown as DocumentNode<AdminMetadataQueryQuery, AdminMetadataQueryQueryVariables>;
-export const SearchSynonymsDocument = _o1(_1,[_o18(_1036,_470,_1192,_o5(_7,[_o4(_8,_1192)]))]) as unknown as DocumentNode<SearchSynonymsQuery, SearchSynonymsQueryVariables>;
-export const UpdateSearchSynonymsDocument = _o1(_1,[_o11(_1036,_1037,_1193,[_o12(_1038,_1195,_1156)],_o5(_7,[_o10(_8,_1193,[_o8(_599,_1194,_1195)])]))]) as unknown as DocumentNode<UpdateSearchSynonymsMutation, UpdateSearchSynonymsMutationVariables>;
-export const updateCurationNoticeCurationNoticesFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCurationNoticeCurationNoticesForm"),_1198,_1201),_62,_154,_180,_23,_230,_275,_589]) as unknown as DocumentNode<updateCurationNoticeCurationNoticesFormMutation, updateCurationNoticeCurationNoticesFormMutationVariables>;
-export const createCurationNoticeCurationNoticesFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createCurationNoticeCurationNoticesForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateCurationNoticeDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createCurationNotice"),_1166,_1200)])),_62,_154,_180,_23,_230,_275,_589]) as unknown as DocumentNode<createCurationNoticeCurationNoticesFormMutation, createCurationNoticeCurationNoticesFormMutationVariables>;
-export const updatePostCurationNoticesItem1Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostCurationNoticesItem1"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostCurationNoticesItem1Mutation, updatePostCurationNoticesItem1MutationVariables>;
-export const updateCurationNoticeCurationNoticesItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCurationNoticeCurationNoticesItem"),_1198,_1201),_62,_154,_180,_23,_230,_275,_589]) as unknown as DocumentNode<updateCurationNoticeCurationNoticesItemMutation, updateCurationNoticeCurationNoticesItemMutationVariables>;
-export const createCommentCurationNoticesItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createCommentCurationNoticesItem"),_1205,_1208),_154,_62,_180]) as unknown as DocumentNode<createCommentCurationNoticesItemMutation, createCommentCurationNoticesItemMutationVariables>;
-export const multiCurationNoticeCurationPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCurationNoticeCurationPageQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"CurationNoticeSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_591,_1177,_o5(_7,[_1209,_844]))])),_62,_154,_180,_23,_230,_275,_589]) as unknown as DocumentNode<multiCurationNoticeCurationPageQueryQuery, multiCurationNoticeCurationPageQueryQueryVariables>;
-export const AdminEmailPreviewAudienceDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AdminEmailPreviewAudience"),[_o12(_1038,_1210,_o13(_1040,_o4(_5,_o3(_3,"AdminEmailPreviewAudienceInput"))))],_o5(_7,[_o7(_8,_o3(_3,"adminEmailPreviewAudience"),_1211,_o5(_7,[_844,_o6(_8,_o3(_3,"sample"),_o5(_7,[_20,_447]))]))]))]) as unknown as DocumentNode<AdminEmailPreviewAudienceQuery, AdminEmailPreviewAudienceQueryVariables>;
-export const AdminSendTestEmailDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"AdminSendTestEmail"),_1212,_o5(_7,[_o7(_8,_1213,_1211,_o5(_7,[_1214,_88,_447,_o4(_8,_o3(_3,"unsubscribeUrl"))]))]))]) as unknown as DocumentNode<AdminSendTestEmailMutation, AdminSendTestEmailMutationVariables>;
-export const AdminSendBulkEmailDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"AdminSendBulkEmail"),[_o12(_1038,_1210,_o13(_1040,_o4(_5,_o3(_3,"AdminSendBulkEmailInput"))))],_o5(_7,[_o7(_8,_o3(_3,"adminSendBulkEmail"),_1211,_o5(_7,[_1214,_o4(_8,_1215),_o4(_8,_o3(_3,"processed")),_o4(_8,_o3(_3,"batches")),_o6(_8,_o3(_3,"errors"),_o5(_7,[_o4(_8,_o3(_3,"batch")),_88])),_o4(_8,_o3(_3,"lastAfterUserId"))]))]))]) as unknown as DocumentNode<AdminSendBulkEmailMutation, AdminSendBulkEmailMutationVariables>;
-export const randomUserDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"randomUser"),[_o12(_1038,_1217,_1042)],_o5(_7,[_o7(_8,_o3(_3,"GetRandomUser"),[_o8(_599,_1216,_1217)],_68)])),_62]) as unknown as DocumentNode<randomUserQuery, randomUserQueryVariables>;
-export const AdminHomePageDesignsDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"AdminHomePageDesigns"),_o5(_7,[_o6(_8,_o3(_3,"adminHomePageDesigns"),_o5(_7,[_10,_1219,_14,_170,_1221,_1223,_1224,_48,_1225,_474,_372,_o4(_8,_o3(_3,"ownerDisplayName")),_o4(_8,_o3(_3,"ownerSlug"))]))]))]) as unknown as DocumentNode<AdminHomePageDesignsQuery, AdminHomePageDesignsQueryVariables>;
-export const SetHomePageDesignVerifiedDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SetHomePageDesignVerified"),[_o12(_1038,_1227,_1042),_o12(_1038,_1228,_1067),_o12(_1038,_1229,_1067)],_o5(_7,[_o7(_8,_o3(_3,"setHomePageDesignVerified"),[_o8(_599,_1226,_1227),_o8(_599,_1220,_1228),_o8(_599,_1222,_1229)],_o5(_7,[_10,_1221,_1223,_1224]))]))]) as unknown as DocumentNode<SetHomePageDesignVerifiedMutation, SetHomePageDesignVerifiedMutationVariables>;
-export const UpdateCommentDeletedDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"UpdateCommentDeleted"),_1230,_o5(_7,[_o7(_8,_1231,_1199,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_55]))]))]))]) as unknown as DocumentNode<UpdateCommentDeletedMutation, UpdateCommentDeletedMutationVariables>;
-export const MigrationsDashboardQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"MigrationsDashboardQuery"),_o5(_7,[_o6(_8,_o3(_3,"MigrationsDashboard"),_o5(_7,[_o6(_8,_o3(_3,"migrations"),_o5(_7,[_131,_o4(_8,_o3(_3,"dateWritten")),_o6(_8,_o3(_3,"runs"),_o5(_7,[_131,_o4(_8,_o3(_3,"started")),_o4(_8,_o3(_3,"finished")),_o4(_8,_o3(_3,"succeeded"))])),_o4(_8,_o3(_3,"lastRun"))]))]))]))]) as unknown as DocumentNode<MigrationsDashboardQueryQuery, MigrationsDashboardQueryQueryVariables>;
-export const AiDigestIssueContentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AiDigestIssueContent"),[_1233,_1234],_o5(_7,[_1238,_o7(_8,_919,[_1158,_o8(_599,_841,_o3(_1086,"40")),_1237],_1239)])),_701,_349]) as unknown as DocumentNode<AiDigestIssueContentQuery, AiDigestIssueContentQueryVariables>;
-export const ContentForYouOverviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ContentForYouOverview"),[_1128,_1102],_o5(_7,[_o7(_8,_30,_1240,_o5(_7,[_o6(_8,_1057,_1241)])),_o7(_8,_1242,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1243,_o14(_1050,[_o8(_1051,_1244,_1127)]))])),_1105,_1237],_1245)])),_77]) as unknown as DocumentNode<ContentForYouOverviewQuery, ContentForYouOverviewQueryVariables>;
-export const ContentForYouIssueQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ContentForYouIssueQuery"),_1248,_o5(_7,[_o7(_8,_o3(_3,"aiDigestIssue"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1247)]))],_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_78)]))]))])),_77,_80]) as unknown as DocumentNode<ContentForYouIssueQueryQuery, ContentForYouIssueQueryQueryVariables>;
-export const UpdateContentForYouInstructionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"UpdateContentForYouInstructions"),_1249,_o5(_7,[_o7(_8,_1250,_1199,_o5(_7,[_o6(_8,_270,_1241)]))]))]) as unknown as DocumentNode<UpdateContentForYouInstructionsMutation, UpdateContentForYouInstructionsMutationVariables>;
-export const GenerateContentForYouIssueMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"GenerateContentForYouIssueMutation"),[_1252],_o5(_7,[_o10(_8,_1253,[_1254])]))]) as unknown as DocumentNode<GenerateContentForYouIssueMutationMutation, GenerateContentForYouIssueMutationMutationVariables>;
-export const ClearContentForYouRecommendationHistoryMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ClearContentForYouRecommendationHistoryMutation"),[_1257],_o5(_7,[_o10(_8,_1258,[_1259])]))]) as unknown as DocumentNode<ClearContentForYouRecommendationHistoryMutationMutation, ClearContentForYouRecommendationHistoryMutationMutationVariables>;
-export const multiCommentAFUnreviewedCommentCountQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentAFUnreviewedCommentCountQuery"),_1182,_1261),_154,_62,_180,_23,_341]) as unknown as DocumentNode<multiCommentAFUnreviewedCommentCountQueryQuery, multiCommentAFUnreviewedCommentCountQueryQueryVariables>;
-export const setPostSuggestedForAlignmentDocument = _o1(_1,[_o11(_1036,_1037,_1262,_1267,_o5(_7,[_o7(_8,_1262,_1269,_1270)])),_23,_135,_62,_144,_154,_180,_188,_194,_699]) as unknown as DocumentNode<setPostSuggestedForAlignmentMutation, setPostSuggestedForAlignmentMutationVariables>;
-export const setCommentSuggestedForAlignmentDocument = _o1(_1,[_o11(_1036,_1037,_1271,[_1092,_1266],_o5(_7,[_o7(_8,_1271,[_1162,_1268],_1260)])),_154,_62,_180,_23,_341]) as unknown as DocumentNode<setCommentSuggestedForAlignmentMutation, setCommentSuggestedForAlignmentMutationVariables>;
-export const alignmentPostDocument = _o1(_1,[_o11(_1036,_1037,_1272,[_1160,_1273],_o5(_7,[_o7(_8,_1272,[_901,_675],_728)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<alignmentPostMutation, alignmentPostMutationVariables>;
-export const multiUserAuthorAnalyticsPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserAuthorAnalyticsPageQuery"),_1176,_1275),_62]) as unknown as DocumentNode<multiUserAuthorAnalyticsPageQueryQuery, multiUserAuthorAnalyticsPageQueryQueryVariables>;
-export const PostsAnalyticsPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsAnalyticsPage"),_1276,_1279),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<PostsAnalyticsPageQuery, PostsAnalyticsPageQueryVariables>;
-export const multiBookmarkBookmarkedCommentsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiBookmarkBookmarkedCommentsListQuery"),_1280,_o5(_7,[_o7(_8,_1281,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_214)])),_844]))])),_84,_154,_62,_180,_23,_213,_219]) as unknown as DocumentNode<multiBookmarkBookmarkedCommentsListQueryQuery, multiBookmarkBookmarkedCommentsListQueryQueryVariables>;
-export const multiBookmarkBookmarksFeedQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiBookmarkBookmarksFeedQuery"),_1280,_o5(_7,[_o7(_8,_1281,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_223)])),_844]))])),_84,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_227]) as unknown as DocumentNode<multiBookmarkBookmarksFeedQueryQuery, multiBookmarkBookmarksFeedQueryQueryVariables>;
-export const multiBookmarkBookmarksListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiBookmarkBookmarksListQuery"),_1280,_o5(_7,[_o7(_8,_1281,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_204)])),_844]))])),_84,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_210]) as unknown as DocumentNode<multiBookmarkBookmarksListQueryQuery, multiBookmarkBookmarksListQueryQueryVariables>;
-export const getReadHistoryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getReadHistory"),_1286,_o5(_7,[_o7(_8,_o3(_3,"UserReadHistory"),_1288,_o5(_7,[_o6(_8,_254,_o5(_7,[_207,_97]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getReadHistoryQuery, getReadHistoryQueryVariables>;
-export const multiVoteVoteHistoryTabQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiVoteVoteHistoryTabQuery"),_1289,_o5(_7,[_o7(_8,_1290,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_1017)])),_844]))])),_1016,_154,_62,_180,_23,_213,_135,_144,_188,_194,_199,_203,_1019]) as unknown as DocumentNode<multiVoteVoteHistoryTabQueryQuery, multiVoteVoteHistoryTabQueryQueryVariables>;
-export const updateUserBook2020FrontpageWidgetDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserBook2020FrontpageWidget"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserBook2020FrontpageWidgetMutation, updateUserBook2020FrontpageWidgetMutationVariables>;
-export const updateUserBookFrontpageWidgetDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserBookFrontpageWidget"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserBookFrontpageWidgetMutation, updateUserBookFrontpageWidgetMutationVariables>;
-export const CommentEmbeddingsSearchQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentEmbeddingsSearchQuery"),[_1294,_1297],_o5(_7,[_o7(_8,_o3(_3,"CommentEmbeddingSearch"),[_1298,_1299],_217)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<CommentEmbeddingsSearchQueryQuery, CommentEmbeddingsSearchQueryQueryVariables>;
-export const CommentEmbeddingsSimilaritySearchQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentEmbeddingsSimilaritySearchQuery"),[_1092,_1297],_o5(_7,[_o7(_8,_o3(_3,"CommentEmbeddingSimilaritySearch"),[_1162,_1299],_217)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<CommentEmbeddingsSimilaritySearchQueryQuery, CommentEmbeddingsSimilaritySearchQueryQueryVariables>;
-export const CommentByIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentById"),_1276,_1301),_154,_62,_180]) as unknown as DocumentNode<CommentByIdQuery, CommentByIdQueryVariables>;
-export const updateCommentCommentFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentCommentForm"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentCommentFormMutation, updateCommentCommentFormMutationVariables>;
-export const createCommentCommentFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createCommentCommentForm"),_1205,_1208),_154,_62,_180]) as unknown as DocumentNode<createCommentCommentFormMutation, createCommentCommentFormMutationVariables>;
-export const CommentPermalinkDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentPermalink"),_1276,_1305),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<CommentPermalinkQuery, CommentPermalinkQueryVariables>;
-export const LinkedDraftCommentQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LinkedDraftCommentQuery"),_1047,_o5(_7,[_o7(_8,_215,_1307,_o5(_7,[_o6(_8,_1057,_1308)]))])),_154,_62,_180,_23,_317]) as unknown as DocumentNode<LinkedDraftCommentQueryQuery, LinkedDraftCommentQueryQueryVariables>;
-export const CommentEditDocument = _o1(_1,[_o11(_1036,_470,_321,_1276,_o5(_7,[_o7(_8,_215,_1056,_o5(_7,[_o6(_8,_1057,_1309)]))])),_154,_62,_180,_230,_275,_322]) as unknown as DocumentNode<CommentEditQuery, CommentEditQueryVariables>;
-export const CommentDeletedMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentDeletedMetadata"),_1276,_o5(_7,[_o7(_8,_215,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_323)]))]))])),_324]) as unknown as DocumentNode<CommentDeletedMetadataQuery, CommentDeletedMetadataQueryVariables>;
-export const CommentsNewFormDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentsNewForm"),[_1141,_1160],_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_899)]))]))])),_903]) as unknown as DocumentNode<CommentsNewFormQuery, CommentsNewFormQueryVariables>;
-export const multiLWEventLastVisitListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLWEventLastVisitListQuery"),_1310,_o5(_7,[_o7(_8,_1311,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_497)])),_844]))])),_498]) as unknown as DocumentNode<multiLWEventLastVisitListQueryQuery, multiLWEventLastVisitListQueryQueryVariables>;
-export const PostsModerationGuidelinesDocument = _o1(_1,[_o11(_1036,_470,_584,_1276,_o5(_7,[_o15(_8,_584,_206,_1312,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_584)])),_326]))])),_23,_585]) as unknown as DocumentNode<PostsModerationGuidelinesQuery, PostsModerationGuidelinesQueryVariables>;
-export const TagModerationGuidelinesDocument = _o1(_1,[_o11(_1036,_470,_1313,_1276,_o5(_7,[_o15(_8,_1313,_161,_1312,_o5(_7,[_1315,_326]))])),_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<TagModerationGuidelinesQuery, TagModerationGuidelinesQueryVariables>;
-export const updatePostModerationGuidelinesEditFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostModerationGuidelinesEditForm"),_1202,_1316),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<updatePostModerationGuidelinesEditFormMutation, updatePostModerationGuidelinesEditFormMutationVariables>;
-export const updateTagModerationGuidelinesEditFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagModerationGuidelinesEditForm"),_1317,_1321),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<updateTagModerationGuidelinesEditFormMutation, updateTagModerationGuidelinesEditFormMutationVariables>;
-export const PostsEditQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsEditQuery"),[_1046,_1322],_o5(_7,[_o7(_8,_206,_1312,_1324)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<PostsEditQueryQuery, PostsEditQueryQueryVariables>;
-export const TagEditQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagEditQuery"),_1047,_o5(_7,[_o7(_8,_161,_1312,_1326)])),_154,_62,_234,_230,_243,_756,_275,_874]) as unknown as DocumentNode<TagEditQueryQuery, TagEditQueryQueryVariables>;
-export const multiCommentModeratorCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentModeratorCommentsQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentModeratorCommentsQueryQuery, multiCommentModeratorCommentsQueryQueryVariables>;
-export const NewUserGuidelinesDialogDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"NewUserGuidelinesDialog"),_1276,_1301),_154,_62,_180]) as unknown as DocumentNode<NewUserGuidelinesDialogQuery, NewUserGuidelinesDialogQueryVariables>;
-export const ParentCommentSingleDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ParentCommentSingle"),_1276,_1328),_154,_62,_180,_23,_213]) as unknown as DocumentNode<ParentCommentSingleQuery, ParentCommentSingleQueryVariables>;
-export const PopularCommentsDocument = _o1(_1,[_o11(_1036,_470,_1329,_1330,_o5(_7,[_o7(_8,_1329,_1331,_1332)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<PopularCommentsQuery, PopularCommentsQueryVariables>;
-export const SideCommentSingleDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SideCommentSingle"),_1333,_o5(_7,[_o7(_8,_215,[_o8(_599,_1049,_o14(_1050,[_o8(_1051,_1052,_1094)]))],_1304)])),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<SideCommentSingleQuery, SideCommentSingleQueryVariables>;
-export const multiCommentUserCommentsRepliesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentUserCommentsRepliesQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentUserCommentsRepliesQueryQuery, multiCommentUserCommentsRepliesQueryQueryVariables>;
-export const multiUserUserCommentsRepliesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserUserCommentsRepliesQuery"),_1176,_1179),_62,_230,_955]) as unknown as DocumentNode<multiUserUserCommentsRepliesQueryQuery, multiUserUserCommentsRepliesQueryQueryVariables>;
-export const DraftCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"DraftCommentsQuery"),_1182,_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_1308),_844]))])),_154,_62,_180,_23,_317]) as unknown as DocumentNode<DraftCommentsQueryQuery, DraftCommentsQueryQueryVariables>;
-export const multiCommentRecentCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentRecentCommentsQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentRecentCommentsQueryQuery, multiCommentRecentCommentsQueryQueryVariables>;
-export const multiCommentuseCommentQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentuseCommentQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentuseCommentQueryQuery, multiCommentuseCommentQueryQueryVariables>;
-export const MyHomePageDesignSummariesDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"MyHomePageDesignSummaries"),_o5(_7,[_o6(_8,_o3(_3,"myHomePageDesignSummaries"),_o5(_7,[_1219,_14,_48]))]))]) as unknown as DocumentNode<MyHomePageDesignSummariesQuery, MyHomePageDesignSummariesQueryVariables>;
-export const HomePageDesignByPublicIdFullDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomePageDesignByPublicIdFull"),_1336,_o5(_7,[_o7(_8,_1337,_1338,_o5(_7,[_10,_1219,_170,_14,_1225,_o4(_8,_o3(_3,"conversationHistory"))]))]))]) as unknown as DocumentNode<HomePageDesignByPublicIdFullQuery, HomePageDesignByPublicIdFullQueryVariables>;
-export const MarketplaceHomePageDesignsDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"MarketplaceHomePageDesigns"),_o5(_7,[_o6(_8,_o3(_3,"marketplaceHomePageDesigns"),_o5(_7,[_1219,_14,_170,_1221,_372,_o4(_8,_o3(_3,"commentBaseScore"))]))]))]) as unknown as DocumentNode<MarketplaceHomePageDesignsQuery, MarketplaceHomePageDesignsQueryVariables>;
-export const PublishHomePageDesignDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"PublishHomePageDesign"),[_o12(_1038,_1210,_o13(_1040,_o4(_5,_o3(_3,"PublishHomePageDesignInput"))))],_o5(_7,[_o7(_8,_o3(_3,"publishHomePageDesign"),_1211,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_1219,_372]))]))]))]) as unknown as DocumentNode<PublishHomePageDesignMutation, PublishHomePageDesignMutationVariables>;
-export const HomePageDesignByPublicIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomePageDesignByPublicId"),_1336,_o5(_7,[_o7(_8,_1337,_1338,_1339)]))]) as unknown as DocumentNode<HomePageDesignByPublicIdQuery, HomePageDesignByPublicIdQueryVariables>;
-export const MyHomePageDesignsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MyHomePageDesigns"),_1330,_o5(_7,[_o7(_8,_o3(_3,"myHomePageDesigns"),_1331,_1339)]))]) as unknown as DocumentNode<MyHomePageDesignsQuery, MyHomePageDesignsQueryVariables>;
-export const HomeDesignKarmaChangesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomeDesignKarmaChanges"),_1276,_o5(_7,[_o7(_8,_30,_1312,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_o6(_8,_909,_o5(_7,[_910,_911,_913,_915,_916,_o6(_8,_254,_o5(_7,[_10,_917,_158,_14,_12,_225])),_o6(_8,_919,_o5(_7,[_10,_917,_372,_734,_158,_920,_921,_923,_924,_167,_225])),_o6(_8,_925,_o5(_7,[_10,_917,_160,_923,_924,_225]))]))]))]))]))]) as unknown as DocumentNode<HomeDesignKarmaChangesQuery, HomeDesignKarmaChangesQueryVariables>;
-export const HomeDesignReadStatusesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomeDesignReadStatuses"),_1340,_o5(_7,[_o7(_8,_254,_1342,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_99]))]))]))]) as unknown as DocumentNode<HomeDesignReadStatusesQuery, HomeDesignReadStatusesQueryVariables>;
-export const HomeDesignPostVoteStatusesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomeDesignPostVoteStatuses"),_1340,_o5(_7,[_o7(_8,_254,_1342,_1343)]))]) as unknown as DocumentNode<HomeDesignPostVoteStatusesQuery, HomeDesignPostVoteStatusesQueryVariables>;
-export const HomeDesignCommentVoteStatusesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomeDesignCommentVoteStatuses"),_1344,_o5(_7,[_o7(_8,_919,[_1158,_1341],_1343)]))]) as unknown as DocumentNode<HomeDesignCommentVoteStatusesQuery, HomeDesignCommentVoteStatusesQueryVariables>;
-export const HomeDesignPerformVotePostDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"HomeDesignPerformVotePost"),_1347,_o5(_7,[_o7(_8,_1348,_1350,_1354)])),_685]) as unknown as DocumentNode<HomeDesignPerformVotePostMutation, HomeDesignPerformVotePostMutationVariables>;
-export const HomeDesignPerformVoteCommentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"HomeDesignPerformVoteComment"),_1347,_o5(_7,[_o7(_8,_1355,_1350,_1356)])),_328]) as unknown as DocumentNode<HomeDesignPerformVoteCommentMutation, HomeDesignPerformVoteCommentMutationVariables>;
-export const PostExcerptDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostExcerpt"),_1358,_1359),_691]) as unknown as DocumentNode<PostExcerptQuery, PostExcerptQueryVariables>;
-export const AllTagsActivityFeedDocument = _o1(_1,[_o11(_1036,_470,_1360,[_1102,_1364,_1367],_o5(_7,[_o7(_8,_1360,[_1105,_1368,_1369],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_o6(_8,_1372,_o5(_7,[_o4(_25,_823)])),_o6(_8,_1373,_1189),_o6(_8,_1374,_217)]))]))])),_154,_62,_234,_230,_243,_756,_759,_613,_751,_514,_275,_762,_767,_770,_774,_778,_180,_23,_825,_783,_213]) as unknown as DocumentNode<AllTagsActivityFeedQuery, AllTagsActivityFeedQueryVariables>;
-export const TagHistoryFeedDocument = _o1(_1,[_o11(_1036,_470,_1375,[_1102,_1364,_1367,_1124,_o12(_1038,_1377,_1378)],_o5(_7,[_o7(_8,_1375,[_1105,_1368,_1369,_602,_o8(_599,_1376,_1377)],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_o6(_8,_1372,_777),_o6(_8,_1373,_1379),_o6(_8,_o3(_3,"lensRevision"),_1379),_o6(_8,_o3(_3,"summaryRevision"),_o5(_7,[_o4(_25,_752)])),_o6(_8,_o3(_3,"tagApplied"),_o5(_7,[_o4(_25,_819)])),_o6(_8,_1374,_186),_o6(_8,_o3(_3,"wikiMetadataChanged"),_1380),_o6(_8,_o3(_3,"lensOrSummaryMetadataChanged"),_1380)]))]))])),_154,_62,_234,_230,_243,_756,_759,_514,_275,_762,_613,_751,_391,_23,_135,_144,_180,_188,_194,_767,_754,_820,_445]) as unknown as DocumentNode<TagHistoryFeedQuery, TagHistoryFeedQueryVariables>;
-export const RecentDiscussionFeedDocument = _o1(_1,[_o11(_1036,_470,_1381,[_1102,_1364,_1367,_1273,_1137,_1382,_o12(_1038,_786,_1061)],_o5(_7,[_o7(_8,_1381,[_1105,_1368,_1369,_675],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_o6(_8,_o3(_3,"postCommented"),_1383),_o6(_8,_o3(_3,"shortformCommented"),_o5(_7,[_o4(_25,_681)])),_o6(_8,_o3(_3,"tagDiscussed"),_789),_o6(_8,_o3(_3,"tagRevised"),_o5(_7,[_o4(_25,_788)]))]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_680,_234,_230,_243,_756,_759,_613,_751,_787,_677,_683,_790]) as unknown as DocumentNode<RecentDiscussionFeedQuery, RecentDiscussionFeedQueryVariables>;
-export const UltraFeedDocument = _o1(_1,[_o11(_1036,_470,_1384,[_1102,_1364,_1367,_o12(_1038,_1386,_1041),_1389,_o12(_1038,_1391,_1378)],_o5(_7,[_o7(_8,_1384,[_1105,_1368,_1369,_o8(_599,_1385,_1386),_1392,_1393],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_1394,_1395,_o6(_8,_o3(_3,"feedSpotlight"),_o5(_7,[_o4(_25,_1027)])),_1396,_1397]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_803,_1026,_1024,_1022,_1031,_1033,_1035]) as unknown as DocumentNode<UltraFeedQuery, UltraFeedQueryVariables>;
-export const UltraFeedSubscriptionsDocument = _o1(_1,[_o11(_1036,_470,_1398,[_1102,_1364,_1367,_1389],_o5(_7,[_o7(_8,_1398,[_1105,_1368,_1369,_1392],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_1394,_1395,_1396,_1397]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_1024,_1022,_1033,_1035]) as unknown as DocumentNode<UltraFeedSubscriptionsQuery, UltraFeedSubscriptionsQueryVariables>;
-export const UserContentFeedDocument = _o1(_1,[_o11(_1036,_470,_1399,[_1128,_1102,_1364,_1367,_1401,_o12(_1038,_1283,_1041)],_o5(_7,[_o7(_8,_1399,[_1170,_1105,_1368,_1369,_1402,_1287],_o5(_7,[_326,_1370,_1371,_o6(_8,_1074,_o5(_7,[_269,_o6(_8,_o3(_3,"userPost"),_208),_o6(_8,_o3(_3,"profileComment"),_221),_o6(_8,_o3(_3,"shortformComment"),_221),_o6(_8,_o3(_3,"wikiEdit"),_1189)]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_613,_751,_234,_230,_243,_756,_759,_514,_275,_762,_767,_770,_774,_778,_203,_783]) as unknown as DocumentNode<UserContentFeedQuery, UserContentFeedQueryVariables>;
-export const ElicitBlockDataDocument = _o1(_1,[_o11(_1036,_470,_1403,[_1406],_o5(_7,[_o7(_8,_1403,[_1407],_1409)])),_62]) as unknown as DocumentNode<ElicitBlockDataQuery, ElicitBlockDataQueryVariables>;
-export const ElicitPredictionDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ElicitPrediction"),[_1406,_o12(_1038,_1410,_1061)],_o5(_7,[_o7(_8,_o3(_3,"MakeElicitPrediction"),[_1407,_o8(_599,_1408,_1410)],_1409)])),_62]) as unknown as DocumentNode<ElicitPredictionMutation, ElicitPredictionMutationVariables>;
-export const IframeWidgetSrcdocQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"IframeWidgetSrcdocQuery"),[_o12(_1038,_1411,_1042)],_o5(_7,[_o7(_8,_o3(_3,"iframeWidgetSrcdoc"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1411)]))],_o5(_7,[_o6(_8,_1057,_413)]))]))]) as unknown as DocumentNode<IframeWidgetSrcdocQueryQuery, IframeWidgetSrcdocQueryQueryVariables>;
-export const RecentlyActiveDialoguesDocument = _o1(_1,[_o11(_1036,_470,_1412,_1330,_o5(_7,[_o7(_8,_1412,_1331,_1414)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<RecentlyActiveDialoguesQuery, RecentlyActiveDialoguesQueryVariables>;
-export const MyDialoguesDocument = _o1(_1,[_o11(_1036,_470,_1415,_1330,_o5(_7,[_o7(_8,_1415,_1331,_1414)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<MyDialoguesQuery, MyDialoguesQueryVariables>;
-export const DialoguesPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"DialoguesPage"),_1276,_1417),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<DialoguesPageQuery, DialoguesPageQueryVariables>;
-export const updatePostBanUserFromPostDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostBanUserFromPostDropdownItem"),_1202,_1316),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<updatePostBanUserFromPostDropdownItemMutation, updatePostBanUserFromPostDropdownItemMutationVariables>;
-export const CommentActionsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentActions"),_1276,_1419),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574]) as unknown as DocumentNode<CommentActionsQuery, CommentActionsQueryVariables>;
-export const updateCommentEditQuickTakeTagsDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentEditQuickTakeTagsDialog"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentEditQuickTakeTagsDialogMutation, updateCommentEditQuickTakeTagsDialogMutationVariables>;
-export const lockThreadDocument = _o1(_1,[_o11(_1036,_1037,_1420,[_1092,_o12(_1038,_1422,_1041)],_o5(_7,[_o10(_8,_1420,[_1162,_o8(_599,_1421,_1422)])]))]) as unknown as DocumentNode<lockThreadMutation, lockThreadMutationVariables>;
-export const unlockThreadDocument = _o1(_1,[_o11(_1036,_1037,_1423,_1333,_o5(_7,[_o10(_8,_1423,[_1162])]))]) as unknown as DocumentNode<unlockThreadMutation, unlockThreadMutationVariables>;
-export const alignmentCommentDocument = _o1(_1,[_o11(_1036,_1037,_1424,[_1092,_o12(_1038,_674,_1068)],_o5(_7,[_o7(_8,_1424,[_1162,_675],_186)])),_154,_62,_180]) as unknown as DocumentNode<alignmentCommentMutation, alignmentCommentMutationVariables>;
-export const updateCommentMoveToAnswersDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentMoveToAnswersDropdownItem"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentMoveToAnswersDropdownItemMutation, updateCommentMoveToAnswersDropdownItemMutationVariables>;
-export const updateCommentPinToProfileDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentPinToProfileDropdownItem"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentPinToProfileDropdownItemMutation, updateCommentPinToProfileDropdownItemMutationVariables>;
-export const updateCommentRetractCommentDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentRetractCommentDropdownItem"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentRetractCommentDropdownItemMutation, updateCommentRetractCommentDropdownItemMutationVariables>;
-export const updateCommentShortformFrontpageDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentShortformFrontpageDropdownItem"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentShortformFrontpageDropdownItemMutation, updateCommentShortformFrontpageDropdownItemMutationVariables>;
-export const updateCommentToggleIsModeratorCommentDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentToggleIsModeratorCommentDropdownItem"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentToggleIsModeratorCommentDropdownItemMutation, updateCommentToggleIsModeratorCommentDropdownItemMutationVariables>;
-export const moderateCommentDocument = _o1(_1,[_o11(_1036,_1037,_1425,[_1161,_o12(_1038,_1426,_1067),_o12(_1038,_1427,_1041),_o12(_1038,_1428,_1067)],_o5(_7,[_o7(_8,_1425,[_1162,_o8(_599,_54,_1426),_o8(_599,_174,_1427),_o8(_599,_172,_1428)],_186)])),_154,_62,_180]) as unknown as DocumentNode<moderateCommentMutation, moderateCommentMutationVariables>;
-export const updateUserApproveNewUserDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserApproveNewUserDropdownItem"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserApproveNewUserDropdownItemMutation, updateUserApproveNewUserDropdownItemMutationVariables>;
-export const updatePostDeleteDraftDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostDeleteDraftDropdownItem"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostDeleteDraftDropdownItemMutation, updatePostDeleteDraftDropdownItemMutationVariables>;
-export const updatePostExcludeFromRecommendationsDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostExcludeFromRecommendationsDropdownItem"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostExcludeFromRecommendationsDropdownItemMutation, updatePostExcludeFromRecommendationsDropdownItemMutationVariables>;
-export const PostLLMScoreQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostLLMScoreQuery"),_1429,_o5(_7,[_o7(_8,_206,_1430,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_1431,_411]))]))])),_386]) as unknown as DocumentNode<PostLLMScoreQueryQuery, PostLLMScoreQueryQueryVariables>;
-export const llmPolicyViolationTemplateQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"llmPolicyViolationTemplateQuery"),[_o12(_1038,_1107,_1196)],_o5(_7,[_o7(_8,_1432,_1433,_1435)])),_230,_275,_506]) as unknown as DocumentNode<llmPolicyViolationTemplateQueryQuery, llmPolicyViolationTemplateQueryQueryVariables>;
-export const unlistLlmPostDocument = _o1(_1,[_o11(_1036,_1037,_1436,[_1263,_o12(_1038,_1438,_1042)],_o5(_7,[_o10(_8,_1436,[_901,_o8(_599,_1437,_1438)])]))]) as unknown as DocumentNode<unlistLlmPostMutation, unlistLlmPostMutationVariables>;
-export const unapproveUserLlmPolicyViolationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"unapproveUserLlmPolicyViolation"),_1249,_o5(_7,[_o7(_8,_1250,_1199,_o5(_7,[_o6(_8,_270,_68)]))])),_62]) as unknown as DocumentNode<unapproveUserLlmPolicyViolationMutation, unapproveUserLlmPolicyViolationMutationVariables>;
-export const markAsReadOrUnreadDocument = _o1(_1,[_o11(_1036,_1037,_1439,[_1160,_o12(_1038,_1440,_1067)],_o5(_7,[_o10(_8,_1439,[_901,_o8(_599,_98,_1440)])]))]) as unknown as DocumentNode<markAsReadOrUnreadMutation, markAsReadOrUnreadMutationVariables>;
-export const updatePostMoveToDraftDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostMoveToDraftDropdownItem"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostMoveToDraftDropdownItemMutation, updatePostMoveToDraftDropdownItemMutationVariables>;
-export const updatePostMoveToFrontpageDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostMoveToFrontpageDropdownItem"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostMoveToFrontpageDropdownItemMutation, updatePostMoveToFrontpageDropdownItemMutationVariables>;
-export const updatePostResyncRssDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostResyncRssDropdownItem"),_1202,_1443),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<updatePostResyncRssDropdownItemMutation, updatePostResyncRssDropdownItemMutationVariables>;
-export const getRssPostChangesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getRssPostChanges"),_1429,_o5(_7,[_o7(_8,_o3(_3,"RssPostChanges"),_902,_o5(_7,[_o4(_8,_o3(_3,"isChanged")),_o4(_8,_o3(_3,"newHtml")),_o4(_8,_o3(_3,"htmlDiff"))]))]))]) as unknown as DocumentNode<getRssPostChangesQuery, getRssPostChangesQueryVariables>;
-export const updateUserShortformDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserShortformDropdownItem"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserShortformDropdownItemMutation, updateUserShortformDropdownItemMutationVariables>;
-export const setPostSuggestedForCurationSuggestCuratedDropdownItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"setPostSuggestedForCurationSuggestCuratedDropdownItem"),_1267,_o5(_7,[_o7(_8,_1444,_1269,_728)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<setPostSuggestedForCurationSuggestCuratedDropdownItemMutation, setPostSuggestedForCurationSuggestCuratedDropdownItemMutationVariables>;
-export const setIsHiddenDocument = _o1(_1,[_o11(_1036,_1037,_1445,[_1263,_o12(_1038,_1447,_1068)],_o5(_7,[_o7(_8,_1445,[_901,_o8(_599,_1446,_1447)],_1291)])),_62,_230,_985]) as unknown as DocumentNode<setIsHiddenMutation, setIsHiddenMutationVariables>;
-export const multiPostCKPostEditorQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostCKPostEditorQuery"),_1180,_1448),_23]) as unknown as DocumentNode<multiPostCKPostEditorQueryQuery, multiPostCKPostEditorQueryQueryVariables>;
-export const sendNewDialogueMessageNotificationDocument = _o1(_1,[_o11(_1036,_1037,_1449,[_1263,_o12(_1038,_1451,_1042)],_o5(_7,[_o10(_8,_1449,[_901,_o8(_599,_1450,_1451)])]))]) as unknown as DocumentNode<sendNewDialogueMessageNotificationMutation, sendNewDialogueMessageNotificationMutationVariables>;
-export const updatePostEditTitleDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostEditTitle"),_1202,_o5(_7,[_o7(_8,_1203,_1199,_o5(_7,[_o6(_8,_270,_308)]))])),_23]) as unknown as DocumentNode<updatePostEditTitleMutation, updatePostEditTitleMutationVariables>;
-export const multiRevisionPostVersionHistoryQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionPostVersionHistoryQuery"),_1188,_1452),_613,_62,_749]) as unknown as DocumentNode<multiRevisionPostVersionHistoryQueryQuery, multiRevisionPostVersionHistoryQueryQueryVariables>;
-export const PostVersionHistoryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostVersionHistory"),_1276,_o5(_7,[_o7(_8,_1453,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_237,_619]))]))])),_230,_613]) as unknown as DocumentNode<PostVersionHistoryQuery, PostVersionHistoryQueryVariables>;
-export const revertPostToRevisionDocument = _o1(_1,[_o11(_1036,_1037,_1454,[_1263,_o12(_1038,_1456,_1042)],_o5(_7,[_o7(_8,_1454,[_901,_o8(_599,_1455,_1456)],_1441)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<revertPostToRevisionMutation, revertPostToRevisionMutationVariables>;
-export const PresenceListDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PresenceList"),_1276,_1458),_62]) as unknown as DocumentNode<PresenceListQuery, PresenceListQueryVariables>;
-export const multiRevisionTagVersionHistoryQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionTagVersionHistoryQuery"),_1188,_1452),_613,_62,_749]) as unknown as DocumentNode<multiRevisionTagVersionHistoryQueryQuery, multiRevisionTagVersionHistoryQueryQueryVariables>;
-export const TagVersionHistoryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagVersionHistory"),_1276,_o5(_7,[_o7(_8,_1453,_1056,_o5(_7,[_o6(_8,_1057,_238)]))])),_230]) as unknown as DocumentNode<TagVersionHistoryQuery, TagVersionHistoryQueryVariables>;
-export const revertToRevisionDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"revertToRevision"),[_1124,_o12(_1038,_1460,_1042),_1461],_o5(_7,[_o7(_8,_o3(_3,"revertTagToRevision"),[_602,_o8(_599,_1459,_1460)],_1462)])),_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_849]) as unknown as DocumentNode<revertToRevisionMutation, revertToRevisionMutationVariables>;
-export const createElicitQuestionCreateClaimDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createElicitQuestionCreateClaimDialog"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateElicitQuestionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createElicitQuestion"),_1166,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_437)]))]))])),_441]) as unknown as DocumentNode<createElicitQuestionCreateClaimDialogMutation, createElicitQuestionCreateClaimDialogMutationVariables>;
-export const LlmModelOptionsDocument = _o1(_1,[_o18(_1036,_470,_1463,_o5(_7,[_o4(_8,_1463)]))]) as unknown as DocumentNode<LlmModelOptionsQuery, LlmModelOptionsQueryVariables>;
-export const ConvertDocumentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ConvertDocument"),[_o12(_1038,_1464,_1378),_o12(_1038,_1466,_1041)],_o5(_7,[_o10(_8,_o3(_3,"convertDocument"),[_1467,_1468])]))]) as unknown as DocumentNode<ConvertDocumentQuery, ConvertDocumentQueryVariables>;
-export const FMCrosspostControlDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"FMCrosspostControl"),_1276,_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_996)]))]))])),_997]) as unknown as DocumentNode<FMCrosspostControlQuery, FMCrosspostControlQueryVariables>;
-export const unlinkCrossposterDocument = _o1(_1,[_o18(_1036,_1037,_1469,_o5(_7,[_o4(_8,_1469)]))]) as unknown as DocumentNode<unlinkCrossposterMutation, unlinkCrossposterMutationVariables>;
-export const ImageUploadDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ImageUpload"),_1276,_1458),_62]) as unknown as DocumentNode<ImageUploadQuery, ImageUploadQueryVariables>;
-export const multiPodcastEpisodePodcastEpisodeInputQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPodcastEpisodePodcastEpisodeInputQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"PodcastEpisodeSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"podcastEpisodes"),_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_532)])),_844]))])),_533]) as unknown as DocumentNode<multiPodcastEpisodePodcastEpisodeInputQueryQuery, multiPodcastEpisodePodcastEpisodeInputQueryQueryVariables>;
-export const multiPodcastPodcastEpisodeInputQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPodcastPodcastEpisodeInputQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"PodcastSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"podcasts"),_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_534)])),_844]))])),_535]) as unknown as DocumentNode<multiPodcastPodcastEpisodeInputQueryQuery, multiPodcastPodcastEpisodeInputQueryQueryVariables>;
-export const createPodcastEpisodePodcastEpisodeInputDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPodcastEpisodePodcastEpisodeInput"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreatePodcastEpisodeDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createPodcastEpisode"),_1166,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_527)]))]))])),_531]) as unknown as DocumentNode<createPodcastEpisodePodcastEpisodeInputMutation, createPodcastEpisodePodcastEpisodeInputMutationVariables>;
-export const multiLocalgroupSelectLocalgroupQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLocalgroupSelectLocalgroupQuery"),_1470,_o5(_7,[_o7(_8,_1471,_1177,_o5(_7,[_o6(_8,_1074,_995),_844]))])),_62,_483]) as unknown as DocumentNode<multiLocalgroupSelectLocalgroupQueryQuery, multiLocalgroupSelectLocalgroupQueryQueryVariables>;
-export const SequencesListEditorItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequencesListEditorItem"),_1276,_o5(_7,[_o7(_8,_623,_1056,_1472)])),_234,_62,_230,_243]) as unknown as DocumentNode<SequencesListEditorItemQuery, SequencesListEditorItemQueryVariables>;
-export const SingleTagItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SingleTagItem"),_1276,_1473),_154]) as unknown as DocumentNode<SingleTagItemQuery, SingleTagItemQueryVariables>;
-export const SingleUsersItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SingleUsersItem"),_1276,_1474),_62,_230,_955]) as unknown as DocumentNode<SingleUsersItemQuery, SingleUsersItemQueryVariables>;
-export const TagSelectDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagSelect"),_1276,_1473),_154]) as unknown as DocumentNode<TagSelectQuery, TagSelectQueryVariables>;
-export const MultiPostAnalyticsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MultiPostAnalyticsQuery"),[_1475,_1477,_1401,_o12(_1038,_1479,_1067),_1102],_o5(_7,[_o7(_8,_o3(_3,"MultiPostAnalytics"),[_1170,_1480,_1402,_o8(_599,_1478,_1479),_1105],_o5(_7,[_o6(_8,_254,_o5(_7,[_10,_14,_12,_28,_1481,_o4(_8,_o3(_3,"uniqueViews")),_1482,_o4(_8,_o3(_3,"meanReadingTime")),_52,_1483])),_844]))]))]) as unknown as DocumentNode<MultiPostAnalyticsQueryQuery, MultiPostAnalyticsQueryQueryVariables>;
-export const AnalyticsSeriesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AnalyticsSeriesQuery"),[_1475,_1477,_1485,_1487],_o5(_7,[_o7(_8,_o3(_3,"AnalyticsSeries"),[_1170,_1480,_1488,_1489],_o5(_7,[_1172,_1481,_1482,_52,_1483]))]))]) as unknown as DocumentNode<AnalyticsSeriesQueryQuery, AnalyticsSeriesQueryQueryVariables>;
-export const multiBookmarkuseBookmarkQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiBookmarkuseBookmarkQuery"),_1280,_o5(_7,[_o7(_8,_1281,_1177,_o5(_7,[_o6(_8,_1074,_1490),_844]))])),_84]) as unknown as DocumentNode<multiBookmarkuseBookmarkQueryQuery, multiBookmarkuseBookmarkQueryQueryVariables>;
-export const SetIsBookmarkedMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SetIsBookmarkedMutation"),[_o12(_1038,_1210,_o13(_1040,_o4(_5,_o3(_3,"SetIsBookmarkedInput"))))],_o5(_7,[_o7(_8,_o3(_3,"setIsBookmarked"),_1211,_o5(_7,[_o6(_8,_270,_1490)]))])),_84]) as unknown as DocumentNode<SetIsBookmarkedMutationMutation, SetIsBookmarkedMutationMutationVariables>;
-export const reviewVotesForPostAndUserDocument = _o1(_1,[_o11(_1036,_470,_1491,[_1263,_1128],_o5(_7,[_o7(_8,_1492,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1491,_o14(_1050,[_1493,_1131]))])),_1123],_o5(_7,[_o6(_8,_1074,_582)]))]))]) as unknown as DocumentNode<reviewVotesForPostAndUserQuery, reviewVotesForPostAndUserQueryVariables>;
-export const UserExpandFrontpageSectionDocument = _o1(_1,[_o11(_1036,_1037,_1494,[_o12(_1038,_1496,_1042),_o12(_1038,_1498,_1068)],_o5(_7,[_o10(_8,_1494,[_o8(_599,_1495,_1496),_o8(_599,_1497,_1498)])]))]) as unknown as DocumentNode<UserExpandFrontpageSectionMutation, UserExpandFrontpageSectionMutationVariables>;
-export const multiTagfilterSettingsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagfilterSettingsQuery"),_1500,_1502),_154]) as unknown as DocumentNode<multiTagfilterSettingsQueryQuery, multiTagfilterSettingsQueryQueryVariables>;
-export const initiateConversationDocument = _o1(_1,[_o11(_1036,_1037,_1503,[_o12(_1038,_1504,_1156),_1273,_o12(_1038,_1505,_1067)],_o5(_7,[_o7(_8,_1503,[_o8(_599,_352,_1504),_675,_o8(_599,_353,_1505)],_1506)])),_354]) as unknown as DocumentNode<initiateConversationMutation, initiateConversationMutationVariables>;
-export const markConversationReadDocument = _o1(_1,[_o11(_1036,_1037,_1507,_1510,_o5(_7,[_o10(_8,_1507,_1512)]))]) as unknown as DocumentNode<markConversationReadMutation, markConversationReadMutationVariables>;
-export const multiCommentModerationSidebarQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentModerationSidebarQuery"),_1182,_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_o6(_8,_1074,_429),_844]))])),_154,_62,_180,_23,_213,_386,_423]) as unknown as DocumentNode<multiCommentModerationSidebarQueryQuery, multiCommentModerationSidebarQueryQueryVariables>;
-export const multiSubscriptionuseNotifyMeQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSubscriptionuseNotifyMeQuery"),_1513,_1516),_810]) as unknown as DocumentNode<multiSubscriptionuseNotifyMeQueryQuery, multiSubscriptionuseNotifyMeQueryQueryVariables>;
-export const createSubscriptionuseNotifyMeDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSubscriptionuseNotifyMe"),_1517,_1518),_810]) as unknown as DocumentNode<createSubscriptionuseNotifyMeMutation, createSubscriptionuseNotifyMeMutationVariables>;
-export const PostAnalyticsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostAnalyticsQuery"),_1429,_o5(_7,[_o7(_8,_o3(_3,"PostAnalytics"),_902,_o5(_7,[_o4(_8,_o3(_3,"allViews")),_1519,_o4(_8,_o3(_3,"uniqueClientViews10Sec")),_o4(_8,_o3(_3,"medianReadingTime")),_o4(_8,_o3(_3,"uniqueClientViews5Min")),_o6(_8,_o3(_3,"uniqueClientViewsSeries"),_o5(_7,[_1172,_1519]))]))]))]) as unknown as DocumentNode<PostAnalyticsQueryQuery, PostAnalyticsQueryQueryVariables>;
-export const PostsPreviewTooltipSingleDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsPreviewTooltipSingle"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsPreviewTooltipSingleQuery, PostsPreviewTooltipSingleQueryVariables>;
-export const multiPostusePublishedPostsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostusePublishedPostsQuery"),_1180,_1523),_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421]) as unknown as DocumentNode<multiPostusePublishedPostsQueryQuery, multiPostusePublishedPostsQueryQueryVariables>;
-export const increasePostViewCountMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"increasePostViewCountMutation"),_1524,_o5(_7,[_o10(_8,_o3(_3,"increasePostViewCount"),_902)]))]) as unknown as DocumentNode<increasePostViewCountMutationMutation, increasePostViewCountMutationMutationVariables>;
-export const markPostCommentsReadDocument = _o1(_1,[_o11(_1036,_1037,_1525,_1429,_o5(_7,[_o10(_8,_1525,_902)]))]) as unknown as DocumentNode<markPostCommentsReadMutation, markPostCommentsReadMutationVariables>;
-export const RefreshDbSettingsDocument = _o1(_1,[_o18(_1036,_1037,_1526,_o5(_7,[_o4(_8,_1526)]))]) as unknown as DocumentNode<RefreshDbSettingsMutation, RefreshDbSettingsMutationVariables>;
-export const multiModerationTemplateRejectContentDialogQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModerationTemplateRejectContentDialogQuery"),_1527,_1528),_230,_275,_506]) as unknown as DocumentNode<multiModerationTemplateRejectContentDialogQueryQuery, multiModerationTemplateRejectContentDialogQueryQueryVariables>;
-export const rejectPostMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"rejectPostMutation"),_1202,_o5(_7,[_o7(_8,_1203,_1199,_o5(_7,[_o6(_8,_270,_428)]))])),_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421]) as unknown as DocumentNode<rejectPostMutationMutation, rejectPostMutationMutationVariables>;
-export const rejectCommentMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"rejectCommentMutation"),_1230,_1529),_154,_62,_180,_23,_213]) as unknown as DocumentNode<rejectCommentMutationMutation, rejectCommentMutationMutationVariables>;
-export const multiMultiDocumentuseTagOrLensQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiMultiDocumentuseTagOrLensQuery"),_1530,_o5(_7,[_o7(_8,_1531,_1177,_o5(_7,[_o6(_8,_1074,_782),_844]))])),_514,_230,_275,_762,_770,_774,_154,_62,_234,_243,_756,_759,_767,_778]) as unknown as DocumentNode<multiMultiDocumentuseTagOrLensQueryQuery, multiMultiDocumentuseTagOrLensQueryQueryVariables>;
-export const UnreadNotificationCountQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"UnreadNotificationCountQuery"),_o5(_7,[_o6(_8,_o3(_3,"unreadNotificationCounts"),_o5(_7,[_o4(_8,_o3(_3,"unreadNotifications")),_o4(_8,_o3(_3,"unreadPrivateMessages")),_o4(_8,_o3(_3,"faviconBadgeNumber")),_o4(_8,_o3(_3,"checkedAt"))]))]))]) as unknown as DocumentNode<UnreadNotificationCountQueryQuery, UnreadNotificationCountQueryQueryVariables>;
-export const updateUseruseUpdateCurrentUserDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUseruseUpdateCurrentUser"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUseruseUpdateCurrentUserMutation, updateUseruseUpdateCurrentUserMutationVariables>;
-export const updateUseruseUpdateGlossaryPinnedStateDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUseruseUpdateGlossaryPinnedState"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUseruseUpdateGlossaryPinnedStateMutation, updateUseruseUpdateGlossaryPinnedStateMutationVariables>;
-export const UserClientIdsInfoQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserClientIdsInfoQuery"),[_1475],_o5(_7,[_o7(_8,_30,_1240,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_932)]))]))])),_933]) as unknown as DocumentNode<UserClientIdsInfoQueryQuery, UserClientIdsInfoQueryQueryVariables>;
-export const multiJargonTermGlossaryEditFormQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiJargonTermGlossaryEditFormQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"JargonTermSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_1532,_1177,_o5(_7,[_o6(_8,_1074,_1533),_844]))])),_230,_275,_455]) as unknown as DocumentNode<multiJargonTermGlossaryEditFormQueryQuery, multiJargonTermGlossaryEditFormQueryQueryVariables>;
-export const updateJargonTermGlossaryEditForm1Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateJargonTermGlossaryEditForm1"),_1534,_1536),_230,_275,_455]) as unknown as DocumentNode<updateJargonTermGlossaryEditForm1Mutation, updateJargonTermGlossaryEditForm1MutationVariables>;
-export const updatePostGlossaryEditFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostGlossaryEditForm"),_1202,_1443),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<updatePostGlossaryEditFormMutation, updatePostGlossaryEditFormMutationVariables>;
-export const getNewJargonTermsDocument = _o1(_1,[_o11(_1036,_1037,_1537,[_1263,_o12(_1038,_1539,_1041),_o12(_1038,_1541,_1041),_o12(_1038,_1543,_1041),_o12(_1038,_1545,_1041),_o12(_1038,_1547,_1041)],_o5(_7,[_o7(_8,_1537,[_901,_o8(_599,_1538,_1539),_o8(_599,_1540,_1541),_o8(_599,_1542,_1543),_o8(_599,_1544,_1545),_o8(_599,_1546,_1547)],_1533)])),_230,_275,_455]) as unknown as DocumentNode<getNewJargonTermsMutation, getNewJargonTermsMutationVariables>;
-export const multiPostGlossaryEditorPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostGlossaryEditorPageQuery"),_1548,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_1323),_844]))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<multiPostGlossaryEditorPageQueryQuery, multiPostGlossaryEditorPageQueryQueryVariables>;
-export const updateJargonTermJargonEditorRowDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateJargonTermJargonEditorRow"),_1534,_1536),_230,_275,_455]) as unknown as DocumentNode<updateJargonTermJargonEditorRowMutation, updateJargonTermJargonEditorRowMutationVariables>;
-export const updateJargonTermJargonTermFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateJargonTermJargonTermForm"),_1534,_1536),_230,_275,_455]) as unknown as DocumentNode<updateJargonTermJargonTermFormMutation, updateJargonTermJargonTermFormMutationVariables>;
-export const createJargonTermJargonTermFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createJargonTermJargonTermForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateJargonTermDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createJargonTerm"),_1166,_1535)])),_230,_275,_455]) as unknown as DocumentNode<createJargonTermJargonTermFormMutation, createJargonTermJargonTermFormMutationVariables>;
-export const getPostsWithApprovedJargonDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getPostsWithApprovedJargon"),_1549,_o5(_7,[_o7(_8,_o3(_3,"PostsWithApprovedJargon"),_1331,_o5(_7,[_o6(_8,_1074,_o5(_7,[_209,_o6(_8,_1532,_1533)]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_230,_275,_203,_455]) as unknown as DocumentNode<getPostsWithApprovedJargonQuery, getPostsWithApprovedJargonQueryVariables>;
-export const multiCommentAutocompleteModelSettingsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentAutocompleteModelSettingsQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentAutocompleteModelSettingsQueryQuery, multiCommentAutocompleteModelSettingsQueryQueryVariables>;
-export const multiPostAutocompleteModelSettingsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostAutocompleteModelSettingsQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostAutocompleteModelSettingsQueryQuery, multiPostAutocompleteModelSettingsQueryQueryVariables>;
-export const multiLlmConversationLlmChatWrapperQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLlmConversationLlmChatWrapperQuery"),_1552,_o5(_7,[_o7(_8,_1553,_1177,_o5(_7,[_o6(_8,_1074,_1554),_844]))])),_458]) as unknown as DocumentNode<multiLlmConversationLlmChatWrapperQueryQuery, multiLlmConversationLlmChatWrapperQueryQueryVariables>;
-export const updateLlmConversationLlmChatWrapperDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateLlmConversationLlmChatWrapper"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateLlmConversationDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateLlmConversation"),_1199,_o5(_7,[_o6(_8,_270,_1554)]))])),_458]) as unknown as DocumentNode<updateLlmConversationLlmChatWrapperMutation, updateLlmConversationLlmChatWrapperMutationVariables>;
-export const LlmChatWrapperDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LlmChatWrapper"),_1276,_1555),_458,_464,_467]) as unknown as DocumentNode<LlmChatWrapperQuery, LlmChatWrapperQueryVariables>;
-export const multiLlmConversationLlmConversationsViewingPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLlmConversationLlmConversationsViewingPageQuery"),_1552,_o5(_7,[_o7(_8,_1553,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_459)])),_844]))])),_458,_62,_461]) as unknown as DocumentNode<multiLlmConversationLlmConversationsViewingPageQueryQuery, multiLlmConversationLlmConversationsViewingPageQueryQueryVariables>;
-export const LlmConversationsViewingPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LlmConversationsViewingPage"),_1276,_1555),_458,_464,_467]) as unknown as DocumentNode<LlmConversationsViewingPageQuery, LlmConversationsViewingPageQueryVariables>;
-export const LlmRunPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LlmRunPageQuery"),[_o12(_1038,_1556,_1042)],_o5(_7,[_o7(_8,_o3(_3,"llmRun"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1556)]))],_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_473)]))]))])),_472,_478]) as unknown as DocumentNode<LlmRunPageQueryQuery, LlmRunPageQueryQueryVariables>;
-export const LlmRunPageCommentQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LlmRunPageCommentQuery"),_1276,_o5(_7,[_o7(_8,_215,_1307,_1300)])),_154,_62,_180]) as unknown as DocumentNode<LlmRunPageCommentQueryQuery, LlmRunPageCommentQueryQueryVariables>;
-export const updateUserLayoutDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserLayout"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserLayoutMutation, updateUserLayoutMutationVariables>;
-export const HocuspocusAuthQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HocuspocusAuthQuery"),_1143,_1149)]) as unknown as DocumentNode<HocuspocusAuthQueryQuery, HocuspocusAuthQueryQueryVariables>;
-export const GetReviewResultsTableDataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GetReviewResultsTableData"),[_1558],_o5(_7,[_o7(_8,_o3(_3,"ReviewResultsTableData"),[_1559],_o5(_7,[_740,_o6(_8,_1074,_o5(_7,[_o4(_8,_o3(_3,"rank")),_14,_o4(_8,_o3(_3,"postUrl")),_o4(_8,_o3(_3,"authorName")),_o4(_8,_o3(_3,"coauthorNames")),_o4(_8,_1290)]))]))]))]) as unknown as DocumentNode<GetReviewResultsTableDataQuery, GetReviewResultsTableDataQueryVariables>;
-export const CrossSiteLinkPreviewWithImageDimensionsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CrossSiteLinkPreviewWithImageDimensionsQuery"),_1564,_o5(_7,[_o7(_8,_1565,[_1566,_1567,_o8(_599,_1568,_1071)],_o5(_7,[_14,_43,_1569,_1570,_170,_477,_88,_1571,_1572]))]))]) as unknown as DocumentNode<CrossSiteLinkPreviewWithImageDimensionsQueryQuery, CrossSiteLinkPreviewWithImageDimensionsQueryQueryVariables>;
-export const CrossSiteLinkPreviewDebugQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CrossSiteLinkPreviewDebugQuery"),_1564,_o5(_7,[_o7(_8,_1565,[_1566,_1567,_o8(_599,_1568,_1133)],_o5(_7,[_14,_43,_1569,_1570,_170,_477,_88,_1571,_1572,_o4(_8,_o3(_3,"debugTitleSource")),_o4(_8,_o3(_3,"debugImageSource")),_o4(_8,_o3(_3,"debugHtmlSource"))]))]))]) as unknown as DocumentNode<CrossSiteLinkPreviewDebugQueryQuery, CrossSiteLinkPreviewDebugQueryQueryVariables>;
-export const SequencePreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequencePreview"),_1575,_o5(_7,[_o7(_8,_623,_1576,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_63)]))]))])),_62,_72]) as unknown as DocumentNode<SequencePreviewQuery, SequencePreviewQueryVariables>;
-export const PostLinkPreviewCommentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostLinkPreviewComment"),_1575,_o5(_7,[_o7(_8,_215,_1576,_1300)])),_154,_62,_180]) as unknown as DocumentNode<PostLinkPreviewCommentQuery, PostLinkPreviewCommentQueryVariables>;
-export const PostLinkPreviewPostDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostLinkPreviewPost"),_1575,_o5(_7,[_o7(_8,_206,_1576,_1520)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostLinkPreviewPostQuery, PostLinkPreviewPostQueryVariables>;
-export const ArbitalPageRequestDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ArbitalPageRequest"),[_o12(_1038,_1577,_1042)],_o5(_7,[_o7(_8,_o3(_3,"ArbitalPageData"),[_o8(_599,_o3(_3,"pageAlias"),_1577)],_o5(_7,[_14,_170]))]))]) as unknown as DocumentNode<ArbitalPageRequestQuery, ArbitalPageRequestQueryVariables>;
-export const UserLinkPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserLinkPreview"),_1120,_o5(_7,[_o7(_8,_293,[_1126,_1123,_1237],_1578)])),_62]) as unknown as DocumentNode<UserLinkPreviewQuery, UserLinkPreviewQueryVariables>;
-export const multiUserCommunityMapQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserCommunityMapQuery"),_1176,_o5(_7,[_o7(_8,_293,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_934)])),_844]))])),_941]) as unknown as DocumentNode<multiUserCommunityMapQueryQuery, multiUserCommunityMapQueryQueryVariables>;
-export const multiLocalgroupCommunityMapQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLocalgroupCommunityMapQuery"),_1470,_1580),_62,_483,_230,_486]) as unknown as DocumentNode<multiLocalgroupCommunityMapQueryQuery, multiLocalgroupCommunityMapQueryQueryVariables>;
-export const multiPostCommunityMapQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostCommunityMapQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostCommunityMapQueryQuery, multiPostCommunityMapQueryQueryVariables>;
-export const updateLocalgroupGroupFormDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateLocalgroupGroupFormDialog"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateLocalgroupDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateLocalgroup"),_1199,_1583)])),_62,_483,_230,_486]) as unknown as DocumentNode<updateLocalgroupGroupFormDialogMutation, updateLocalgroupGroupFormDialogMutationVariables>;
-export const createLocalgroupGroupFormDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createLocalgroupGroupFormDialog"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateLocalgroupDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createLocalgroup"),_1166,_1583)])),_62,_483,_230,_486]) as unknown as DocumentNode<createLocalgroupGroupFormDialogMutation, createLocalgroupGroupFormDialogMutationVariables>;
-export const GroupFormDialogDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GroupFormDialog"),_1276,_o5(_7,[_o7(_8,_1151,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_487)]))]))])),_62,_483,_230,_275,_488]) as unknown as DocumentNode<GroupFormDialogQuery, GroupFormDialogQueryVariables>;
-export const multiPostLocalGroupPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostLocalGroupPageQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostLocalGroupPageQueryQuery, multiPostLocalGroupPageQueryQueryVariables>;
-export const LocalGroupPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LocalGroupPage"),_1276,_o5(_7,[_o7(_8,_1151,_1584,_1585)])),_62,_483,_230,_486]) as unknown as DocumentNode<LocalGroupPageQuery, LocalGroupPageQueryVariables>;
-export const multiSubscriptionLocalGroupSubscribersQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSubscriptionLocalGroupSubscribersQuery"),_1513,_o5(_7,[_o7(_8,_1514,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_811)])),_844]))])),_62,_812]) as unknown as DocumentNode<multiSubscriptionLocalGroupSubscribersQueryQuery, multiSubscriptionLocalGroupSubscribersQueryQueryVariables>;
-export const multiLocalgroupLocalGroupsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLocalgroupLocalGroupsListQuery"),_1470,_1580),_62,_483,_230,_486]) as unknown as DocumentNode<multiLocalgroupLocalGroupsListQueryQuery, multiLocalgroupLocalGroupsListQueryQueryVariables>;
-export const SetPersonalMapLocationDialogDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SetPersonalMapLocationDialog"),_1276,_1587),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<SetPersonalMapLocationDialogQuery, SetPersonalMapLocationDialogQueryVariables>;
-export const multiPostTabNavigationEventsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostTabNavigationEventsListQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostTabNavigationEventsListQueryQuery, multiPostTabNavigationEventsListQueryQueryVariables>;
-export const multiMessageConversationContentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiMessageConversationContentsQuery"),_1588,_1589),_62,_359]) as unknown as DocumentNode<multiMessageConversationContentsQueryQuery, multiMessageConversationContentsQueryQueryVariables>;
-export const updateConversationInboxNavigationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateConversationInboxNavigation"),_1590,_1593),_354,_62,_359,_363]) as unknown as DocumentNode<updateConversationInboxNavigationMutation, updateConversationInboxNavigationMutationVariables>;
-export const multiMessageConversationPreviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiMessageConversationPreviewQuery"),_1588,_1589),_62,_359]) as unknown as DocumentNode<multiMessageConversationPreviewQueryQuery, multiMessageConversationPreviewQueryQueryVariables>;
-export const singleMessageConversationPreviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"singleMessageConversationPreviewQuery"),_1276,_o5(_7,[_o7(_8,_522,_1312,_o5(_7,[_o6(_8,_1057,_362)]))])),_62,_359]) as unknown as DocumentNode<singleMessageConversationPreviewQueryQuery, singleMessageConversationPreviewQueryQueryVariables>;
-export const ConversationPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ConversationPreview"),_1276,_o5(_7,[_o7(_8,_430,_1056,_o5(_7,[_o6(_8,_1057,_1592)]))])),_354,_62,_359,_363]) as unknown as DocumentNode<ConversationPreviewQuery, ConversationPreviewQueryVariables>;
-export const updateConversationConversationTitleEditFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateConversationConversationTitleEditForm"),_1590,_1593),_354,_62,_359,_363]) as unknown as DocumentNode<updateConversationConversationTitleEditFormMutation, updateConversationConversationTitleEditFormMutationVariables>;
-export const multiConversationFriendlyInboxQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiConversationFriendlyInboxQuery"),_1594,_o5(_7,[_o7(_8,_1595,_1177,_o5(_7,[_o6(_8,_1074,_1596),_844]))])),_354,_62,_359,_363,_366]) as unknown as DocumentNode<multiConversationFriendlyInboxQueryQuery, multiConversationFriendlyInboxQueryQueryVariables>;
-export const FriendlyInboxDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"FriendlyInbox"),_1276,_o5(_7,[_o7(_8,_430,_1056,_o5(_7,[_o6(_8,_1057,_1596)]))])),_354,_62,_359,_363,_366]) as unknown as DocumentNode<FriendlyInboxQuery, FriendlyInboxQueryVariables>;
-export const MessageUserGetUserBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MessageUserGetUserBySlug"),_1120,_1600),_62]) as unknown as DocumentNode<MessageUserGetUserBySlugQuery, MessageUserGetUserBySlugQueryVariables>;
-export const createMessageMessagesNewFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createMessageMessagesNewForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateMessageDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createMessage"),_1166,_o5(_7,[_o6(_8,_270,_362)]))])),_62,_359]) as unknown as DocumentNode<createMessageMessagesNewFormMutation, createMessageMessagesNewFormMutationVariables>;
-export const MessagesNewFormDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MessagesNewForm"),_1276,_o5(_7,[_o7(_8,_1432,_1056,_1435)])),_230,_275,_506]) as unknown as DocumentNode<MessagesNewFormQuery, MessagesNewFormQueryVariables>;
-export const updateModerationTemplateModerationTemplateFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateModerationTemplateModerationTemplateForm"),_1601,_1603),_230,_275,_506]) as unknown as DocumentNode<updateModerationTemplateModerationTemplateFormMutation, updateModerationTemplateModerationTemplateFormMutationVariables>;
-export const createModerationTemplateModerationTemplateFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createModerationTemplateModerationTemplateForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateModerationTemplateDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createModerationTemplate"),_1166,_1602)])),_230,_275,_506]) as unknown as DocumentNode<createModerationTemplateModerationTemplateFormMutation, createModerationTemplateModerationTemplateFormMutationVariables>;
-export const multiModerationTemplateModerationTemplatesPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModerationTemplateModerationTemplatesPageQuery"),_1527,_1528),_230,_275,_506]) as unknown as DocumentNode<multiModerationTemplateModerationTemplatesPageQueryQuery, multiModerationTemplateModerationTemplatesPageQueryQueryVariables>;
-export const CommentOnYourDraftNotificationHoverDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentOnYourDraftNotificationHover"),_1276,_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_308)]))])),_23]) as unknown as DocumentNode<CommentOnYourDraftNotificationHoverQuery, CommentOnYourDraftNotificationHoverQueryVariables>;
-export const GenerateAiDigestEmailSamplesMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"GenerateAiDigestEmailSamplesMutation"),[_1606,_1609,_1252],_o5(_7,[_o10(_8,_1253,[_1610,_1611,_1254])]))]) as unknown as DocumentNode<GenerateAiDigestEmailSamplesMutationMutation, GenerateAiDigestEmailSamplesMutationMutationVariables>;
-export const DigestPreviewReaderQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"DigestPreviewReaderQuery"),[_1606],_o5(_7,[_o7(_8,_293,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1125,_o14(_1050,[_o8(_1051,_11,_1605)]))])),_1123,_1237],_1612)]))]) as unknown as DocumentNode<DigestPreviewReaderQueryQuery, DigestPreviewReaderQueryQueryVariables>;
-export const AiDigestEmailSamplesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AiDigestEmailSamplesQuery"),[_o12(_1038,_1613,_1042),_1102],_o5(_7,[_o7(_8,_1242,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1243,_o14(_1050,[_o8(_1051,_1244,_1613)]))])),_1105,_1237],_1245)])),_77]) as unknown as DocumentNode<AiDigestEmailSamplesQueryQuery, AiDigestEmailSamplesQueryQueryVariables>;
-export const ClearAiDigestEmailSampleHistoryMutationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ClearAiDigestEmailSampleHistoryMutation"),[_1606,_1257],_o5(_7,[_o10(_8,_1258,[_1610,_1259])]))]) as unknown as DocumentNode<ClearAiDigestEmailSampleHistoryMutationMutation, ClearAiDigestEmailSampleHistoryMutationMutationVariables>;
-export const AiDigestEmailSamplePreviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AiDigestEmailSamplePreviewQuery"),_1248,_o5(_7,[_o7(_8,_o3(_3,"AiDigestEmailSamplePreview"),[_o8(_599,_1246,_1247)],_o5(_7,[_o6(_8,_446,_1614),_o4(_8,_o3(_3,"durationMs")),_o6(_8,_o3(_3,"calls"),_o5(_7,[_o4(_8,_o3(_3,"purpose")),_o4(_8,_o3(_3,"modelId")),_o4(_8,_o3(_3,"promptVersion")),_475,_o4(_8,_1615),_o4(_8,_o3(_3,"inputTokenCount")),_o4(_8,_o3(_3,"outputTokenCount")),_o4(_8,_o3(_3,"uncachedInputTokenCount")),_o4(_8,_o3(_3,"cacheReadInputTokenCount")),_o4(_8,_o3(_3,"cacheWriteInputTokenCount")),_o4(_8,_o3(_3,"costUsd")),_o6(_8,_o3(_3,"toolCalls"),_o5(_7,[_469,_o4(_8,_1049)]))]))]))]))]) as unknown as DocumentNode<AiDigestEmailSamplePreviewQueryQuery, AiDigestEmailSamplePreviewQueryQueryVariables>;
-export const SendEmailPreviewToSelfDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SendEmailPreviewToSelf"),_1212,_o5(_7,[_o7(_8,_1213,_1211,_o5(_7,[_1214,_88,_447]))]))]) as unknown as DocumentNode<SendEmailPreviewToSelfMutation, SendEmailPreviewToSelfMutationVariables>;
-export const EmailPreviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailPreviewQuery"),[_o12(_1038,_1617,_1476),_1160],_o5(_7,[_o7(_8,_o3(_3,"EmailPreview"),[_o8(_599,_1616,_1617),_901],_1614)]))]) as unknown as DocumentNode<EmailPreviewQueryQuery, EmailPreviewQueryQueryVariables>;
-export const multiNotificationNotificationsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiNotificationNotificationsListQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"NotificationSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"notifications"),_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_519)])),_844]))])),_524]) as unknown as DocumentNode<multiNotificationNotificationsListQueryQuery, multiNotificationNotificationsListQueryQueryVariables>;
-export const NotificationsMenuButtonDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"NotificationsMenuButton"),_1276,_1618),_926]) as unknown as DocumentNode<NotificationsMenuButtonQuery, NotificationsMenuButtonQueryVariables>;
-export const TagRelNotificationItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagRelNotificationItem"),_1276,_1619),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011]) as unknown as DocumentNode<TagRelNotificationItemQuery, TagRelNotificationItemQueryVariables>;
-export const TypoSuggestionHoverQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TypoSuggestionHoverQuery"),[_o12(_1038,_1621,_1041)],_o5(_7,[_o7(_8,_o3(_3,"typoSuggestion"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1621)]))],_o5(_7,[_o6(_8,_1057,_1622)]))])),_62,_894]) as unknown as DocumentNode<TypoSuggestionHoverQueryQuery, TypoSuggestionHoverQueryQueryVariables>;
-export const acceptTypoSuggestionFromHoverDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"acceptTypoSuggestionFromHover"),[_1623,_o12(_1038,_1625,_o13(_1040,_o4(_5,_o3(_3,"TypoAcceptMode"))))],_o5(_7,[_o7(_8,_o3(_3,"acceptTypoSuggestion"),[_1626,_o8(_599,_1624,_1625)],_1622)])),_62,_894]) as unknown as DocumentNode<acceptTypoSuggestionFromHoverMutation, acceptTypoSuggestionFromHoverMutationVariables>;
-export const rejectTypoSuggestionFromHoverDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"rejectTypoSuggestionFromHover"),[_1623],_o5(_7,[_o7(_8,_o3(_3,"rejectTypoSuggestion"),[_1626],_1622)])),_62,_894]) as unknown as DocumentNode<rejectTypoSuggestionFromHoverMutation, rejectTypoSuggestionFromHoverMutationVariables>;
-export const multiUserAdminPaymentsPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserAdminPaymentsPageQuery"),_1176,_1179),_62,_230,_955]) as unknown as DocumentNode<multiUserAdminPaymentsPageQueryQuery, multiUserAdminPaymentsPageQueryQueryVariables>;
-export const updateUserEditPaymentInfoPageDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserEditPaymentInfoPage"),_1249,_1627),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<updateUserEditPaymentInfoPageMutation, updateUserEditPaymentInfoPageMutationVariables>;
-export const AddToCalendarButtonDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AddToCalendarButton"),_1276,_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_609)]))]))])),_611]) as unknown as DocumentNode<AddToCalendarButtonQuery, AddToCalendarButtonQueryVariables>;
-export const getClaudeAccessLinkDocument = _o1(_1,[_o18(_1036,_1037,_1628,_o5(_7,[_o4(_8,_1628)]))]) as unknown as DocumentNode<getClaudeAccessLinkMutation, getClaudeAccessLinkMutationVariables>;
-export const multiPostCurrentOpenThreadPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostCurrentOpenThreadPageQuery"),_1180,_1448),_23]) as unknown as DocumentNode<multiPostCurrentOpenThreadPageQueryQuery, multiPostCurrentOpenThreadPageQueryQueryVariables>;
-export const multiPostDraftsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostDraftsListQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostDraftsListQueryQuery, multiPostDraftsListQueryQueryVariables>;
-export const updatePostDraftsListDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostDraftsList"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostDraftsListMutation, updatePostDraftsListMutationVariables>;
-export const latestGoogleDocMetadataSidebarDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"latestGoogleDocMetadataSidebar"),_1429,_o5(_7,[_o10(_8,_o3(_3,"latestGoogleDocMetadata"),_902)]))]) as unknown as DocumentNode<latestGoogleDocMetadataSidebarQuery, latestGoogleDocMetadataSidebarQueryVariables>;
-export const ImportGoogleDocSidebarDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ImportGoogleDocSidebar"),[_o12(_1038,_1630,_1042),_1160],_o5(_7,[_o7(_8,_o3(_3,"ImportGoogleDoc"),[_o8(_599,_1629,_1630),_901],_319)])),_23,_135]) as unknown as DocumentNode<ImportGoogleDocSidebarMutation, ImportGoogleDocSidebarMutationVariables>;
-export const ConvertDocumentEditorTypeDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ConvertDocumentEditorType"),[_1046,_o12(_1038,_1140,_o13(_1040,_o4(_5,_o3(_3,"ConvertibleCollectionName")))),_1632,_o12(_1038,_1464,_1633),_o12(_1038,_1466,_1042)],_o5(_7,[_o10(_8,_o3(_3,"convertDocumentEditorType"),[_1145,_1144,_1634,_1467,_1468])]))]) as unknown as DocumentNode<ConvertDocumentEditorTypeMutation, ConvertDocumentEditorTypeMutationVariables>;
-export const updatePostExternalPostImporterDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostExternalPostImporter"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostExternalPostImporterMutation, updatePostExternalPostImporterMutationVariables>;
-export const createCommentExternalPostImporterDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createCommentExternalPostImporter"),_1205,_1208),_154,_62,_180]) as unknown as DocumentNode<createCommentExternalPostImporterMutation, createCommentExternalPostImporterMutationVariables>;
-export const importUrlAsDraftPostDocument = _o1(_1,[_o11(_1036,_1037,_1635,[_1561],_o5(_7,[_o7(_8,_1635,[_1566],_o5(_7,[_o4(_8,_o3(_3,"alreadyExists")),_o6(_8,_206,_o5(_7,[_10,_12,_14,_463,_87,_28,_48,_o4(_8,_o3(_3,"modifiedAt")),_20,_15,_21]))]))]))]) as unknown as DocumentNode<importUrlAsDraftPostMutation, importUrlAsDraftPostMutationVariables>;
-export const FeedPostsHighlightDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"FeedPostsHighlight"),_1276,_1636),_608]) as unknown as DocumentNode<FeedPostsHighlightQuery, FeedPostsHighlightQueryVariables>;
-export const getRecombeeLatestPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getRecombeeLatestPosts"),_1637,_o5(_7,[_o7(_8,_o3(_3,"RecombeeLatestPosts"),_1638,_1639)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getRecombeeLatestPostsQuery, getRecombeeLatestPostsQueryVariables>;
-export const getRecombeeHybridPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getRecombeeHybridPosts"),_1637,_o5(_7,[_o7(_8,_o3(_3,"RecombeeHybridPosts"),_1638,_1639)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getRecombeeHybridPostsQuery, getRecombeeHybridPostsQueryVariables>;
-export const getClassicFrontpagePostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getClassicFrontpagePosts"),_1637,_o5(_7,[_o7(_8,_o3(_3,"ClassicFrontpagePosts"),_1638,_1639)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getClassicFrontpagePostsQuery, getClassicFrontpagePostsQueryVariables>;
-export const multiPostLWPostsByVoteQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostLWPostsByVoteQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostLWPostsByVoteQueryQuery, multiPostLWPostsByVoteQueryQueryVariables>;
-export const createPostNewDialogueDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPostNewDialogueDialog"),_1640,_1642),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<createPostNewDialogueDialogMutation, createPostNewDialogueDialogMutationVariables>;
-export const multiPostPingbacksListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostPingbacksListQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostPingbacksListQueryQuery, multiPostPingbacksListQueryQueryVariables>;
-export const updatePostPostFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostPostForm"),_1202,_o5(_7,[_o7(_8,_1203,_1199,_1644)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_664]) as unknown as DocumentNode<updatePostPostFormMutation, updatePostPostFormMutationVariables>;
-export const createPostPostFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPostPostForm"),_1640,_o5(_7,[_o7(_8,_1641,_1166,_1644)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_664]) as unknown as DocumentNode<createPostPostFormMutation, createPostPostFormMutationVariables>;
-export const multiUserMostValuablePostPostMostValuableCheckboxQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserMostValuablePostPostMostValuableCheckboxQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"UserMostValuablePostSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"userMostValuablePosts"),_1177,_o5(_7,[_o6(_8,_1074,_1645),_844]))])),_896]) as unknown as DocumentNode<multiUserMostValuablePostPostMostValuableCheckboxQueryQuery, multiUserMostValuablePostPostMostValuableCheckboxQueryQueryVariables>;
-export const updateUserMostValuablePostPostMostValuableCheckboxDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserMostValuablePostPostMostValuableCheckbox"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateUserMostValuablePostDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateUserMostValuablePost"),_1199,_1646)])),_896]) as unknown as DocumentNode<updateUserMostValuablePostPostMostValuableCheckboxMutation, updateUserMostValuablePostPostMostValuableCheckboxMutationVariables>;
-export const createUserMostValuablePostPostMostValuableCheckboxDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createUserMostValuablePostPostMostValuableCheckbox"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateUserMostValuablePostDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createUserMostValuablePost"),_1166,_1646)])),_896]) as unknown as DocumentNode<createUserMostValuablePostPostMostValuableCheckboxMutation, createUserMostValuablePostPostMostValuableCheckboxMutationVariables>;
-export const multiPostPostsByVoteQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostPostsByVoteQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostPostsByVoteQueryQuery, multiPostPostsByVoteQueryQueryVariables>;
-export const multiVotePostsByVoteWrapperQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiVotePostsByVoteWrapperQuery"),_1289,_o5(_7,[_o7(_8,_1290,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_1018])),_844]))])),_1016]) as unknown as DocumentNode<multiVotePostsByVoteWrapperQueryQuery, multiVotePostsByVoteWrapperQueryQueryVariables>;
-export const multiRevisionPostsCompareRevisionsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionPostsCompareRevisionsQuery"),_1188,_1647),_613,_62,_751]) as unknown as DocumentNode<multiRevisionPostsCompareRevisionsQueryQuery, multiRevisionPostsCompareRevisionsQueryQueryVariables>;
-export const PostsCompareRevisionsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsCompareRevisions"),_1649,_o5(_7,[_o7(_8,_206,_1056,_1650)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649,_234,_243,_631,_539,_542,_633,_637,_639,_654]) as unknown as DocumentNode<PostsCompareRevisionsQuery, PostsCompareRevisionsQueryVariables>;
-export const multiCommentPostsDialogItemNewCommentsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentPostsDialogItemNewCommentsListQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsDialogItemNewCommentsListQueryQuery, multiCommentPostsDialogItemNewCommentsListQueryQueryVariables>;
-export const PostsEditFormUserDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsEditFormUser"),[_1141,_o12(_1038,_906,_1067)],_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_904),_o4(_8,_o3(_3,"hasApprovedContent"))]))]))])),_907]) as unknown as DocumentNode<PostsEditFormUserQuery, PostsEditFormUserQueryVariables>;
-export const LinkSharingEditQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LinkSharingEditQuery"),[_1263,_o12(_1038,_1142,_1042),_1322],_o5(_7,[_o7(_8,_o3(_3,"getLinkSharedPost"),[_901,_1146],_1323)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<LinkSharingEditQueryQuery, LinkSharingEditQueryQueryVariables>;
-export const PostsGroupDetailsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsGroupDetails"),_1276,_o5(_7,[_o7(_8,_1151,_1056,_1585)])),_62,_483,_230,_486]) as unknown as DocumentNode<PostsGroupDetailsQuery, PostsGroupDetailsQueryVariables>;
-export const PostsHighlightDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsHighlight"),_1276,_1636),_608]) as unknown as DocumentNode<PostsHighlightQuery, PostsHighlightQueryVariables>;
-export const multiCommentPostsItemNewCommentsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentPostsItemNewCommentsListQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsItemNewCommentsListQueryQuery, multiCommentPostsItemNewCommentsListQueryQueryVariables>;
-export const LatestDialogueMessagesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LatestDialogueMessages"),[_o12(_1038,_1652,_1042),_o12(_1038,_1653,_1167)],_o5(_7,[_o10(_8,_o3(_3,"latestDialogueMessages"),[_o8(_599,_1651,_1652),_o8(_599,_o3(_3,"numMessages"),_1653)])]))]) as unknown as DocumentNode<LatestDialogueMessagesQuery, LatestDialogueMessagesQueryVariables>;
-export const PostsItemWrapperDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsItemWrapper"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsItemWrapperQuery, PostsItemWrapperQueryVariables>;
-export const FrontpagePostScoreBreakdownDocument = _o1(_1,[_o11(_1036,_470,_1654,[_1263,_o12(_1038,_1391,_1633),_o12(_1038,_1656,_1064)],_o5(_7,[_o7(_8,_1654,[_901,_1393,_o8(_599,_1655,_1656)],_o5(_7,[_o4(_8,_o3(_3,"filteredScore")),_o6(_8,_o3(_3,"additiveTerms"),_1657),_o6(_8,_o3(_3,"multiplicativeTerms"),_1657),_o4(_8,_o3(_3,"ageHours")),_o4(_8,_o3(_3,"ageOffsetHours")),_o4(_8,_o3(_3,"decayExponent")),_o4(_8,_o3(_3,"decayDivisor")),_o4(_8,_o3(_3,"activityFactor"))]))]))]) as unknown as DocumentNode<FrontpagePostScoreBreakdownQuery, FrontpagePostScoreBreakdownQueryVariables>;
-export const createPostPostsNewFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPostPostsNewForm"),_1640,_1642),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658]) as unknown as DocumentNode<createPostPostsNewFormMutation, createPostPostsNewFormMutationVariables>;
-export const PostsNewForm4Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsNewForm4"),_1276,_1587),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<PostsNewForm4Query, PostsNewForm4QueryVariables>;
-export const PostsNewForm3Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsNewForm3"),_1276,_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_1643)]))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_664]) as unknown as DocumentNode<PostsNewForm3Query, PostsNewForm3QueryVariables>;
-export const PostsNewForm2Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsNewForm2"),_1276,_o5(_7,[_o7(_8,_1151,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_489)]))]))])),_490]) as unknown as DocumentNode<PostsNewForm2Query, PostsNewForm2QueryVariables>;
-export const PostsNewForm1Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsNewForm1"),_1658,_1659),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<PostsNewForm1Query, PostsNewForm1QueryVariables>;
-export const PostsNewFormDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsNewForm"),_1276,_1279),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<PostsNewFormQuery, PostsNewFormQueryVariables>;
-export const multiReviewWinnerBestOfLessWrongAnnouncementQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewWinnerBestOfLessWrongAnnouncementQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"ReviewWinnerSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"reviewWinners"),_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_745)])),_844]))])),_746]) as unknown as DocumentNode<multiReviewWinnerBestOfLessWrongAnnouncementQueryQuery, multiReviewWinnerBestOfLessWrongAnnouncementQueryQueryVariables>;
-export const createSplashArtCoordinateImageCropPreviewDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSplashArtCoordinateImageCropPreview"),_1660,_o5(_7,[_o7(_8,_1661,_1166,_o5(_7,[_o6(_8,_270,_o5(_7,[_541]))]))])),_539]) as unknown as DocumentNode<createSplashArtCoordinateImageCropPreviewMutation, createSplashArtCoordinateImageCropPreviewMutationVariables>;
-export const createSplashArtCoordinatePostWithArtGridDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSplashArtCoordinatePostWithArtGrid"),_1660,_1662),_539,_542]) as unknown as DocumentNode<createSplashArtCoordinatePostWithArtGridMutation, createSplashArtCoordinatePostWithArtGridMutationVariables>;
-export const upscaleReviewWinnerArtPostWithArtGridDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"upscaleReviewWinnerArtPostWithArtGrid"),_1664,_o5(_7,[_o7(_8,_o3(_3,"upscaleReviewWinnerArt"),_1665,_635)])),_539,_542,_633]) as unknown as DocumentNode<upscaleReviewWinnerArtPostWithArtGridMutation, upscaleReviewWinnerArtPostWithArtGridMutationVariables>;
-export const multiCommentReviewPillContainerQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentReviewPillContainerQuery"),_1182,_1666),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentReviewPillContainerQueryQuery, multiCommentReviewPillContainerQueryQueryVariables>;
-export const flipSplashArtImageDocument = _o1(_1,[_o11(_1036,_1037,_1667,_1664,_o5(_7,[_o10(_8,_1667,_1665)]))]) as unknown as DocumentNode<flipSplashArtImageMutation, flipSplashArtImageMutationVariables>;
-export const multiReviewWinnerArtSplashImageEditingOptionsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewWinnerArtSplashImageEditingOptionsQuery"),_1668,_1669),_539,_542,_633]) as unknown as DocumentNode<multiReviewWinnerArtSplashImageEditingOptionsQueryQuery, multiReviewWinnerArtSplashImageEditingOptionsQueryQueryVariables>;
-export const PostsPageWrapper1Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsPageWrapper1"),[_1141,_1648,_1322],_o5(_7,[_o7(_8,_206,_1584,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_640)]))]))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_621,_234,_243,_631,_539,_542,_633,_637,_639,_645]) as unknown as DocumentNode<PostsPageWrapper1Query, PostsPageWrapper1QueryVariables>;
-export const PostsPageWrapperDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsPageWrapper"),_1649,_o5(_7,[_o7(_8,_206,_1584,_1650)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649,_234,_243,_631,_539,_542,_633,_637,_639,_654]) as unknown as DocumentNode<PostsPageWrapperQuery, PostsPageWrapperQueryVariables>;
-export const PostsRevisionsListDocument = _o1(_1,[_o11(_1036,_470,_665,_1276,_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_665)]))]))])),_613,_666]) as unknown as DocumentNode<PostsRevisionsListQuery, PostsRevisionsListQueryVariables>;
-export const RegisterRSVPDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RegisterRSVP"),[_1160,_1671,_1673,_o12(_1038,_1675,_1067),_o12(_1038,_1676,_1041)],_o5(_7,[_o7(_8,_o3(_3,"RSVPToEvent"),[_901,_1677,_1678,_o8(_599,_1674,_1675),_o8(_599,_476,_1676)],_1418)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574]) as unknown as DocumentNode<RegisterRSVPMutation, RegisterRSVPMutationVariables>;
-export const CancelRSVPToEventDocument = _o1(_1,[_o11(_1036,_1037,_1679,[_1160,_1671,_1475],_o5(_7,[_o7(_8,_1679,[_901,_1677,_1170],_1418)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574]) as unknown as DocumentNode<CancelRSVPToEventMutation, CancelRSVPToEventMutationVariables>;
-export const LWPostsPreviewTooltip1Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"LWPostsPreviewTooltip1"),[_1141,_o12(_1038,_694,_1041)],_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_692)]))]))])),_695]) as unknown as DocumentNode<LWPostsPreviewTooltip1Query, LWPostsPreviewTooltip1QueryVariables>;
-export const LWPostsPreviewTooltipDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LWPostsPreviewTooltip"),_1358,_1359),_691]) as unknown as DocumentNode<LWPostsPreviewTooltipQuery, LWPostsPreviewTooltipQueryVariables>;
-export const PostsPreviewTooltipSingle4Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsPreviewTooltipSingle4"),_1276,_1619),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011]) as unknown as DocumentNode<PostsPreviewTooltipSingle4Query, PostsPreviewTooltipSingle4QueryVariables>;
-export const PostsPreviewTooltipSingle3Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsPreviewTooltipSingle3"),_1276,_1301),_154,_62,_180]) as unknown as DocumentNode<PostsPreviewTooltipSingle3Query, PostsPreviewTooltipSingle3QueryVariables>;
-export const multiPostPostsTimeBlockQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostPostsTimeBlockQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostPostsTimeBlockQueryQuery, multiPostPostsTimeBlockQueryQueryVariables>;
-export const createCommentDialogueSubmitDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createCommentDialogueSubmit"),_1205,_o5(_7,[_o7(_8,_1206,_1166,_o5(_7,[_o6(_8,_270,_1309)]))])),_154,_62,_180,_230,_275,_322]) as unknown as DocumentNode<createCommentDialogueSubmitMutation, createCommentDialogueSubmitMutationVariables>;
-export const PostsEditFormPostDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsEditFormPost"),_1658,_1659),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<PostsEditFormPostQuery, PostsEditFormPostQueryVariables>;
-export const multiCommentPostsPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentPostsPageQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsPageQueryQuery, multiCommentPostsPageQueryQueryVariables>;
-export const postCommentsThreadQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"postCommentsThreadQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<postCommentsThreadQueryQuery, postCommentsThreadQueryQueryVariables>;
-export const multiPostusePostQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostusePostQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostusePostQueryQuery, multiPostusePostQueryQueryVariables>;
-export const postsListWithVotesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"postsListWithVotes"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<postsListWithVotesQuery, postsListWithVotesQueryVariables>;
-export const postsListTagWithVotesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"postsListTagWithVotes"),[_1109,_1102,_1175,_1680],_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_605)])),_844]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_597,_606]) as unknown as DocumentNode<postsListTagWithVotesQuery, postsListTagWithVotesQueryVariables>;
-export const RapidPostingConfirmationRecentPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"RapidPostingConfirmationRecentPosts"),_1681,_o5(_7,[_o7(_8,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1130,_o14(_1050,[_1131,_1136,_1682]))])),_1087],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_28,_16,_113]))]))]))]) as unknown as DocumentNode<RapidPostingConfirmationRecentPostsQuery, RapidPostingConfirmationRecentPostsQueryVariables>;
-export const multiCommentQuickTakesSectionQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentQuickTakesSectionQuery"),_1182,_1185),_154,_62,_180,_23,_310,_314]) as unknown as DocumentNode<multiCommentQuickTakesSectionQueryQuery, multiCommentQuickTakesSectionQueryQueryVariables>;
-export const multiPostRecentDiscussionThreadsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostRecentDiscussionThreadsListQuery"),[_1109,_1102,_1175,_1137,_1382,_1273],_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_1383),_844]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_677]) as unknown as DocumentNode<multiPostRecentDiscussionThreadsListQueryQuery, multiPostRecentDiscussionThreadsListQueryQueryVariables>;
-export const CuratedAndPopularThisWeekDocument = _o1(_1,[_o11(_1036,_470,_1683,[_1102,_1273],_o5(_7,[_o7(_8,_1683,[_1105,_675],_1414)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<CuratedAndPopularThisWeekQuery, CuratedAndPopularThisWeekQueryVariables>;
-export const multiPostRecommendationsSamplePageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostRecommendationsSamplePageQuery"),_1180,_1551),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostRecommendationsSamplePageQueryQuery, multiPostRecommendationsSamplePageQueryQueryVariables>;
-export const observeRecommendationDocument = _o1(_1,[_o11(_1036,_1037,_1684,_1429,_o5(_7,[_o10(_8,_1684,_902)]))]) as unknown as DocumentNode<observeRecommendationMutation, observeRecommendationMutationVariables>;
-export const clickRecommendationDocument = _o1(_1,[_o11(_1036,_1037,_1685,_1429,_o5(_7,[_o10(_8,_1685,_902)]))]) as unknown as DocumentNode<clickRecommendationMutation, clickRecommendationMutationVariables>;
-export const ContinueReadingQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"ContinueReadingQuery"),_o5(_7,[_o6(_8,_o3(_3,"ContinueReading"),_o5(_7,[_o6(_8,_623,_1187),_o6(_8,_1048,_o5(_7,[_o4(_25,_296)])),_o6(_8,_630,_208),_o4(_8,_o3(_3,"numRead")),_o4(_8,_o3(_3,"numTotal")),_o4(_8,_o3(_3,"lastReadTime"))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_796,_298,_203]) as unknown as DocumentNode<ContinueReadingQueryQuery, ContinueReadingQueryQueryVariables>;
-export const dismissRecommendationDocument = _o1(_1,[_o11(_1036,_1037,_1686,_1524,_o5(_7,[_o10(_8,_1686,_902)]))]) as unknown as DocumentNode<dismissRecommendationMutation, dismissRecommendationMutationVariables>;
-export const RecommendationsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"RecommendationsQuery"),_1689,_1690),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_234,_230,_243,_560]) as unknown as DocumentNode<RecommendationsQueryQuery, RecommendationsQueryQueryVariables>;
-export const SaveResearchEnvironmentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SaveResearchEnvironment"),[_1509,_o12(_1038,_1692,_1068)],_o5(_7,[_o7(_8,_o3(_3,"saveResearchEnvironment"),[_1511,_o8(_599,_1691,_1692)],_o5(_7,[_o6(_8,_270,_1693)]))]))]) as unknown as DocumentNode<SaveResearchEnvironmentMutation, SaveResearchEnvironmentMutationVariables>;
-export const MintDevPreviewUrlDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"MintDevPreviewUrl"),_1510,_o5(_7,[_o7(_8,_o3(_3,"mintDevPreviewUrl"),_1512,_o5(_7,[_87]))]))]) as unknown as DocumentNode<MintDevPreviewUrlMutation, MintDevPreviewUrlMutationVariables>;
-export const ResearchSandboxRunningDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchSandboxRunning"),_1510,_o5(_7,[_o10(_8,_o3(_3,"researchSandboxRunning"),_1512)]))]) as unknown as DocumentNode<ResearchSandboxRunningQuery, ResearchSandboxRunningQueryVariables>;
-export const ConversationChatViewInfoDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ConversationChatViewInfo"),_1510,_o5(_7,[_o7(_8,_1694,_1695,_1696)]))]) as unknown as DocumentNode<ConversationChatViewInfoQuery, ConversationChatViewInfoQueryVariables>;
-export const ContinueResearchConversationFromChatViewDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ContinueResearchConversationFromChatView"),_1703,_1705)]) as unknown as DocumentNode<ContinueResearchConversationFromChatViewMutation, ContinueResearchConversationFromChatViewMutationVariables>;
-export const CancelResearchConversationFromChatViewDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"CancelResearchConversationFromChatView"),_1510,_1706)]) as unknown as DocumentNode<CancelResearchConversationFromChatViewMutation, CancelResearchConversationFromChatViewMutationVariables>;
-export const ResearchDocumentQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchDocumentQuery"),_1047,_o5(_7,[_o7(_8,_o3(_3,"researchDocument"),_1307,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_o6(_8,_36,_o5(_7,[_170,_272]))]))]))]))]) as unknown as DocumentNode<ResearchDocumentQueryQuery, ResearchDocumentQueryQueryVariables>;
-export const FireDocumentConversationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"FireDocumentConversation"),[_1509,_1709,_1702,_1699,_o12(_1038,_1711,_1041),_o12(_1038,_1713,_1041)],_o5(_7,[_o7(_8,_o3(_3,"fireResearchConversation"),[_o8(_599,_1049,_o14(_1050,[_o8(_1051,_357,_1508),_1714,_o8(_1051,_1715,_o3("EnumValue",_1351)),_o8(_1051,_1700,_1701),_o8(_1051,_1697,_1698),_o8(_1051,_1710,_1711),_o8(_1051,_1712,_1713)]))],_1704)]))]) as unknown as DocumentNode<FireDocumentConversationMutation, FireDocumentConversationMutationVariables>;
-export const ProjectCommentsDocumentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProjectCommentsDocumentsQuery"),_1716,_o5(_7,[_o7(_8,_1717,_1721,_o5(_7,[_o6(_8,_1074,_232)]))]))]) as unknown as DocumentNode<ProjectCommentsDocumentsQueryQuery, ProjectCommentsDocumentsQueryQueryVariables>;
-export const CreateResearchDocumentSidebarDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"CreateResearchDocumentSidebar"),[_1709,_1723],_o5(_7,[_o7(_8,_o3(_3,"createResearchDocument"),[_o8(_599,_270,_o14(_1050,[_1714,_1724]))],_o5(_7,[_o6(_8,_270,_1725)]))]))]) as unknown as DocumentNode<CreateResearchDocumentSidebarMutation, CreateResearchDocumentSidebarMutationVariables>;
-export const RenameResearchDocumentSidebarDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RenameResearchDocumentSidebar"),_1726,_o5(_7,[_o7(_8,_1727,_1728,_1729)]))]) as unknown as DocumentNode<RenameResearchDocumentSidebarMutation, RenameResearchDocumentSidebarMutationVariables>;
-export const RenameResearchConversationSidebarDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RenameResearchConversationSidebar"),_1726,_o5(_7,[_o7(_8,_1730,_1728,_1729)]))]) as unknown as DocumentNode<RenameResearchConversationSidebarMutation, RenameResearchConversationSidebarMutationVariables>;
-export const SetResearchDocumentIconDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SetResearchDocumentIcon"),_1733,_o5(_7,[_o7(_8,_1727,_1734,_1736)]))]) as unknown as DocumentNode<SetResearchDocumentIconMutation, SetResearchDocumentIconMutationVariables>;
-export const SetResearchConversationIconDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"SetResearchConversationIcon"),_1733,_o5(_7,[_o7(_8,_1730,_1734,_1736)]))]) as unknown as DocumentNode<SetResearchConversationIconMutation, SetResearchConversationIconMutationVariables>;
-export const ReorderResearchDocumentsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ReorderResearchDocuments"),[_1709,_o12(_1038,_1738,_1156)],_o5(_7,[_o7(_8,_o3(_3,"reorderResearchDocuments"),[_1739,_o8(_599,_1737,_1738)],_1741)]))]) as unknown as DocumentNode<ReorderResearchDocumentsMutation, ReorderResearchDocumentsMutationVariables>;
-export const RenameResearchEnvironmentSidebarDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RenameResearchEnvironmentSidebar"),[_1115,_o12(_1038,_1742,_1042)],_o5(_7,[_o7(_8,_1743,[_1117,_o8(_599,_270,_o14(_1050,[_o8(_1051,_384,_1742)]))],_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_385]))]))]))]) as unknown as DocumentNode<RenameResearchEnvironmentSidebarMutation, RenameResearchEnvironmentSidebarMutationVariables>;
-export const ArchiveResearchDocumentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ArchiveResearchDocument"),_1746,_o5(_7,[_o7(_8,_1727,_1747,_1748)]))]) as unknown as DocumentNode<ArchiveResearchDocumentMutation, ArchiveResearchDocumentMutationVariables>;
-export const ArchiveResearchConversationDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ArchiveResearchConversation"),_1746,_o5(_7,[_o7(_8,_1730,_1747,_1748)]))]) as unknown as DocumentNode<ArchiveResearchConversationMutation, ArchiveResearchConversationMutationVariables>;
-export const ArchiveResearchEnvironmentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ArchiveResearchEnvironment"),_1746,_o5(_7,[_o7(_8,_1743,_1747,_1748)]))]) as unknown as DocumentNode<ArchiveResearchEnvironmentMutation, ArchiveResearchEnvironmentMutationVariables>;
-export const ResearchConversationSidebarStatusesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchConversationSidebarStatuses"),_1716,_o5(_7,[_o7(_8,_o3(_3,"researchConversationSidebarStatuses"),_1749,_o5(_7,[_358,_o4(_8,_o3(_3,"turnActive")),_1750,_o4(_8,_o3(_3,"lastReadAt"))]))]))]) as unknown as DocumentNode<ResearchConversationSidebarStatusesQuery, ResearchConversationSidebarStatusesQueryVariables>;
-export const ResearchProjectListQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"ResearchProjectListQuery"),_o5(_7,[_o7(_8,_o3(_3,"researchProjects"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1157,_1078)])),_o8(_599,_841,_o3(_1086,"100"))],_o5(_7,[_o6(_8,_1074,_1751)]))]))]) as unknown as DocumentNode<ResearchProjectListQueryQuery, ResearchProjectListQueryQueryVariables>;
-export const ResearchClaudeTokenStatusQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchClaudeTokenStatusQuery"),_1681,_o5(_7,[_o7(_8,_30,_1240,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_o4(_8,_o3(_3,"hasClaudeCodeOAuthToken"))]))]))]))]) as unknown as DocumentNode<ResearchClaudeTokenStatusQueryQuery, ResearchClaudeTokenStatusQueryQueryVariables>;
-export const CreateResearchProjectDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"CreateResearchProject"),[_o12(_1038,_1722,_1042),_o12(_1038,_1752,_1041)],_o5(_7,[_o7(_8,_o3(_3,"createResearchProject"),[_o8(_599,_270,_o14(_1050,[_1724,_o8(_1051,_397,_1752)]))],_o5(_7,[_o6(_8,_270,_1751)]))]))]) as unknown as DocumentNode<CreateResearchProjectMutation, CreateResearchProjectMutationVariables>;
-export const ResearchSetClaudeCodeOAuthTokenDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ResearchSetClaudeCodeOAuthToken"),[_o12(_1038,_1753,_1042)],_o5(_7,[_o7(_8,_o3(_3,"setClaudeCodeOAuthToken"),_1755,_1741)]))]) as unknown as DocumentNode<ResearchSetClaudeCodeOAuthTokenMutation, ResearchSetClaudeCodeOAuthTokenMutationVariables>;
-export const AnswerResearchConversationQuestionDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"AnswerResearchConversationQuestion"),[_1509,_o12(_1038,_1757,_1042),_o12(_1038,_1759,_1042)],_o5(_7,[_o7(_8,_o3(_3,"answerResearchConversationQuestion"),[_1511,_o8(_599,_1756,_1757),_o8(_599,_1758,_1759)],_o5(_7,[_1214,_o4(_8,_o3(_3,"expired"))]))]))]) as unknown as DocumentNode<AnswerResearchConversationQuestionMutation, AnswerResearchConversationQuestionMutationVariables>;
-export const ResearchWorkspaceFirstDocumentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchWorkspaceFirstDocument"),_1716,_o5(_7,[_o7(_8,_1717,[_1719,_1123],_1612)]))]) as unknown as DocumentNode<ResearchWorkspaceFirstDocumentQuery, ResearchWorkspaceFirstDocumentQueryVariables>;
-export const EnsureResearchScratchDocumentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"EnsureResearchScratchDocument"),_1716,_o5(_7,[_o7(_8,_o3(_3,"ensureResearchScratchDocument"),_1749,_o5(_7,[_287]))]))]) as unknown as DocumentNode<EnsureResearchScratchDocumentMutation, EnsureResearchScratchDocumentMutationVariables>;
-export const ResearchSandboxDirectoryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchSandboxDirectory"),[_1509,_o12(_1038,_1761,_1041)],_o5(_7,[_o7(_8,_o3(_3,"researchSandboxDirectory"),_1762,_o5(_7,[_1763,_1764,_o6(_8,_o3(_3,"entries"),_o5(_7,[_131,_1765,_1766]))]))]))]) as unknown as DocumentNode<ResearchSandboxDirectoryQuery, ResearchSandboxDirectoryQueryVariables>;
-export const ResearchSandboxFileDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchSandboxFile"),[_1509,_o12(_1038,_1761,_1042)],_o5(_7,[_o7(_8,_o3(_3,"researchSandboxFile"),_1762,_o5(_7,[_1763,_1764,_463,_o4(_8,_o3(_3,"truncated")),_o4(_8,_o3(_3,"binary")),_1766]))]))]) as unknown as DocumentNode<ResearchSandboxFileQuery, ResearchSandboxFileQueryVariables>;
-export const ResearchSandboxStatsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchSandboxStats"),_1510,_o5(_7,[_o7(_8,_o3(_3,"researchSandboxStats"),_1512,_o5(_7,[_1764,_o4(_8,_o3(_3,"cpuPct")),_o4(_8,_o3(_3,"memUsed")),_o4(_8,_o3(_3,"memTotal")),_o4(_8,_o3(_3,"diskUsed")),_o4(_8,_o3(_3,"diskTotal")),_o4(_8,_o3(_3,"hibernatingSince"))]))]))]) as unknown as DocumentNode<ResearchSandboxStatsQuery, ResearchSandboxStatsQueryVariables>;
-export const RestartResearchSandboxDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RestartResearchSandbox"),_1510,_o5(_7,[_o7(_8,_o3(_3,"restartResearchSandbox"),_1512,_o5(_7,[_1764]))]))]) as unknown as DocumentNode<RestartResearchSandboxMutation, RestartResearchSandboxMutationVariables>;
-export const ResearchConversationTranscriptDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchConversationTranscript"),[_1509,_o12(_1038,_1768,_1061),_1102],_o5(_7,[_o7(_8,_o3(_3,"researchConversationTranscript"),[_1511,_1769,_1105],_o5(_7,[_10,_358,_o4(_8,_o3(_3,"seq")),_o4(_8,_o3(_3,"claudeMessageUuid")),_1765,_o4(_8,_o3(_3,"payload")),_48]))]))]) as unknown as DocumentNode<ResearchConversationTranscriptQuery, ResearchConversationTranscriptQueryVariables>;
-export const MarkResearchConversationReadDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"MarkResearchConversationRead"),_1510,_o5(_7,[_o7(_8,_o3(_3,"markResearchConversationRead"),_1512,_o5(_7,[_1214]))]))]) as unknown as DocumentNode<MarkResearchConversationReadMutation, MarkResearchConversationReadMutationVariables>;
-export const ResearchConversationBlockInfoDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchConversationBlockInfo"),_1510,_o5(_7,[_o7(_8,_1694,_1695,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_o4(_8,_o3(_3,"presentationHtml")),_o4(_8,_o3(_3,"userTurnCount"))]))]))]))]) as unknown as DocumentNode<ResearchConversationBlockInfoQuery, ResearchConversationBlockInfoQueryVariables>;
-export const ContinueResearchConversationFromBlockDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"ContinueResearchConversationFromBlock"),_1703,_1705)]) as unknown as DocumentNode<ContinueResearchConversationFromBlockMutation, ContinueResearchConversationFromBlockMutationVariables>;
-export const CancelResearchConversationFromBlockDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"CancelResearchConversationFromBlock"),_1510,_1706)]) as unknown as DocumentNode<CancelResearchConversationFromBlockMutation, CancelResearchConversationFromBlockMutationVariables>;
-export const MentionTypeaheadProjectResourcesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"MentionTypeaheadProjectResourcesQuery"),_1716,_o5(_7,[_o7(_8,_1717,_1721,_o5(_7,[_o6(_8,_1074,_1725)])),_o7(_8,_1770,_1721,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_14,_1750]))]))]))]) as unknown as DocumentNode<MentionTypeaheadProjectResourcesQueryQuery, MentionTypeaheadProjectResourcesQueryQueryVariables>;
-export const ProjectSidebarQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProjectSidebarQuery"),_1716,_o5(_7,[_o7(_8,_o3(_3,"researchProject"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1708)]))],_1696),_o7(_8,_1717,_1721,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_14,_1735,_o4(_8,_o3(_3,"sortOrder")),_48]))])),_o15(_8,_o3(_3,"archivedDocuments"),_1717,_1771,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_14,_1735,_48]))])),_o7(_8,_1770,_1721,_1772),_o15(_8,_o3(_3,"archivedConversations"),_1770,_1771,_1772)]))]) as unknown as DocumentNode<ProjectSidebarQueryQuery, ProjectSidebarQueryQueryVariables>;
-export const ResearchEnvironmentsByProjectQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ResearchEnvironmentsByProjectQuery"),_1716,_o5(_7,[_o7(_8,_1773,_1721,_1774),_o15(_8,_o3(_3,"archivedEnvironments"),_1773,_1771,_1774)]))]) as unknown as DocumentNode<ResearchEnvironmentsByProjectQueryQuery, ResearchEnvironmentsByProjectQueryQueryVariables>;
-export const multiReviewWinnerArtBestOfLessWrongAdminQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewWinnerArtBestOfLessWrongAdminQuery"),_1668,_1669),_539,_542,_633]) as unknown as DocumentNode<multiReviewWinnerArtBestOfLessWrongAdminQueryQuery, multiReviewWinnerArtBestOfLessWrongAdminQueryQueryVariables>;
-export const BestOfLessWrongAdminDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"BestOfLessWrongAdmin"),_1776),_23,_539,_542,_552,_556]) as unknown as DocumentNode<BestOfLessWrongAdminQuery, BestOfLessWrongAdminQueryVariables>;
-export const FrontpageBestOfLWWidgetDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"FrontpageBestOfLWWidget"),_1276,_1417),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<FrontpageBestOfLWWidgetQuery, FrontpageBestOfLWWidgetQueryVariables>;
-export const GenerateCoverImagesForPostDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"GenerateCoverImagesForPost"),[_1263,_o12(_1038,_1777,_1041)],_o5(_7,[_o7(_8,_o3(_3,"generateCoverImagesForPost"),[_901,_o8(_599,_1615,_1777)],_629)]))]) as unknown as DocumentNode<GenerateCoverImagesForPostMutation, GenerateCoverImagesForPostMutationVariables>;
-export const multiCommentLatestReviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentLatestReviewQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentLatestReviewQueryQuery, multiCommentLatestReviewQueryQueryVariables>;
-export const PostNominatedNotificationDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostNominatedNotification"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostNominatedNotificationQuery, PostNominatedNotificationQueryVariables>;
-export const getPostsUserCommentedOnDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getPostsUserCommentedOn"),_1286,_o5(_7,[_o7(_8,_o3(_3,"PostsUserCommentedOn"),_1288,_o5(_7,[_264]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getPostsUserCommentedOnQuery, getPostsUserCommentedOnQueryVariables>;
-export const ReviewPredictionPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ReviewPredictionPosts"),[_1558,_1102],_o5(_7,[_o7(_8,_o3(_3,"reviewPredictionPosts"),[_1559,_1105],_o5(_7,[_207,_128,_129]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<ReviewPredictionPostsQuery, ReviewPredictionPostsQueryVariables>;
-export const multiPostQuickReviewPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostQuickReviewPageQuery"),_1180,_1779),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_583]) as unknown as DocumentNode<multiPostQuickReviewPageQueryQuery, multiPostQuickReviewPageQueryQueryVariables>;
-export const multiPostQuickReviewPage2022QueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostQuickReviewPage2022Query"),_1180,_1779),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_583]) as unknown as DocumentNode<multiPostQuickReviewPage2022QueryQuery, multiPostQuickReviewPage2022QueryQueryVariables>;
-export const multiReviewVoteReviewAdminDashboardQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewVoteReviewAdminDashboardQuery"),_1780,_o5(_7,[_o7(_8,_1492,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_743)])),_844]))])),_744]) as unknown as DocumentNode<multiReviewVoteReviewAdminDashboardQueryQuery, multiReviewVoteReviewAdminDashboardQueryQueryVariables>;
-export const multiCommentReviewPostCommentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentReviewPostCommentsQuery"),_1182,_1666),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentReviewPostCommentsQueryQuery, multiCommentReviewPostCommentsQueryQueryVariables>;
-export const multiCommentReviewProgressNominationsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentReviewProgressNominationsQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewProgressNominationsQueryQuery, multiCommentReviewProgressNominationsQueryQueryVariables>;
-export const multiCommentReviewProgressReviewsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentReviewProgressReviewsQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewProgressReviewsQueryQuery, multiCommentReviewProgressReviewsQueryQueryVariables>;
-export const multiReviewVoteReviewProgressVotingQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewVoteReviewProgressVotingQuery"),_1780,_1781),_742]) as unknown as DocumentNode<multiReviewVoteReviewProgressVotingQueryQuery, multiReviewVoteReviewProgressVotingQueryQueryVariables>;
-export const multiReviewVoteReviewVotingCanvasQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReviewVoteReviewVotingCanvasQuery"),_1780,_1781),_742]) as unknown as DocumentNode<multiReviewVoteReviewVotingCanvasQueryQuery, multiReviewVoteReviewVotingCanvasQueryQueryVariables>;
-export const GivingSeasonHeartsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GivingSeasonHeartsQuery"),_1785,_o5(_7,[_o7(_8,_o3(_3,"GivingSeasonHearts"),_1787,_1791)]))]) as unknown as DocumentNode<GivingSeasonHeartsQueryQuery, GivingSeasonHeartsQueryQueryVariables>;
-export const AddGivingSeasonHeartDocument = _o1(_1,[_o11(_1036,_1037,_1792,[_1784,_o12(_1038,_1793,_1794),_o12(_1038,_1795,_1794),_o12(_1038,_1796,_1794)],_o5(_7,[_o7(_8,_1792,[_1786,_o8(_599,_1788,_1793),_o8(_599,_1789,_1795),_o8(_599,_1790,_1796)],_1791)]))]) as unknown as DocumentNode<AddGivingSeasonHeartMutation, AddGivingSeasonHeartMutationVariables>;
-export const RemoveGivingSeasonHeartDocument = _o1(_1,[_o11(_1036,_1037,_1797,_1785,_o5(_7,[_o7(_8,_1797,_1787,_1791)]))]) as unknown as DocumentNode<RemoveGivingSeasonHeartMutation, RemoveGivingSeasonHeartMutationVariables>;
-export const ReviewVotingExpandedPostDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ReviewVotingExpandedPost"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<ReviewVotingExpandedPostQuery, ReviewVotingExpandedPostQueryVariables>;
-export const multiPostReviewVotingPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostReviewVotingPageQuery"),_1180,_1779),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_583]) as unknown as DocumentNode<multiPostReviewVotingPageQueryQuery, multiPostReviewVotingPageQueryQueryVariables>;
-export const submitReviewVoteDocument = _o1(_1,[_o11(_1036,_1037,_1798,[_1160,_o12(_1038,_1799,_1061),_o12(_1038,_1801,_1061),_o12(_1038,_1803,_1061),_o12(_1038,_1804,_1041),_o12(_1038,_1557,_1041),_o12(_1038,_1805,_1067)],_o5(_7,[_o7(_8,_1798,[_901,_o8(_599,_579,_1799),_o8(_599,_1800,_1801),_o8(_599,_215,_1804),_o8(_599,_1802,_1803),_1559,_o8(_599,_741,_1805)],_1778)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_583]) as unknown as DocumentNode<submitReviewVoteMutation, submitReviewVoteMutationVariables>;
-export const updateUserReviews2019Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserReviews2019"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserReviews2019Mutation, updateUserReviews2019MutationVariables>;
-export const multiCommentReviewsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentReviewsListQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewsListQueryQuery, multiCommentReviewsListQueryQueryVariables>;
-export const RotatingReviewWinnerSpotlightDisplayDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"RotatingReviewWinnerSpotlightDisplay"),_1276,_o5(_7,[_o7(_8,_1028,_1056,_1806)])),_803,_62,_1026]) as unknown as DocumentNode<RotatingReviewWinnerSpotlightDisplayQuery, RotatingReviewWinnerSpotlightDisplayQueryVariables>;
-export const RotatingReviewWinnerSpotlightDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"RotatingReviewWinnerSpotlight"),_o5(_7,[_o6(_8,_1775,_o5(_7,[_o6(_8,_554,_o5(_7,[_10,_545])),_o6(_8,_1028,_629)]))]))]) as unknown as DocumentNode<RotatingReviewWinnerSpotlightQuery, RotatingReviewWinnerSpotlightQueryVariables>;
-export const multiCommentSingleLineReviewsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentSingleLineReviewsListQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSingleLineReviewsListQueryQuery, multiCommentSingleLineReviewsListQueryQueryVariables>;
-export const multiUserUserReviewsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserUserReviewsQuery"),_1176,_1179),_62,_230,_955]) as unknown as DocumentNode<multiUserUserReviewsQueryQuery, multiUserUserReviewsQueryQueryVariables>;
-export const createSplashArtCoordinateCoordinateEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSplashArtCoordinateCoordinateEditor"),_1660,_1662),_539,_542]) as unknown as DocumentNode<createSplashArtCoordinateCoordinateEditorMutation, createSplashArtCoordinateCoordinateEditorMutationVariables>;
-export const updateRevisionCompareRevisionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateRevisionCompareRevisions"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateRevisionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateRevision"),_1199,_o5(_7,[_o6(_8,_270,_278)]))])),_230,_275]) as unknown as DocumentNode<updateRevisionCompareRevisionsMutation, updateRevisionCompareRevisionsMutationVariables>;
-export const RevisionsDiffDocument = _o1(_1,[_o11(_1036,_470,_1807,[_o12(_1038,_1140,_1042),_1632,_1115,_o12(_1038,_1809,_1041),_o12(_1038,_1811,_1042),_o12(_1038,_1813,_1067)],_o5(_7,[_o10(_8,_1807,[_1144,_1634,_o8(_599,_1113,_1114),_o8(_599,_1808,_1809),_o8(_599,_1810,_1811),_o8(_599,_1812,_1813)])]))]) as unknown as DocumentNode<RevisionsDiffQuery, RevisionsDiffQueryVariables>;
-export const multiRevisionPostsRevisionSelectQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionPostsRevisionSelectQuery"),_1188,_1452),_613,_62,_749]) as unknown as DocumentNode<multiRevisionPostsRevisionSelectQueryQuery, multiRevisionPostsRevisionSelectQueryQueryVariables>;
-export const PostsRevisionSelectDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsRevisionSelect"),_1276,_1419),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574]) as unknown as DocumentNode<PostsRevisionSelectQuery, PostsRevisionSelectQueryVariables>;
-export const multiRevisionTagPageRevisionSelectQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionTagPageRevisionSelectQuery"),_1188,_1647),_613,_62,_751]) as unknown as DocumentNode<multiRevisionTagPageRevisionSelectQueryQuery, multiRevisionTagPageRevisionSelectQueryQueryVariables>;
-export const multiRSSFeedNewFeedButtonQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRSSFeedNewFeedButtonQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"RSSFeedSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"rSSFeeds"),_1177,_o5(_7,[_o6(_8,_1074,_572),_844]))])),_62,_567]) as unknown as DocumentNode<multiRSSFeedNewFeedButtonQueryQuery, multiRSSFeedNewFeedButtonQueryQueryVariables>;
-export const createRSSFeedNewFeedButtonDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createRSSFeedNewFeedButton"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateRSSFeedDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createRSSFeed"),_1166,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_793)]))]))])),_794]) as unknown as DocumentNode<createRSSFeedNewFeedButtonMutation, createRSSFeedNewFeedButtonMutationVariables>;
-export const HomepageCommunityMapDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomepageCommunityMap"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<HomepageCommunityMapQuery, HomepageCommunityMapQueryVariables>;
-export const launchPetrovMissileDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"launchPetrovMissile"),[_o12(_1038,_1815,_1041)],_o5(_7,[_o7(_8,_o3(_3,"PetrovDayLaunchMissile"),[_o8(_599,_1814,_1815)],_o5(_7,[_o4(_8,_1814)]))]))]) as unknown as DocumentNode<launchPetrovMissileMutation, launchPetrovMissileMutationVariables>;
-export const petrovDayLaunchResolversDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"petrovDayLaunchResolvers"),_o5(_7,[_o6(_8,_o3(_3,"PetrovDayCheckIfIncoming"),_o5(_7,[_o4(_8,_o3(_3,"launched")),_48]))]))]) as unknown as DocumentNode<petrovDayLaunchResolversQuery, petrovDayLaunchResolversQueryVariables>;
-export const meetupMonthQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"meetupMonthQuery"),_o5(_7,[_o7(_8,_o3(_3,"HomepageCommunityEvents"),[_o8(_599,_841,_o3(_1086,"500"))],_o5(_7,[_o6(_8,_1069,_o5(_7,[_10,_937,_939,_115]))]))]))]) as unknown as DocumentNode<meetupMonthQueryQuery, meetupMonthQueryQueryVariables>;
-export const multiPetrovDayActionOptIntoPetrovButtonQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPetrovDayActionOptIntoPetrovButtonQuery"),_1816,_1818),_526]) as unknown as DocumentNode<multiPetrovDayActionOptIntoPetrovButtonQueryQuery, multiPetrovDayActionOptIntoPetrovButtonQueryQueryVariables>;
-export const createPetrovDayActionOptIntoPetrovButtonDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPetrovDayActionOptIntoPetrovButton"),_1819,_1820),_526]) as unknown as DocumentNode<createPetrovDayActionOptIntoPetrovButtonMutation, createPetrovDayActionOptIntoPetrovButtonMutationVariables>;
-export const multiPetrovDayActionPetrovAdminConsoleQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPetrovDayActionPetrovAdminConsoleQuery"),_1816,_1818),_526]) as unknown as DocumentNode<multiPetrovDayActionPetrovAdminConsoleQueryQuery, multiPetrovDayActionPetrovAdminConsoleQueryQueryVariables>;
-export const multiPetrovDayActionPetrovGameWrapperQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPetrovDayActionPetrovGameWrapperQuery"),_1816,_1818),_526]) as unknown as DocumentNode<multiPetrovDayActionPetrovGameWrapperQueryQuery, multiPetrovDayActionPetrovGameWrapperQueryQueryVariables>;
-export const petrov2024checkIfNukedDocument = _o1(_1,[_o18(_1036,_470,_1821,_o5(_7,[_o4(_8,_1821)]))]) as unknown as DocumentNode<petrov2024checkIfNukedQuery, petrov2024checkIfNukedQueryVariables>;
-export const multiPetrovDayActionPetrovLaunchConsoleQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPetrovDayActionPetrovLaunchConsoleQuery"),_1816,_1818),_526]) as unknown as DocumentNode<multiPetrovDayActionPetrovLaunchConsoleQueryQuery, multiPetrovDayActionPetrovLaunchConsoleQueryQueryVariables>;
-export const createPetrovDayActionPetrovLaunchConsoleDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPetrovDayActionPetrovLaunchConsole"),_1819,_1820),_526]) as unknown as DocumentNode<createPetrovDayActionPetrovLaunchConsoleMutation, createPetrovDayActionPetrovLaunchConsoleMutationVariables>;
-export const multiPetrovDayActionPetrovWarningConsoleQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPetrovDayActionPetrovWarningConsoleQuery"),_1816,_1818),_526]) as unknown as DocumentNode<multiPetrovDayActionPetrovWarningConsoleQueryQuery, multiPetrovDayActionPetrovWarningConsoleQueryQueryVariables>;
-export const createPetrovDayActionPetrovWarningConsoleDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createPetrovDayActionPetrovWarningConsole"),_1819,_1820),_526]) as unknown as DocumentNode<createPetrovDayActionPetrovWarningConsoleMutation, createPetrovDayActionPetrovWarningConsoleMutationVariables>;
-export const petrovDay2024ResolversDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"petrovDay2024Resolvers"),_o5(_7,[_o6(_8,_o3(_3,"PetrovDay2024CheckNumberOfIncoming"),_o5(_7,[_o4(_8,_1607)]))]))]) as unknown as DocumentNode<petrovDay2024ResolversQuery, petrovDay2024ResolversQueryVariables>;
-export const HomepageCommunityEventPostsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"HomepageCommunityEventPostsQuery"),_1823,_o5(_7,[_o7(_8,_o3(_3,"HomepageCommunityEventPosts"),_1824,_o5(_7,[_1825]))])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<HomepageCommunityEventPostsQueryQuery, HomepageCommunityEventPostsQueryQueryVariables>;
-export const SequenceAddPostRecentPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequenceAddPostRecentPosts"),[_o12(_1038,_1826,_1108),_o12(_1038,_1827,_1108)],_o5(_7,[_o15(_8,_o3(_3,"drafts"),_254,[_o8(_599,_1052,_1826),_o8(_599,_841,_o3(_1086,"5")),_1237],_1828),_o15(_8,_o3(_3,"published"),_254,[_o8(_599,_1052,_1827),_o8(_599,_841,_o3(_1086,"10")),_1237],_1828)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SequenceAddPostRecentPostsQuery, SequenceAddPostRecentPostsQueryVariables>;
-export const SequenceEditChaptersDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequenceEditChapters"),[_1829,_1102],_o5(_7,[_o7(_8,_258,_1830,_o5(_7,[_o6(_8,_1074,_1831)]))])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<SequenceEditChaptersQuery, SequenceEditChaptersQueryVariables>;
-export const SequenceEditPostRowDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequenceEditPostRow"),_1276,_o5(_7,[_o7(_8,_206,_1584,_1520)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SequenceEditPostRowQuery, SequenceEditPostRowQueryVariables>;
-export const updateSequenceSequenceEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateSequenceSequenceEditor"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateSequenceDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateSequence"),_1199,_o5(_7,[_o6(_8,_270,_1832)]))])),_234,_62,_230,_243,_275,_798]) as unknown as DocumentNode<updateSequenceSequenceEditorMutation, updateSequenceSequenceEditorMutationVariables>;
-export const updateChapterSequenceEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateChapterSequenceEditor"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateChapterDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateChapter"),_1199,_1833)])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<updateChapterSequenceEditorMutation, updateChapterSequenceEditorMutationVariables>;
-export const createChapterSequenceEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createChapterSequenceEditor"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateChapterDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createChapter"),_1166,_1833)])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<createChapterSequenceEditorMutation, createChapterSequenceEditorMutationVariables>;
-export const deleteChapterSequenceEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"deleteChapterSequenceEditor"),[_o12(_1038,_1835,_1042)],_o5(_7,[_o10(_8,_o3(_3,"deleteChapter"),[_o8(_599,_1834,_1835)])]))]) as unknown as DocumentNode<deleteChapterSequenceEditorMutation, deleteChapterSequenceEditorMutationVariables>;
-export const moveSequencePostSequenceEditorDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"moveSequencePostSequenceEditor"),[_1263,_o12(_1038,_1837,_1042),_o12(_1038,_1839,_1042),_o12(_1038,_1841,_1167)],_o5(_7,[_o10(_8,_o3(_3,"moveSequencePost"),[_901,_o8(_599,_1836,_1837),_o8(_599,_1838,_1839),_o8(_599,_1840,_1841)])]))]) as unknown as DocumentNode<moveSequencePostSequenceEditorMutation, moveSequencePostSequenceEditorMutationVariables>;
-export const updateBookBooksFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateBookBooksForm"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateBookDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateBook"),_1199,_1842)])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265]) as unknown as DocumentNode<updateBookBooksFormMutation, updateBookBooksFormMutationVariables>;
-export const createBookBooksFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createBookBooksForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateBookDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createBook"),_1166,_1842)])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265]) as unknown as DocumentNode<createBookBooksFormMutation, createBookBooksFormMutationVariables>;
-export const BooksItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"BooksItem"),_1276,_o5(_7,[_o7(_8,_o3(_3,"book"),_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_276)]))]))])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_275,_280]) as unknown as DocumentNode<BooksItemQuery, BooksItemQueryVariables>;
-export const GetBookWordCountDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GetBookWordCount"),[_o12(_1038,_1844,_1042)],_o5(_7,[_o10(_8,_o3(_3,"getBookWordCount"),[_o8(_599,_1843,_1844)])]))]) as unknown as DocumentNode<GetBookWordCountQuery, GetBookWordCountQueryVariables>;
-export const multiChapterChaptersListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiChapterChaptersListQuery"),_1845,_1846),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterChaptersListQueryQuery, multiChapterChaptersListQueryQueryVariables>;
-export const updateCollectionCollectionsEditFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCollectionCollectionsEditForm"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateCollectionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateCollection"),_1199,_o5(_7,[_o6(_8,_270,_1847)]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303]) as unknown as DocumentNode<updateCollectionCollectionsEditFormMutation, updateCollectionCollectionsEditFormMutationVariables>;
-export const CollectionsEditDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CollectionsEdit"),_1276,_o5(_7,[_o7(_8,_1048,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_304)]))]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303,_275,_306]) as unknown as DocumentNode<CollectionsEditQuery, CollectionsEditQueryVariables>;
-export const GetSequenceStatsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GetSequenceStats"),[_1848],_o5(_7,[_o7(_8,_o3(_3,"getSequenceStats"),_626,_o5(_7,[_o4(_8,_o3(_3,"totalWordCount")),_o4(_8,_o3(_3,"totalReadTime"))]))]))]) as unknown as DocumentNode<GetSequenceStatsQuery, GetSequenceStatsQueryVariables>;
-export const multiSequenceSequencesGridWrapperQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSequenceSequencesGridWrapperQuery"),_1186,_o5(_7,[_o7(_8,_263,_1177,_o5(_7,[_o6(_8,_1074,_559),_844]))])),_234,_62,_230,_243]) as unknown as DocumentNode<multiSequenceSequencesGridWrapperQueryQuery, multiSequenceSequencesGridWrapperQueryQueryVariables>;
-export const createSequenceSequencesNewFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSequenceSequencesNewForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateSequenceDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createSequence"),_1166,_1849)]))]) as unknown as DocumentNode<createSequenceSequencesNewFormMutation, createSequenceSequencesNewFormMutationVariables>;
-export const SequencesPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequencesPage"),_1276,_o5(_7,[_o7(_8,_623,_1584,_1472)])),_234,_62,_230,_243]) as unknown as DocumentNode<SequencesPageQuery, SequencesPageQueryVariables>;
-export const SequencesEditDocument = _o1(_1,[_o11(_1036,_470,_797,_1276,_o5(_7,[_o7(_8,_623,_1584,_o5(_7,[_o6(_8,_1057,_1832)]))])),_234,_62,_230,_243,_275,_798]) as unknown as DocumentNode<SequencesEditQuery, SequencesEditQueryVariables>;
-export const multiChapterSequencesSummaryQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiChapterSequencesSummaryQuery"),_1845,_1846),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterSequencesSummaryQueryQuery, multiChapterSequencesSummaryQueryQueryVariables>;
-export const GetAllReviewWinnersDocument = _o1(_1,[_o18(_1036,_470,_1775,_1776),_23,_539,_542,_552,_556]) as unknown as DocumentNode<GetAllReviewWinnersQuery, GetAllReviewWinnersQueryVariables>;
-export const GetReviewWinnerSpotlightsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GetReviewWinnerSpotlights"),_1180,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_182,_555,_1030]))]))])),_23,_539,_542,_803,_62,_135,_552,_1026]) as unknown as DocumentNode<GetReviewWinnerSpotlightsQuery, GetReviewWinnerSpotlightsQueryVariables>;
-export const CollectionsPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CollectionsPage"),_1276,_o5(_7,[_o7(_8,_1048,_1056,_o5(_7,[_o6(_8,_1057,_1847)]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303]) as unknown as DocumentNode<CollectionsPageQuery, CollectionsPageQueryVariables>;
-export const PostsSequenceMetadataQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostsSequenceMetadataQuery"),[_o12(_1038,_1107,_o13(_1040,_1108))],_o5(_7,[_o7(_8,_254,_1433,_1828)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsSequenceMetadataQueryQuery, PostsSequenceMetadataQueryQueryVariables>;
-export const updateContinueReadingDocument = _o1(_1,[_o11(_1036,_1037,_1850,[_1848,_1263],_o5(_7,[_o10(_8,_1850,[_625,_901])]))]) as unknown as DocumentNode<updateContinueReadingMutation, updateContinueReadingMutationVariables>;
-export const ProfileShortformDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ProfileShortform"),_1276,_1417),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<ProfileShortformQuery, ProfileShortformQueryVariables>;
-export const multiCommentRepliesToCommentListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentRepliesToCommentListQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentRepliesToCommentListQueryQuery, multiCommentRepliesToCommentListQueryQueryVariables>;
-export const multiCommentShortformThreadListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentShortformThreadListQuery"),_1182,_1666),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentShortformThreadListQueryQuery, multiCommentShortformThreadListQueryQueryVariables>;
-export const multiCommentShortformTimeBlockQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentShortformTimeBlockQuery"),_1182,_o5(_7,[_o7(_8,_919,_1177,_o5(_7,[_1159,_844]))])),_154,_62,_180,_23,_310]) as unknown as DocumentNode<multiCommentShortformTimeBlockQueryQuery, multiCommentShortformTimeBlockQueryQueryVariables>;
-export const DisplaySpotlightQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"DisplaySpotlightQuery"),_o5(_7,[_o6(_8,_1084,_1029)])),_803,_62,_1026]) as unknown as DocumentNode<DisplaySpotlightQueryQuery, DisplaySpotlightQueryQueryVariables>;
-export const DisplaySpotlightByIdQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"DisplaySpotlightByIdQuery"),_1853,_o5(_7,[_o7(_8,_1028,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_1852)]))],_1806)])),_803,_62,_1026]) as unknown as DocumentNode<DisplaySpotlightByIdQueryQuery, DisplaySpotlightByIdQueryQueryVariables>;
-export const updateSpotlightSpotlightFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateSpotlightSpotlightForm"),_1854,_o5(_7,[_o7(_8,_1855,_1199,_1857)])),_803,_230,_275,_807]) as unknown as DocumentNode<updateSpotlightSpotlightFormMutation, updateSpotlightSpotlightFormMutationVariables>;
-export const createSpotlightSpotlightFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSpotlightSpotlightForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateSpotlightDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createSpotlight"),_1166,_1857)])),_803,_230,_275,_807]) as unknown as DocumentNode<createSpotlightSpotlightFormMutation, createSpotlightSpotlightFormMutationVariables>;
-export const multiSpotlightSpotlightHistoryQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSpotlightSpotlightHistoryQuery"),_1858,_1859),_803,_62,_1026]) as unknown as DocumentNode<multiSpotlightSpotlightHistoryQueryQuery, multiSpotlightSpotlightHistoryQueryQueryVariables>;
-export const updateSpotlightSpotlightItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateSpotlightSpotlightItem"),_1854,_o5(_7,[_o7(_8,_1855,_1199,_o5(_7,[_o6(_8,_270,_1029)]))])),_803,_62,_1026]) as unknown as DocumentNode<updateSpotlightSpotlightItemMutation, updateSpotlightSpotlightItemMutationVariables>;
-export const SpotlightItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SpotlightItem"),_1276,_o5(_7,[_o7(_8,_1028,_1056,_o5(_7,[_o6(_8,_1057,_1856)]))])),_803,_230,_275,_807]) as unknown as DocumentNode<SpotlightItemQuery, SpotlightItemQueryVariables>;
-export const SpotlightStartOrContinueReadingQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SpotlightStartOrContinueReadingQuery"),_1853,_o5(_7,[_o7(_8,_1028,[_o8(_599,_1049,_o14(_1050,[_o8(_1051,_1052,_o14(_1050,[_o8(_1051,_286,_1852)]))]))],_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_o6(_8,_o3(_3,"sequenceChapters"),_o5(_7,[_10,_1825]))]))]))])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SpotlightStartOrContinueReadingQueryQuery, SpotlightStartOrContinueReadingQueryQueryVariables>;
-export const multiSpotlightSpotlightsPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSpotlightSpotlightsPageQuery"),_1858,_1859),_803,_62,_1026]) as unknown as DocumentNode<multiSpotlightSpotlightsPageQueryQuery, multiSpotlightSpotlightsPageQueryQueryVariables>;
-export const publishAndDeDuplicateSpotlightDocument = _o1(_1,[_o11(_1036,_1037,_1860,_1853,_o5(_7,[_o7(_8,_1860,[_o8(_599,_1851,_1852)],_1029)])),_803,_62,_1026]) as unknown as DocumentNode<publishAndDeDuplicateSpotlightMutation, publishAndDeDuplicateSpotlightMutationVariables>;
-export const multiSubscriptionFollowUserSearchQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSubscriptionFollowUserSearchQuery"),_1513,_1516),_810]) as unknown as DocumentNode<multiSubscriptionFollowUserSearchQueryQuery, multiSubscriptionFollowUserSearchQueryQueryVariables>;
-export const UserFollowingCountDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserFollowingCount"),_1513,_o5(_7,[_o7(_8,_1514,_1177,_o5(_7,[_844]))]))]) as unknown as DocumentNode<UserFollowingCountQuery, UserFollowingCountQueryVariables>;
-export const SuggestedFeedSubscriptionUsersDocument = _o1(_1,[_o11(_1036,_470,_1861,_1330,_o5(_7,[_o7(_8,_1861,_1331,_1578)])),_62]) as unknown as DocumentNode<SuggestedFeedSubscriptionUsersQuery, SuggestedFeedSubscriptionUsersQueryVariables>;
-export const reviewCommentForAlignmentDocument = _o1(_1,[_o11(_1036,_1037,_1862,[_1092,_1864],_o5(_7,[_o7(_8,_1862,[_1162,_1865],_1260)])),_154,_62,_180,_23,_341]) as unknown as DocumentNode<reviewCommentForAlignmentMutation, reviewCommentForAlignmentMutationVariables>;
-export const multiCommentAFSuggestCommentsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentAFSuggestCommentsListQuery"),_1182,_1261),_154,_62,_180,_23,_341]) as unknown as DocumentNode<multiCommentAFSuggestCommentsListQueryQuery, multiCommentAFSuggestCommentsListQueryQueryVariables>;
-export const reviewPostForAlignmentDocument = _o1(_1,[_o11(_1036,_1037,_1866,[_1263,_1864],_o5(_7,[_o7(_8,_1866,[_901,_1865],_1270)])),_23,_135,_62,_144,_154,_180,_188,_194,_699]) as unknown as DocumentNode<reviewPostForAlignmentMutation, reviewPostForAlignmentMutationVariables>;
-export const multiPostAFSuggestPostsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostAFSuggestPostsListQuery"),_1180,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_1270),_844]))])),_23,_135,_62,_144,_154,_180,_188,_194,_699]) as unknown as DocumentNode<multiPostAFSuggestPostsListQueryQuery, multiPostAFSuggestPostsListQueryQueryVariables>;
-export const updateUserAFSuggestUsersItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserAFSuggestUsersItem"),_1249,_1867),_62,_388,_707,_726]) as unknown as DocumentNode<updateUserAFSuggestUsersItemMutation, updateUserAFSuggestUsersItemMutationVariables>;
-export const multiUserAFSuggestUsersListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserAFSuggestUsersListQuery"),_1176,_o5(_7,[_o7(_8,_293,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_998)])),_844]))])),_62,_999]) as unknown as DocumentNode<multiUserAFSuggestUsersListQueryQuery, multiUserAFSuggestUsersListQueryQueryVariables>;
-export const AllReactedCommentsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AllReactedComments"),_1330,_o5(_7,[_o7(_8,_o3(_3,"CommentsWithReacts"),_1331,_1332)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<AllReactedCommentsQuery, AllReactedCommentsQueryVariables>;
-export const multiLWEventEmailHistoryQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiLWEventEmailHistoryQuery"),_1310,_o5(_7,[_o7(_8,_1311,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_499)])),_844]))])),_500]) as unknown as DocumentNode<multiLWEventEmailHistoryQueryQuery, multiLWEventEmailHistoryQueryQueryVariables>;
-export const multiModerationTemplateGroupedTemplateListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModerationTemplateGroupedTemplateListQuery"),_1527,_1528),_230,_275,_506]) as unknown as DocumentNode<multiModerationTemplateGroupedTemplateListQueryQuery, multiModerationTemplateGroupedTemplateListQueryQueryVariables>;
-export const updateModerationTemplateGroupedTemplateListDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateModerationTemplateGroupedTemplateList"),_1601,_1603),_230,_275,_506]) as unknown as DocumentNode<updateModerationTemplateGroupedTemplateListMutation, updateModerationTemplateGroupedTemplateListMutationVariables>;
-export const RunLlmCheckForDocumentDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RunLlmCheckForDocument"),_1869,_o5(_7,[_o7(_8,_o3(_3,"runLlmCheckForDocument"),_1870,_410)])),_386]) as unknown as DocumentNode<RunLlmCheckForDocumentMutation, RunLlmCheckForDocumentMutationVariables>;
-export const multiClientIdModerationAltAccountsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiClientIdModerationAltAccountsQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"ClientIdSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_o3(_3,"clientIds"),_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_289)])),_844]))])),_62,_295]) as unknown as DocumentNode<multiClientIdModerationAltAccountsQueryQuery, multiClientIdModerationAltAccountsQueryQueryVariables>;
-export const multiUserModerationAltAccountsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserModerationAltAccountsQuery"),_1176,_o5(_7,[_o7(_8,_293,_1177,_o5(_7,[_o6(_8,_1074,_1871),_844]))])),_62,_388,_707,_726,_931]) as unknown as DocumentNode<multiUserModerationAltAccountsQueryQuery, multiUserModerationAltAccountsQueryQueryVariables>;
-export const ModerationAltAccountsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ModerationAltAccounts"),_1276,_o5(_7,[_o7(_8,_30,_1056,_o5(_7,[_o6(_8,_1057,_1871)]))])),_62,_388,_707,_726,_931]) as unknown as DocumentNode<ModerationAltAccountsQuery, ModerationAltAccountsQueryVariables>;
-export const ModeratorIPAddressInfoDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ModeratorIPAddressInfo"),[_o12(_1038,_1873,_1042)],_o5(_7,[_o7(_8,_o3(_3,"moderatorViewIPAddress"),[_o8(_599,_1872,_1873)],_o5(_7,[_o4(_8,_o3(_3,"ip")),_929]))]))]) as unknown as DocumentNode<ModeratorIPAddressInfoQuery, ModeratorIPAddressInfoQueryVariables>;
-export const updateUserModeratorActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserModeratorActions"),_1249,_1867),_62,_388,_707,_726]) as unknown as DocumentNode<updateUserModeratorActionsMutation, updateUserModeratorActionsMutationVariables>;
-export const createModeratorActionDocument = _o1(_1,[_o11(_1036,_1037,_1874,_1875,_1877),_62,_388]) as unknown as DocumentNode<createModeratorActionMutation, createModeratorActionMutationVariables>;
-export const multiConversationModeratorMessageCountQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiConversationModeratorMessageCountQuery"),_1594,_o5(_7,[_o7(_8,_1595,_1177,_o5(_7,[_o6(_8,_1074,_1506),_844]))])),_354]) as unknown as DocumentNode<multiConversationModeratorMessageCountQueryQuery, multiConversationModeratorMessageCountQueryQueryVariables>;
-export const multiUserAltAccountInfoQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserAltAccountInfoQuery"),_1176,_o5(_7,[_o7(_8,_293,_1177,_1879)])),_62,_388,_707,_726]) as unknown as DocumentNode<multiUserAltAccountInfoQueryQuery, multiUserAltAccountInfoQueryQueryVariables>;
-export const updateModeratorActionModeratorActionItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateModeratorActionModeratorActionItem"),_1880,_1882),_62,_388]) as unknown as DocumentNode<updateModeratorActionModeratorActionItemMutation, updateModeratorActionModeratorActionItemMutationVariables>;
-export const NewCommentModerationWarningDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"NewCommentModerationWarning"),_1276,_1301),_154,_62,_180]) as unknown as DocumentNode<NewCommentModerationWarningQuery, NewCommentModerationWarningQueryVariables>;
-export const createModeratorActionNewModeratorActionDialogDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createModeratorActionNewModeratorActionDialog"),_1875,_1877),_62,_388]) as unknown as DocumentNode<createModeratorActionNewModeratorActionDialogMutation, createModeratorActionNewModeratorActionDialogMutationVariables>;
-export const NewPostModerationWarningDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"NewPostModerationWarning"),_1276,_1301),_154,_62,_180]) as unknown as DocumentNode<NewPostModerationWarningQuery, NewPostModerationWarningQueryVariables>;
-export const createReportReportFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createReportReportForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateReportDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createReport"),_1166,_1884)])),_62,_154,_180,_23,_135,_144,_188,_194,_388,_707,_726,_736]) as unknown as DocumentNode<createReportReportFormMutation, createReportReportFormMutationVariables>;
-export const updatePostSunshineCuratedSuggestionsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostSunshineCuratedSuggestionsItem"),_1202,_o5(_7,[_o7(_8,_1203,_1199,_o5(_7,[_o6(_8,_270,_1885)]))])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_589,_593]) as unknown as DocumentNode<updatePostSunshineCuratedSuggestionsItemMutation, updatePostSunshineCuratedSuggestionsItemMutationVariables>;
-export const setPostSuggestedForCurationSunshineCuratedSuggestionsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"setPostSuggestedForCurationSunshineCuratedSuggestionsItem"),_1267,_o5(_7,[_o7(_8,_1444,_1269,_1885)])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_589,_593]) as unknown as DocumentNode<setPostSuggestedForCurationSunshineCuratedSuggestionsItemMutation, setPostSuggestedForCurationSunshineCuratedSuggestionsItemMutationVariables>;
-export const multiPostsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostsListQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostsListQueryQuery, multiPostsListQueryQueryVariables>;
-export const multiSunshineCurationPostsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSunshineCurationPostsListQuery"),_1180,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_1885),_844]))])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_589,_593]) as unknown as DocumentNode<multiSunshineCurationPostsListQueryQuery, multiSunshineCurationPostsListQueryQueryVariables>;
-export const updateCommentSunshineNewCommentsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentSunshineNewCommentsItem"),_1230,_1529),_154,_62,_180,_23,_213]) as unknown as DocumentNode<updateCommentSunshineNewCommentsItemMutation, updateCommentSunshineNewCommentsItemMutationVariables>;
-export const multiCommentSunshineNewCommentsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentSunshineNewCommentsListQuery"),_1886,_o5(_7,[_o7(_8,_919,_1112,_1332)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSunshineNewCommentsListQueryQuery, multiCommentSunshineNewCommentsListQueryQueryVariables>;
-export const updatePostSunshineNewPostsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostSunshineNewPostsItem"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostSunshineNewPostsItemMutation, updatePostSunshineNewPostsItemMutationVariables>;
-export const createModeratorActionSunshineNewPostsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createModeratorActionSunshineNewPostsItem"),_1875,_1887)]) as unknown as DocumentNode<createModeratorActionSunshineNewPostsItemMutation, createModeratorActionSunshineNewPostsItemMutationVariables>;
-export const multiPostSunshineNewPostsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostSunshineNewPostsListQuery"),_1180,_1523),_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421]) as unknown as DocumentNode<multiPostSunshineNewPostsListQueryQuery, multiPostSunshineNewPostsListQueryQueryVariables>;
-export const multiTagRelSunshineNewTagsItemQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagRelSunshineNewTagsItemQuery"),_1889,_1891),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011]) as unknown as DocumentNode<multiTagRelSunshineNewTagsItemQueryQuery, multiTagRelSunshineNewTagsItemQueryQueryVariables>;
-export const updateTagSunshineNewTagsItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagSunshineNewTagsItem"),_1317,_1893),_154,_62,_234,_230,_243,_756,_759,_876]) as unknown as DocumentNode<updateTagSunshineNewTagsItemMutation, updateTagSunshineNewTagsItemMutationVariables>;
-export const multiTagSunshineNewTagsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagSunshineNewTagsListQuery"),_1500,_1895),_154,_62,_234,_230,_243,_756,_759,_876]) as unknown as DocumentNode<multiTagSunshineNewTagsListQueryQuery, multiTagSunshineNewTagsListQueryQueryVariables>;
-export const multiCommentSunshineNewUsersInfoQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentSunshineNewUsersInfoQuery"),_1182,_1184),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSunshineNewUsersInfoQueryQuery, multiCommentSunshineNewUsersInfoQueryQueryVariables>;
-export const multiUserSunshineNewUsersListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserSunshineNewUsersListQuery"),_1549,_o5(_7,[_o7(_8,_293,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"allUsers"),_1078)])),_1105,_1896],_1879)])),_62,_388,_707,_726]) as unknown as DocumentNode<multiUserSunshineNewUsersListQueryQuery, multiUserSunshineNewUsersListQueryQueryVariables>;
-export const SunshineQueueUsersQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SunshineQueueUsersQuery"),_1549,_o5(_7,[_o15(_8,_293,_1897,_1331,_1879)])),_62,_388,_707,_726]) as unknown as DocumentNode<SunshineQueueUsersQueryQuery, SunshineQueueUsersQueryQueryVariables>;
-export const SunshineNewUsersProfileInfoDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SunshineNewUsersProfileInfo"),_1276,_o5(_7,[_o7(_8,_30,_1056,_1898)])),_62,_388,_707,_726]) as unknown as DocumentNode<SunshineNewUsersProfileInfoQuery, SunshineNewUsersProfileInfoQueryVariables>;
-export const multiReportSunshineReportedContentListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiReportSunshineReportedContentListQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"ReportSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_1899,_1177,_o5(_7,[_1900,_844]))])),_62,_154,_180,_23,_135,_144,_188,_194,_388,_707,_726,_736]) as unknown as DocumentNode<multiReportSunshineReportedContentListQueryQuery, multiReportSunshineReportedContentListQueryQueryVariables>;
-export const updatePostSunshineReportedItem1Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostSunshineReportedItem1"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostSunshineReportedItem1Mutation, updatePostSunshineReportedItem1MutationVariables>;
-export const updateCommentSunshineReportedItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentSunshineReportedItem"),_1230,_1529),_154,_62,_180,_23,_213]) as unknown as DocumentNode<updateCommentSunshineReportedItemMutation, updateCommentSunshineReportedItemMutationVariables>;
-export const updateReportSunshineReportedContentListDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateReportSunshineReportedContentList"),_1901,_o5(_7,[_o7(_8,_1902,_1199,_1884)])),_62,_154,_180,_23,_135,_144,_188,_194,_388,_707,_726,_736]) as unknown as DocumentNode<updateReportSunshineReportedContentListMutation, updateReportSunshineReportedContentListMutationVariables>;
-export const multiModerationTemplateSunshineSendMessageWithDefaultsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModerationTemplateSunshineSendMessageWithDefaultsQuery"),_1527,_1528),_230,_275,_506]) as unknown as DocumentNode<multiModerationTemplateSunshineSendMessageWithDefaultsQueryQuery, multiModerationTemplateSunshineSendMessageWithDefaultsQueryQueryVariables>;
-export const multiConversationSunshineUserMessagesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiConversationSunshineUserMessagesQuery"),_1594,_o5(_7,[_o7(_8,_1595,_1177,_o5(_7,[_o6(_8,_1074,_1592),_844]))])),_354,_62,_359,_363]) as unknown as DocumentNode<multiConversationSunshineUserMessagesQueryQuery, multiConversationSunshineUserMessagesQueryQueryVariables>;
-export const multiUserRateLimitUserRateLimitItemQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserRateLimitUserRateLimitItemQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"UserRateLimitSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_724,_1177,_o5(_7,[_o6(_8,_1074,_725),_844]))])),_62,_707]) as unknown as DocumentNode<multiUserRateLimitUserRateLimitItemQueryQuery, multiUserRateLimitUserRateLimitItemQueryQueryVariables>;
-export const updateUserRateLimitUserRateLimitItem1Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserRateLimitUserRateLimitItem1"),_1903,_o5(_7,[_o7(_8,_1904,_1199,_1905)])),_898]) as unknown as DocumentNode<updateUserRateLimitUserRateLimitItem1Mutation, updateUserRateLimitUserRateLimitItem1MutationVariables>;
-export const updateUserRateLimitUserRateLimitItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserRateLimitUserRateLimitItem"),_1903,_o5(_7,[_o7(_8,_1904,_1199,_1906)])),_62,_707]) as unknown as DocumentNode<updateUserRateLimitUserRateLimitItemMutation, updateUserRateLimitUserRateLimitItemMutationVariables>;
-export const createUserRateLimitUserRateLimitItem1Document = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createUserRateLimitUserRateLimitItem1"),_1907,_o5(_7,[_o7(_8,_1908,_1166,_1905)])),_898]) as unknown as DocumentNode<createUserRateLimitUserRateLimitItem1Mutation, createUserRateLimitUserRateLimitItem1MutationVariables>;
-export const createUserRateLimitUserRateLimitItemDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createUserRateLimitUserRateLimitItem"),_1907,_o5(_7,[_o7(_8,_1908,_1166,_1906)])),_62,_707]) as unknown as DocumentNode<createUserRateLimitUserRateLimitItemMutation, createUserRateLimitUserRateLimitItemMutationVariables>;
-export const CurationPostViewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CurationPostViewQuery"),_1429,_o5(_7,[_o7(_8,_591,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"curationNoticesPostView"),_o14(_1050,[_1493]))]))],_o5(_7,[_1209]))])),_62,_154,_180,_23,_230,_275,_589]) as unknown as DocumentNode<CurationPostViewQueryQuery, CurationPostViewQueryQueryVariables>;
-export const ModerationInboxQueueQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"ModerationInboxQueueQuery"),[_o12(_1038,_1909,_1167),_o12(_1038,_1910,_1167),_o12(_1038,_1911,_1167)],_o5(_7,[_o4(_8,_o3(_3,"supermodQueueSnapshotTime")),_o15(_8,_293,_1897,[_o8(_599,_841,_1909)],_o5(_7,[_1878])),_o15(_8,_o3(_3,"reviewQueueUsers"),_1897,[_o8(_599,_841,_1910)],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_721]))])),_o7(_8,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"sunshineNewPosts"),_1078)])),_1912,_1896],_1522),_o15(_8,_o3(_3,"classifiedPosts"),_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"sunshineAutoClassifiedPosts"),_1078)])),_1912,_1896],_1522)])),_62,_388,_707,_23,_135,_144,_154,_180,_188,_386,_230,_391,_401,_407,_726,_421]) as unknown as DocumentNode<ModerationInboxQueueQueryQuery, ModerationInboxQueueQueryQueryVariables>;
-export const ModerationInboxCurationQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"ModerationInboxCurationQuery"),_o5(_7,[_o7(_8,_o3(_3,"CurationCandidatePosts"),[_1720],_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_594)]))])),_o6(_8,_o3(_3,"LastCuratedDate"),_o5(_7,[_o4(_8,_o3(_3,"lastCuratedDate"))]))])),_595]) as unknown as DocumentNode<ModerationInboxCurationQueryQuery, ModerationInboxCurationQueryQueryVariables>;
-export const ModerationInboxTeamInboxQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"ModerationInboxTeamInboxQuery"),_o5(_7,[_o15(_8,_o3(_3,"teamInboxConversations"),_1595,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"teamInboxAwaitingReply"),_1078)])),_1720],_o5(_7,[_o6(_8,_1074,_432)])),_o15(_8,_1913,_o3(_3,"rejectionAppeals"),[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1913,_1078)])),_1720],_o5(_7,[_o6(_8,_1074,_435)]))])),_354,_62,_359,_363,_373,_23,_135,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421,_213,_423,_368,_433]) as unknown as DocumentNode<ModerationInboxTeamInboxQueryQuery, ModerationInboxTeamInboxQueryQueryVariables>;
-export const ModerationInboxReportsAndTagsQueryDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"ModerationInboxReportsAndTagsQuery"),_o5(_7,[_o7(_8,_1899,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"sunshineSidebarReports"),_1078)])),_1720],_o5(_7,[_1900])),_o15(_8,_1914,_187,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1914,_1078)])),_1720],_o5(_7,[_1894]))])),_62,_154,_180,_23,_135,_144,_188,_194,_388,_707,_726,_234,_230,_243,_756,_759,_736,_876]) as unknown as DocumentNode<ModerationInboxReportsAndTagsQueryQuery, ModerationInboxReportsAndTagsQueryQueryVariables>;
-export const teamInboxDoneModerationInboxQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"teamInboxDoneModerationInboxQuery"),_1330,_o5(_7,[_o7(_8,_1595,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"teamInboxDone"),_1078)])),_1105,_1896],_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_434)])),_844]))])),_354,_62,_359,_363,_368,_373,_23,_135,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421,_213,_423,_433,_436]) as unknown as DocumentNode<teamInboxDoneModerationInboxQueryQuery, teamInboxDoneModerationInboxQueryQueryVariables>;
-export const singleUserSupermodQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"singleUserSupermodQuery"),_1276,_o5(_7,[_o7(_8,_30,_1307,_1898)])),_62,_388,_707,_726]) as unknown as DocumentNode<singleUserSupermodQueryQuery, singleUserSupermodQueryQueryVariables>;
-export const multiTagRelModerationTagViewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagRelModerationTagViewQuery"),[_1888,_1102],_o5(_7,[_o7(_8,_419,_1112,_o5(_7,[_1890]))])),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011]) as unknown as DocumentNode<multiTagRelModerationTagViewQueryQuery, multiTagRelModerationTagViewQueryQueryVariables>;
-export const addOrUpvoteTagModeratorCoreTagsChecklistDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"addOrUpvoteTagModeratorCoreTagsChecklist"),_1915,_1918),_391,_154,_401,_407]) as unknown as DocumentNode<addOrUpvoteTagModeratorCoreTagsChecklistMutation, addOrUpvoteTagModeratorCoreTagsChecklistMutationVariables>;
-export const performVoteTagRelModeratorCoreTagsChecklistDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"performVoteTagRelModeratorCoreTagsChecklist"),_1921,_o5(_7,[_o7(_8,_1922,_1923,_o5(_7,[_1924]))])),_597]) as unknown as DocumentNode<performVoteTagRelModeratorCoreTagsChecklistMutation, performVoteTagRelModeratorCoreTagsChecklistMutationVariables>;
-export const multiModerationTemplateRestrictAndNotifyModalQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiModerationTemplateRestrictAndNotifyModalQuery"),_1527,_1528),_230,_275,_506]) as unknown as DocumentNode<multiModerationTemplateRestrictAndNotifyModalQueryQuery, multiModerationTemplateRestrictAndNotifyModalQueryQueryVariables>;
-export const rejectContentAndRemoveFromQueueRestrictAndNotifyDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"rejectContentAndRemoveFromQueueRestrictAndNotify"),[_1128,_1046,_1868,_1926,_o12(_1038,_1928,_1041)],_o5(_7,[_o10(_8,_1929,[_1170,_1145,_1144,_1930,_o8(_599,_1927,_1928)])]))]) as unknown as DocumentNode<rejectContentAndRemoveFromQueueRestrictAndNotifyMutation, rejectContentAndRemoveFromQueueRestrictAndNotifyMutationVariables>;
-export const updateModeratorActionSupermodDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateModeratorActionSupermod"),_1880,_1882),_62,_388]) as unknown as DocumentNode<updateModeratorActionSupermodMutation, updateModeratorActionSupermodMutationVariables>;
-export const TeamInboxRejectedContentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TeamInboxRejectedContent"),_1510,_o5(_7,[_o7(_8,_430,_1695,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_o6(_8,_o3(_3,"rejectedPosts"),_428),_o6(_8,_o3(_3,"rejectedComments"),_429)]))]))])),_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_213,_421,_423]) as unknown as DocumentNode<TeamInboxRejectedContentQuery, TeamInboxRejectedContentQueryVariables>;
-export const updateRejectionAppealTeamInboxThreadViewDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateRejectionAppealTeamInboxThreadView"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateRejectionAppealDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateRejectionAppeal"),_1199,_o5(_7,[_o6(_8,_270,_435)]))])),_373,_23,_135,_62,_144,_154,_180,_188,_386,_230,_388,_391,_401,_407,_421,_213,_423,_354,_359,_363,_368,_433]) as unknown as DocumentNode<updateRejectionAppealTeamInboxThreadViewMutation, updateRejectionAppealTeamInboxThreadViewMutationVariables>;
-export const updateConversationTeamInboxThreadViewDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateConversationTeamInboxThreadView"),_1590,_o5(_7,[_o7(_8,_1591,_1199,_o5(_7,[_o6(_8,_270,_432)]))])),_354,_62,_359,_363,_368]) as unknown as DocumentNode<updateConversationTeamInboxThreadViewMutation, updateConversationTeamInboxThreadViewMutationVariables>;
-export const SupermodQueueChangesQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SupermodQueueChangesQuery"),[_o12(_1038,_1931,_1156),_o12(_1038,_1232,_1156),_o12(_1038,_1933,_1934)],_o5(_7,[_o7(_8,_o3(_3,"supermodQueueChanges"),[_o8(_599,_928,_1931),_1480,_o8(_599,_1932,_1933)],_o5(_7,[_287,_o4(_8,_o3(_3,"moderatorName")),_o4(_8,_o3(_3,"lastChangedAt"))]))]))]) as unknown as DocumentNode<SupermodQueueChangesQueryQuery, SupermodQueueChangesQueryQueryVariables>;
-export const updateUserModerationKeyboardDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserModerationKeyboard"),_1249,_1867),_62,_388,_707,_726]) as unknown as DocumentNode<updateUserModerationKeyboardMutation, updateUserModerationKeyboardMutationVariables>;
-export const rejectContentAndRemoveFromQueueModerationKeyboardDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"rejectContentAndRemoveFromQueueModerationKeyboard"),[_1128,_1046,_1868,_1926],_o5(_7,[_o10(_8,_1929,[_1170,_1145,_1144,_1930])]))]) as unknown as DocumentNode<rejectContentAndRemoveFromQueueModerationKeyboardMutation, rejectContentAndRemoveFromQueueModerationKeyboardMutationVariables>;
-export const approveCurrentContentOnlyModerationKeyboardDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"approveCurrentContentOnlyModerationKeyboard"),_1681,_o5(_7,[_o10(_8,_o3(_3,"approveUserCurrentContentOnly"),_1935)]))]) as unknown as DocumentNode<approveCurrentContentOnlyModerationKeyboardMutation, approveCurrentContentOnlyModerationKeyboardMutationVariables>;
-export const updatePostPostReviewActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostPostReviewActions"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostPostReviewActionsMutation, updatePostPostReviewActionsMutationVariables>;
-export const createModeratorActionPostReviewActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createModeratorActionPostReviewActions"),_1875,_1887)]) as unknown as DocumentNode<createModeratorActionPostReviewActionsMutation, createModeratorActionPostReviewActionsMutationVariables>;
-export const updateReportReportActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateReportReportActions"),_1901,_o5(_7,[_o7(_8,_1902,_1199,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_732,_733,_735]))]))]))]) as unknown as DocumentNode<updateReportReportActionsMutation, updateReportReportActionsMutationVariables>;
-export const updateCommentReportActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateCommentReportActions"),_1230,_1302),_154,_62,_180]) as unknown as DocumentNode<updateCommentReportActionsMutation, updateCommentReportActionsMutationVariables>;
-export const updatePostReportActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updatePostReportActions"),_1202,_1204),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostReportActionsMutation, updatePostReportActionsMutationVariables>;
-export const RerunLlmCheckHookDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"RerunLlmCheckHook"),_1869,_o5(_7,[_o7(_8,_o3(_3,"rerunLlmCheck"),_1870,_410)])),_386]) as unknown as DocumentNode<RerunLlmCheckHookMutation, RerunLlmCheckHookMutationVariables>;
-export const updateTagTagReviewActionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagTagReviewActions"),_1317,_1893),_154,_62,_234,_230,_243,_756,_759,_876]) as unknown as DocumentNode<updateTagTagReviewActionsMutation, updateTagTagReviewActionsMutationVariables>;
-export const updateUserContentPermissionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserContentPermissions"),_1249,_1867),_62,_388,_707,_726]) as unknown as DocumentNode<updateUserContentPermissionsMutation, updateUserContentPermissionsMutationVariables>;
-export const createModeratorActionContentPermissionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createModeratorActionContentPermissions"),_1875,_o5(_7,[_o7(_8,_1874,_1166,_1936)]))]) as unknown as DocumentNode<createModeratorActionContentPermissionsMutation, createModeratorActionContentPermissionsMutationVariables>;
-export const updateModeratorActionContentPermissionsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateModeratorActionContentPermissions"),_1880,_o5(_7,[_o7(_8,_1881,_1199,_1936)]))]) as unknown as DocumentNode<updateModeratorActionContentPermissionsMutation, updateModeratorActionContentPermissionsMutationVariables>;
-export const addModeratorNoteDocument = _o1(_1,[_o11(_1036,_1037,_1937,[_1128,_o12(_1038,_1939,_1042)],_o5(_7,[_o7(_8,_1937,[_1170,_o8(_599,_1938,_1939)],_731)])),_62,_388,_707,_726]) as unknown as DocumentNode<addModeratorNoteMutation, addModeratorNoteMutationVariables>;
-export const addPostsToTagDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"addPostsToTag"),_1915,_o5(_7,[_o7(_8,_1916,_1917,_o5(_7,[_o4(_25,_821)]))])),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_597,_822]) as unknown as DocumentNode<addPostsToTagMutation, addPostsToTagMutationVariables>;
-export const AllPostsPageTagRevisionItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AllPostsPageTagRevisionItem"),_1276,_o5(_7,[_o7(_8,_1453,_1056,_o5(_7,[_o6(_8,_1057,_1379)]))])),_613,_62,_751]) as unknown as DocumentNode<AllPostsPageTagRevisionItemQuery, AllPostsPageTagRevisionItemQueryVariables>;
-export const multiTagAllTagsAlphabeticalQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagAllTagsAlphabeticalQuery"),_1500,_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_1940,_844]))])),_154,_401]) as unknown as DocumentNode<multiTagAllTagsAlphabeticalQueryQuery, multiTagAllTagsAlphabeticalQueryQueryVariables>;
-export const AllWikiTagsPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AllWikiTagsPageQuery"),[_o12(_1038,_1942,_1156)],_o5(_7,[_o7(_8,_187,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"tagsBySlugs"),_o14(_1050,[_o8(_1051,_1941,_1942)]))]))],_o5(_7,[_o6(_8,_1074,_1943)]))])),_881]) as unknown as DocumentNode<AllWikiTagsPageQueryQuery, AllWikiTagsPageQueryQueryVariables>;
-export const multiTagArbitalExplorePageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagArbitalExplorePageQuery"),[_1499,_1102,_1175,_1461],_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_877)])),_844]))])),_154,_62,_234,_230,_243,_756,_759,_878]) as unknown as DocumentNode<multiTagArbitalExplorePageQueryQuery, multiTagArbitalExplorePageQueryQueryVariables>;
-export const multiTagCoreTagsSectionQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagCoreTagsSectionQuery"),_1500,_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_758])),_844]))])),_154,_62,_234,_230,_243,_756]) as unknown as DocumentNode<multiTagCoreTagsSectionQueryQuery, multiTagCoreTagsSectionQueryQueryVariables>;
-export const FilterModeDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"FilterMode"),_1276,_1945),_154,_401]) as unknown as DocumentNode<FilterModeQuery, FilterModeQueryVariables>;
-export const multiTagRelFooterTagListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagRelFooterTagListQuery"),_1889,_o5(_7,[_o7(_8,_419,_1177,_o5(_7,[_o6(_8,_1074,_420),_844]))])),_391,_154,_401,_407]) as unknown as DocumentNode<multiTagRelFooterTagListQueryQuery, multiTagRelFooterTagListQueryQueryVariables>;
-export const addOrUpvoteTagDocument = _o1(_1,[_o11(_1036,_1037,_1916,_1915,_1918),_391,_154,_401,_407]) as unknown as DocumentNode<addOrUpvoteTagMutation, addOrUpvoteTagMutationVariables>;
-export const multiTagLWTagPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagLWTagPageQuery"),_1500,_1946),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<multiTagLWTagPageQueryQuery, multiTagLWTagPageQueryQueryVariables>;
-export const LWTagPageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LWTagPage"),_1276,_1947),_154,_62,_234,_230,_243,_756,_275,_874]) as unknown as DocumentNode<LWTagPageQuery, LWTagPageQueryVariables>;
-export const updateTagNewTagPageDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagNewTagPage"),_1317,_o5(_7,[_o7(_8,_1318,_1199,_o5(_7,[_o6(_8,_270,_1325)]))])),_154,_62,_234,_230,_243,_756,_275,_874]) as unknown as DocumentNode<updateTagNewTagPageMutation, updateTagNewTagPageMutationVariables>;
-export const multiTagNewTagsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagNewTagsListQuery"),_1500,_1895),_154,_62,_234,_230,_243,_756,_759,_876]) as unknown as DocumentNode<multiTagNewTagsListQueryQuery, multiTagNewTagsListQueryQueryVariables>;
-export const getRandomTagDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"getRandomTag"),_o5(_7,[_o6(_8,_o3(_3,"RandomTag"),_o5(_7,[_12]))]))]) as unknown as DocumentNode<getRandomTagQuery, getRandomTagQueryVariables>;
-export const multiMultiDocumentRedlinkTagPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiMultiDocumentRedlinkTagPageQuery"),_1530,_o5(_7,[_o7(_8,_1531,_1177,_o5(_7,[_o6(_8,_1074,_517),_844]))])),_514]) as unknown as DocumentNode<multiMultiDocumentRedlinkTagPageQueryQuery, multiMultiDocumentRedlinkTagPageQueryQueryVariables>;
-export const multiTagRedlinkTagPageQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagRedlinkTagPageQuery"),_1500,_1502),_154]) as unknown as DocumentNode<multiTagRedlinkTagPageQueryQuery, multiTagRedlinkTagPageQueryQueryVariables>;
-export const multiSubscriptionSubscribeButtonQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSubscriptionSubscribeButtonQuery"),_1513,_1516),_810]) as unknown as DocumentNode<multiSubscriptionSubscribeButtonQueryQuery, multiSubscriptionSubscribeButtonQueryQueryVariables>;
-export const createSubscriptionSubscribeButtonDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createSubscriptionSubscribeButton"),_1517,_1518),_810]) as unknown as DocumentNode<createSubscriptionSubscribeButtonMutation, createSubscriptionSubscribeButtonMutationVariables>;
-export const multiMultiDocumentSummariesEditFormQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiMultiDocumentSummariesEditFormQuery"),_1530,_o5(_7,[_o7(_8,_1531,_1177,_o5(_7,[_o6(_8,_1074,_766),_844]))])),_514,_230,_275,_762]) as unknown as DocumentNode<multiMultiDocumentSummariesEditFormQueryQuery, multiMultiDocumentSummariesEditFormQueryQueryVariables>;
-export const reorderSummariesDocument = _o1(_1,[_o11(_1036,_1037,_1948,[_o12(_1038,_1949,_1042),_o12(_1038,_1951,_1042),_o12(_1038,_1953,_1156)],_o5(_7,[_o10(_8,_1948,[_o8(_599,_509,_1949),_o8(_599,_1950,_1951),_o8(_599,_1952,_1953)])]))]) as unknown as DocumentNode<reorderSummariesMutation, reorderSummariesMutationVariables>;
-export const updateMultiDocumentSummaryFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateMultiDocumentSummaryForm"),_1954,_o5(_7,[_o7(_8,_1955,_1199,_1956)])),_514,_230,_275,_762]) as unknown as DocumentNode<updateMultiDocumentSummaryFormMutation, updateMultiDocumentSummaryFormMutationVariables>;
-export const createMultiDocumentSummaryFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createMultiDocumentSummaryForm"),_1957,_o5(_7,[_o7(_8,_1958,_1166,_1956)])),_514,_230,_275,_762]) as unknown as DocumentNode<createMultiDocumentSummaryFormMutation, createMultiDocumentSummaryFormMutationVariables>;
-export const multiRevisionTagCompareRevisionsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionTagCompareRevisionsQuery"),_1188,_1647),_613,_62,_751]) as unknown as DocumentNode<multiRevisionTagCompareRevisionsQueryQuery, multiRevisionTagCompareRevisionsQueryQueryVariables>;
-export const TagContributorsListDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagContributorsList"),_1276,_o5(_7,[_o7(_8,_161,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_871)]))]))])),_62,_872]) as unknown as DocumentNode<TagContributorsListQuery, TagContributorsListQueryVariables>;
-export const multiCommentTagDiscussionQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentTagDiscussionQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionQueryQuery, multiCommentTagDiscussionQueryQueryVariables>;
-export const multiCommentTagDiscussionButtonQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentTagDiscussionButtonQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionButtonQueryQuery, multiCommentTagDiscussionButtonQueryQueryVariables>;
-export const multiCommentTagDiscussionSectionQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentTagDiscussionSectionQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionSectionQueryQuery, multiCommentTagDiscussionSectionQueryQueryVariables>;
-export const multiRevisionTagEditsByUserQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiRevisionTagEditsByUserQuery"),_1188,_1191),_613,_62,_751,_154,_234,_230,_243,_756,_759,_514,_275,_762,_767,_770,_774,_778,_783]) as unknown as DocumentNode<multiRevisionTagEditsByUserQueryQuery, multiRevisionTagEditsByUserQueryQueryVariables>;
-export const getTagUpdatesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getTagUpdates"),[_o12(_1038,_1768,_1934),_o12(_1038,_1960,_1934)],_o5(_7,[_o7(_8,_o3(_3,"TagUpdatesInTimeBlock"),[_1769,_o8(_599,_1959,_1960)],_o5(_7,[_780,_o4(_8,_o3(_3,"revisionIds")),_58,_o4(_8,_1152),_o4(_8,_o3(_3,"lastRevisedAt")),_100,_o4(_8,_o3(_3,"added")),_o4(_8,_o3(_3,"removed")),_294,_o6(_8,_o3(_3,"documentDeletions"),_o5(_7,[_20,_287,_o4(_8,_o3(_3,"netChange")),_269,_o6(_8,_o3(_3,"docFields"),_o5(_7,[_10,_12,_511,_512])),_48]))]))])),_154,_62,_234,_230,_243,_756,_759,_514,_275,_762,_767]) as unknown as DocumentNode<getTagUpdatesQuery, getTagUpdatesQueryVariables>;
-export const updateTagFlagTagFlagEditAndNewFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagFlagTagFlagEditAndNewForm"),[_1197,_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateTagFlagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateTagFlag"),_1199,_1961)])),_815]) as unknown as DocumentNode<updateTagFlagTagFlagEditAndNewFormMutation, updateTagFlagTagFlagEditAndNewFormMutationVariables>;
-export const createTagFlagTagFlagEditAndNewFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createTagFlagTagFlagEditAndNewForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateTagFlagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createTagFlag"),_1166,_1961)])),_815]) as unknown as DocumentNode<createTagFlagTagFlagEditAndNewFormMutation, createTagFlagTagFlagEditAndNewFormMutationVariables>;
-export const multiTagTagFlagItemQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagTagFlagItemQuery"),_1500,_1946),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<multiTagTagFlagItemQueryQuery, multiTagTagFlagItemQueryQueryVariables>;
-export const TagFlagItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagFlagItem"),_1276,_o5(_7,[_o7(_8,_1962,_1056,_o5(_7,[_o6(_8,_1057,_831)]))])),_815]) as unknown as DocumentNode<TagFlagItemQuery, TagFlagItemQueryVariables>;
-export const updateTagTagFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateTagTagForm"),_1317,_1321),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<updateTagTagFormMutation, updateTagTagFormMutationVariables>;
-export const createTagTagFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createTagTagForm"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateTagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createTag"),_1166,_1320)])),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<createTagTagFormMutation, createTagTagFormMutationVariables>;
-export const multiChapterTagIntroSequenceQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiChapterTagIntroSequenceQuery"),_1845,_1846),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterTagIntroSequenceQueryQuery, multiChapterTagIntroSequenceQueryQueryVariables>;
-export const TagMergePageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagMergePage"),_1276,_o5(_7,[_o7(_8,_161,_1056,_o5(_7,[_1315]))])),_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<TagMergePageQuery, TagMergePageQueryVariables>;
-export const mergeTagsDocument = _o1(_1,[_o11(_1036,_1037,_1963,[_o12(_1038,_1965,_1042),_o12(_1038,_1967,_1042),_o12(_1038,_1969,_1068),_o12(_1038,_1971,_1068)],_o5(_7,[_o10(_8,_1963,[_o8(_599,_1964,_1965),_o8(_599,_1966,_1967),_o8(_599,_1968,_1969),_o8(_599,_1970,_1971)])]))]) as unknown as DocumentNode<mergeTagsMutation, mergeTagsMutationVariables>;
-export const promoteLensToMainDocument = _o1(_1,[_o11(_1036,_1037,_1972,[_o12(_1038,_1974,_1042)],_o5(_7,[_o10(_8,_1972,[_o8(_599,_1973,_1974)])]))]) as unknown as DocumentNode<promoteLensToMainMutation, promoteLensToMainMutationVariables>;
-export const multiPostTagPreviewQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostTagPreviewQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostTagPreviewQueryQuery, multiPostTagPreviewQueryQueryVariables>;
-export const TagSearchHitDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagSearchHit"),_1276,_1945),_154,_401]) as unknown as DocumentNode<TagSearchHitQuery, TagSearchHitQueryVariables>;
-export const multiVoteTagVoteActivityQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiVoteTagVoteActivityQuery"),_1289,_o5(_7,[_o7(_8,_1290,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_1012)])),_844]))])),_597,_1009,_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011,_1014]) as unknown as DocumentNode<multiVoteTagVoteActivityQueryQuery, multiVoteTagVoteActivityQueryQueryVariables>;
-export const multiTagFlagTaggingDashboardQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagFlagTaggingDashboardQuery"),[_o12(_1038,_1107,_o4(_5,_o3(_3,"TagFlagSelector"))),_1102,_1175],_o5(_7,[_o7(_8,_830,_1177,_o5(_7,[_o6(_8,_1074,_831),_844]))])),_815]) as unknown as DocumentNode<multiTagFlagTaggingDashboardQueryQuery, multiTagFlagTaggingDashboardQueryQueryVariables>;
-export const multiTagTaggingDashboardQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagTaggingDashboardQuery"),_1500,_1946),_154,_62,_234,_230,_243,_756,_759,_815,_833]) as unknown as DocumentNode<multiTagTaggingDashboardQueryQuery, multiTagTaggingDashboardQueryQueryVariables>;
-export const TaggingDashboardDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TaggingDashboard"),_1276,_o5(_7,[_o7(_8,_1962,_1056,_o5(_7,[_o6(_8,_1057,_o5(_7,[_o4(_25,_816)]))]))])),_815,_230,_275,_818]) as unknown as DocumentNode<TaggingDashboardQuery, TaggingDashboardQueryVariables>;
-export const multiTagRelTagsDetailsItemQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagRelTagsDetailsItemQuery"),_1889,_1891),_391,_154,_401,_23,_135,_62,_144,_180,_188,_194,_1011]) as unknown as DocumentNode<multiTagRelTagsDetailsItemQueryQuery, multiTagRelTagsDetailsItemQueryQueryVariables>;
-export const TagsDetailsItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagsDetailsItem"),_1276,_1947),_154,_62,_234,_230,_243,_756,_275,_874]) as unknown as DocumentNode<TagsDetailsItemQuery, TagsDetailsItemQueryVariables>;
-export const GetTagsByCoreTagIdDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"GetTagsByCoreTagId"),[_o12(_1038,_1975,_1041),_1102,_o12(_1038,_1977,_1476)],_o5(_7,[_o7(_8,_o3(_3,"TagsByCoreTagId"),[_o8(_599,_880,_1975),_1105,_o8(_599,_1976,_1977)],_o5(_7,[_o6(_8,_187,_1943),_844]))])),_881]) as unknown as DocumentNode<GetTagsByCoreTagIdQuery, GetTagsByCoreTagIdQueryVariables>;
-export const updateMultiDocumentLensFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateMultiDocumentLensForm"),_1954,_o5(_7,[_o7(_8,_1955,_1199,_1978)])),_514,_230,_275,_762,_770,_774]) as unknown as DocumentNode<updateMultiDocumentLensFormMutation, updateMultiDocumentLensFormMutationVariables>;
-export const createMultiDocumentLensFormDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createMultiDocumentLensForm"),_1957,_o5(_7,[_o7(_8,_1958,_1166,_1978)])),_514,_230,_275,_762,_770,_774]) as unknown as DocumentNode<createMultiDocumentLensFormMutation, createMultiDocumentLensFormMutationVariables>;
-export const tagBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagFragmentBySlug"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_1980]))])),_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<tagBySlugQuery, tagBySlugQueryVariables>;
-export const tagBasicInfoBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagBasicInfoBySlug"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_1501]))])),_154]) as unknown as DocumentNode<tagBasicInfoBySlugQuery, tagBasicInfoBySlugQueryVariables>;
-export const allTagsPageBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"allTagsPageFragmentBySlug"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_859)]))]))])),_154,_62,_234,_230,_243,_756,_759,_815,_833,_860]) as unknown as DocumentNode<allTagsPageBySlugQuery, allTagsPageBySlugQueryVariables>;
-export const tagPageBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagPageFragmentBySlug"),_1981,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_1462)]))])),_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_849]) as unknown as DocumentNode<tagPageBySlugQuery, tagPageBySlugQueryVariables>;
-export const tagPageWithRevisionBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagPageWithRevisionFragmentBySlug"),_1982,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_o5(_7,[_869]))]))])),_154,_62,_234,_230,_243,_756,_862,_815,_864,_23,_135,_144,_180,_188,_194,_199,_203,_867]) as unknown as DocumentNode<tagPageWithRevisionBySlugQuery, tagPageWithRevisionBySlugQueryVariables>;
-export const tagEditBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagEditFragmentBySlug"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_1325)]))])),_154,_62,_234,_230,_243,_756,_275,_874]) as unknown as DocumentNode<tagEditBySlugQuery, tagEditBySlugQueryVariables>;
-export const tagHistoryBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagHistoryFragmentBySlug"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_777)]))])),_154,_62,_234,_230,_243,_756,_759,_514,_275,_762,_767]) as unknown as DocumentNode<tagHistoryBySlugQuery, tagHistoryBySlugQueryVariables>;
-export const tagPageWithArbitalContentBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagPageWithArbitalContentFragmentBySlug"),_1981,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_855)]))]))])),_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_849,_514,_275,_762,_770,_774,_851,_854,_858]) as unknown as DocumentNode<tagPageWithArbitalContentBySlugQuery, tagPageWithArbitalContentBySlugQueryVariables>;
-export const tagPageRevisionWithArbitalContentBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagPageRevisionWithArbitalContentFragmentBySlug"),_1982,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_868)]))]))])),_154,_62,_234,_230,_243,_756,_862,_815,_864,_23,_135,_144,_180,_188,_194,_199,_203,_867,_514,_275,_762,_770,_774,_851,_854,_870]) as unknown as DocumentNode<tagPageRevisionWithArbitalContentBySlugQuery, tagPageRevisionWithArbitalContentBySlugQueryVariables>;
-export const tagPageWithArbitalContentAndLensRevisionBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"tagPageWithArbitalContentAndLensRevisionFragmentBySlug"),[_1499,_1102,_1322,_1461,_o12(_1038,_888,_1041)],_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_886)]))]))])),_154,_62,_234,_230,_243,_756,_759,_815,_833,_23,_135,_144,_180,_188,_194,_199,_203,_849,_770,_514,_275,_883,_885,_889]) as unknown as DocumentNode<tagPageWithArbitalContentAndLensRevisionBySlugQuery, tagPageWithArbitalContentAndLensRevisionBySlugQueryVariables>;
-export const multiTagCoreTagsChecklistQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiTagCoreTagsChecklistQuery"),_1500,_o5(_7,[_o7(_8,_187,_1177,_o5(_7,[_1980,_844]))])),_154,_62,_234,_230,_243,_756,_759]) as unknown as DocumentNode<multiTagCoreTagsChecklistQueryQuery, multiTagCoreTagsChecklistQueryQueryVariables>;
-export const getTagOrLensPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getTagOrLensPreview"),_1983,_o5(_7,[_o7(_8,_1984,_1985,_o5(_7,[_405,_1986,_773]))])),_154,_514,_230,_275,_401,_762]) as unknown as DocumentNode<getTagOrLensPreviewQuery, getTagOrLensPreviewQueryVariables>;
-export const getTagOrLensSectionPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getTagOrLensSectionPreview"),_1983,_o5(_7,[_o7(_8,_1984,_1985,_o5(_7,[_o6(_8,_161,_1987),_1986,_773]))])),_154,_514,_230,_275,_827,_762]) as unknown as DocumentNode<getTagOrLensSectionPreviewQuery, getTagOrLensSectionPreviewQueryVariables>;
-export const getTagPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getTagPreview"),_1979,_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_1940]))])),_154,_401]) as unknown as DocumentNode<getTagPreviewQuery, getTagPreviewQueryVariables>;
-export const getTagSectionPreviewDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getTagSectionPreview"),[_1499,_1102,_1357],_o5(_7,[_o7(_8,_187,_1112,_o5(_7,[_o6(_8,_1074,_1987)]))])),_154,_827]) as unknown as DocumentNode<getTagSectionPreviewQuery, getTagSectionPreviewQueryVariables>;
-export const SequencesPageTitleDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequencesPageTitle"),_1276,_o5(_7,[_o7(_8,_623,_1584,_1988)])),_234]) as unknown as DocumentNode<SequencesPageTitleQuery, SequencesPageTitleQueryVariables>;
-export const multiUserUserPageTitleQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserUserPageTitleQuery"),_1176,_1275),_62]) as unknown as DocumentNode<multiUserUserPageTitleQueryQuery, multiUserUserPageTitleQueryQueryVariables>;
-export const SingleCommentForFeedbackDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SingleCommentForFeedback"),_1047,_o5(_7,[_o7(_8,_215,_1989,_o5(_7,[_o6(_8,_1057,_226)]))])),_154,_62,_180,_23,_135,_144,_188,_194,_199,_203,_222]) as unknown as DocumentNode<SingleCommentForFeedbackQuery, SingleCommentForFeedbackQueryVariables>;
-export const multiCommentUltraFeedPostDialogQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentUltraFeedPostDialogQuery"),_1182,_1334),_154,_62,_180]) as unknown as DocumentNode<multiCommentUltraFeedPostDialogQueryQuery, multiCommentUltraFeedPostDialogQueryQueryVariables>;
-export const UltraFeedPostDialogDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UltraFeedPostDialog"),_1276,_o5(_7,[_o7(_8,_206,_1056,_1990)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_577]) as unknown as DocumentNode<UltraFeedPostDialogQuery, UltraFeedPostDialogQueryVariables>;
-export const UltraFeedTargetCommentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UltraFeedTargetComment"),_1276,_1305),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<UltraFeedTargetCommentQuery, UltraFeedTargetCommentQueryVariables>;
-export const LocalPostQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"LocalPostQuery"),_1047,_o5(_7,[_o7(_8,_206,_1307,_1990)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_577]) as unknown as DocumentNode<LocalPostQueryQuery, LocalPostQueryQueryVariables>;
-export const UserRecentPostsForCompactCardDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserRecentPostsForCompactCard"),_1180,_o5(_7,[_o7(_8,_254,_1177,_1828)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<UserRecentPostsForCompactCardQuery, UserRecentPostsForCompactCardQueryVariables>;
-export const UltraFeedThreadItemDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UltraFeedThreadItem"),_1276,_o5(_7,[_o7(_8,_206,_1307,_1416)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<UltraFeedThreadItemQuery, UltraFeedThreadItemQueryVariables>;
-export const createUltraFeedEventDocument = _o1(_1,[_o11(_1036,_1037,_1991,[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateUltraFeedEventDataInput"))))],_o5(_7,[_o7(_8,_1991,_1166,_1849)]))]) as unknown as DocumentNode<createUltraFeedEventMutation, createUltraFeedEventMutationVariables>;
-export const updateUltraFeedEventDocument = _o1(_1,[_o11(_1036,_1037,_1992,[_o12(_1038,_1107,_1042),_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"UpdateUltraFeedEventDataInput"))))],_o5(_7,[_o7(_8,_1992,_1199,_1849)]))]) as unknown as DocumentNode<updateUltraFeedEventMutation, updateUltraFeedEventMutationVariables>;
-export const connectCrossposterDocument = _o1(_1,[_o11(_1036,_1037,_1993,_1995,_o5(_7,[_o10(_8,_1993,_1755)]))]) as unknown as DocumentNode<connectCrossposterMutation, connectCrossposterMutationVariables>;
-export const useEmailTokenDocument = _o1(_1,[_o11(_1036,_1037,_1996,_1995,_o5(_7,[_o10(_8,_1996,_1755)]))]) as unknown as DocumentNode<useEmailTokenMutation, useEmailTokenMutationVariables>;
-export const sendEventTriggeredDMDocument = _o1(_1,[_o11(_1036,_1037,_1997,_1823,_o5(_7,[_o10(_8,_1997,_1824)]))]) as unknown as DocumentNode<sendEventTriggeredDMMutation, sendEventTriggeredDMMutationVariables>;
-export const multiPostLWUserTooltipContentQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostLWUserTooltipContentQuery"),_1180,_1582),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostLWUserTooltipContentQueryQuery, multiPostLWUserTooltipContentQueryQueryVariables>;
-export const userTooltipProfileQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"userTooltipProfileQuery"),_1276,_1474),_62,_230,_955]) as unknown as DocumentNode<userTooltipProfileQueryQuery, userTooltipProfileQueryQueryVariables>;
-export const TopKarmaUsersDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TopKarmaUsers"),_1176,_1275),_62]) as unknown as DocumentNode<TopKarmaUsersQuery, TopKarmaUsersQueryVariables>;
-export const AirtableLeaderboardsDocument = _o1(_1,[_o18(_1036,_470,_1998,_o5(_7,[_o6(_8,_1998,_o5(_7,[_131,_o4(_8,_o3(_3,"leaderboardAmount"))]))]))]) as unknown as DocumentNode<AirtableLeaderboardsQuery, AirtableLeaderboardsQueryVariables>;
-export const getNetKarmaChangesForAuthorsOverPeriodDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"getNetKarmaChangesForAuthorsOverPeriod"),[_1257,_1168],_o5(_7,[_o7(_8,_o3(_3,"NetKarmaChangesForAuthorsOverPeriod"),[_1259,_1105],_o5(_7,[_20,_o4(_8,_o3(_3,"netKarma"))]))]))]) as unknown as DocumentNode<getNetKarmaChangesForAuthorsOverPeriodQuery, getNetKarmaChangesForAuthorsOverPeriodQueryVariables>;
-export const loginDocument = _o1(_1,[_o11(_1036,_1037,_1999,[_2001,_2004],_o5(_7,[_o7(_8,_1999,[_2005,_2006],_1148)]))]) as unknown as DocumentNode<loginMutation, loginMutationVariables>;
-export const signupDocument = _o1(_1,[_o11(_1036,_1037,_2007,[_1673,_2001,_2004,_o12(_1038,_2009,_1067),_o12(_1038,_2011,_1041),_o12(_1038,_2012,_1041)],_o5(_7,[_o7(_8,_2007,[_1678,_2005,_2006,_o8(_599,_2008,_2009),_o8(_599,_2010,_2011),_o8(_599,_981,_2012)],_1148)]))]) as unknown as DocumentNode<signupMutation, signupMutationVariables>;
-export const resetPasswordDocument = _o1(_1,[_o11(_1036,_1037,_2013,[_1673],_o5(_7,[_o10(_8,_2013,[_1678])]))]) as unknown as DocumentNode<resetPasswordMutation, resetPasswordMutationVariables>;
-export const usePasswordResetEmailTokenDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"usePasswordResetEmailToken"),[_1994,_o12(_1038,_2015,_1378)],_o5(_7,[_o10(_8,_1996,[_1754,_o8(_599,_2014,_2015)])]))]) as unknown as DocumentNode<usePasswordResetEmailTokenMutation, usePasswordResetEmailTokenMutationVariables>;
-export const multiSubscriptionSubscriptionsListQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiSubscriptionSubscriptionsListQuery"),_1513,_1516),_810]) as unknown as DocumentNode<multiSubscriptionSubscriptionsListQueryQuery, multiSubscriptionSubscriptionsListQueryQueryVariables>;
-export const UserContentFeedPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserContentFeedPosts"),[_1128,_1168,_o12(_1038,_2016,_1042)],_o5(_7,[_o7(_8,_254,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1130,_o14(_1050,[_1131,_o8(_1051,_1132,_2016),_1682]))])),_1105,_1896],_1550)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<UserContentFeedPostsQuery, UserContentFeedPostsQueryVariables>;
-export const UserContentFeedCommentsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserContentFeedComments"),[_1128,_1168,_o12(_1038,_1400,_1042)],_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1138,_o14(_1050,[_1131,_o8(_1051,_1139,_1400)]))])),_1105,_1896],_o5(_7,[_o6(_8,_1074,_o5(_7,[_185,_209,_o6(_8,_679,_682)])),_844]))])),_154,_62,_23,_135,_144,_180,_188,_194,_199,_203,_680]) as unknown as DocumentNode<UserContentFeedCommentsQuery, UserContentFeedCommentsQueryVariables>;
-export const UserContentFeedWikiEditsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserContentFeedWikiEdits"),_1169,_o5(_7,[_o7(_8,_618,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"revisionsByUser"),_o14(_1050,[_1131]))])),_1105,_1896],_1190)])),_613,_62,_751,_154,_234,_230,_243,_756,_759,_514,_275,_762,_767,_770,_774,_778,_783]) as unknown as DocumentNode<UserContentFeedWikiEditsQuery, UserContentFeedWikiEditsQueryVariables>;
-export const UserContentFeedThreadDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserContentFeedThread"),[_o12(_1038,_2017,_1042),_1102],_o5(_7,[_o7(_8,_919,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_o3(_3,"repliesToCommentThreadIncludingRoot"),_o14(_1050,[_o8(_1051,_169,_2017)]))])),_1105],_o5(_7,[_o6(_8,_1074,_226)]))])),_154,_62,_180,_23,_135,_144,_188,_194,_199,_203,_222]) as unknown as DocumentNode<UserContentFeedThreadQuery, UserContentFeedThreadQueryVariables>;
-export const UsersNameWrapperDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UsersNameWrapper"),_1276,_1458),_62]) as unknown as DocumentNode<UsersNameWrapperQuery, UsersNameWrapperQueryVariables>;
-export const multiUserUsersProfileQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiUserUsersProfileQuery"),_1176,_1179),_62,_230,_955]) as unknown as DocumentNode<multiUserUsersProfileQueryQuery, multiUserUsersProfileQueryQueryVariables>;
-export const updateUserDeactivateAccountSectionDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserDeactivateAccountSection"),_1249,_1627),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<updateUserDeactivateAccountSectionMutation, updateUserDeactivateAccountSectionMutationVariables>;
-export const updateUserDeleteAccountSectionDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserDeleteAccountSection"),_1249,_1627),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<updateUserDeleteAccountSectionMutation, updateUserDeleteAccountSectionMutationVariables>;
-export const UsersSearchForMergeDocument = _o1(_1,[_o11(_1036,_470,_2018,[_1294],_o5(_7,[_o7(_8,_2018,[_1298],_o5(_7,[_o4(_25,_1000)]))])),_62,_1001]) as unknown as DocumentNode<UsersSearchForMergeQuery, UsersSearchForMergeQueryVariables>;
-export const MergeAccountsDocument = _o1(_1,[_o11(_1036,_1037,_2019,[_o12(_1038,_2020,_1042),_o12(_1038,_2022,_1042),_o12(_1038,_2024,_1068)],_o5(_7,[_o7(_8,_2019,[_o8(_599,_710,_2020),_o8(_599,_2021,_2022),_o8(_599,_2023,_2024)],_o5(_7,[_o4(_8,_o3(_3,"completed")),_1740,_o6(_8,_o3(_3,"failures"),_o5(_7,[_o4(_8,_o3(_3,"stage")),_523,_225,_287]))]))]))]) as unknown as DocumentNode<MergeAccountsMutation, MergeAccountsMutationVariables>;
-export const SoftDeleteUserDocument = _o1(_1,[_o11(_1036,_1037,_2025,_1681,_o5(_7,[_o10(_8,_2025,_1935)]))]) as unknown as DocumentNode<SoftDeleteUserMutation, SoftDeleteUserMutationVariables>;
-export const UserTopPostsForManagerDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserTopPostsForManager"),_1110,_o5(_7,[_o7(_8,_254,_1112,_1828)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<UserTopPostsForManagerQuery, UserTopPostsForManagerQueryVariables>;
-export const UsersAccountTargetUserDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UsersAccountTargetUser"),_1120,_1600),_62]) as unknown as DocumentNode<UsersAccountTargetUserQuery, UsersAccountTargetUserQueryVariables>;
-export const UsersAccountManagementGetUserBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UsersAccountManagementGetUserBySlug"),_1120,_2026),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<UsersAccountManagementGetUserBySlugQuery, UsersAccountManagementGetUserBySlugQueryVariables>;
-export const UsersEditFormGetUserBySlugDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UsersEditFormGetUserBySlug"),_1120,_2026),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<UsersEditFormGetUserBySlugQuery, UsersEditFormGetUserBySlugQueryVariables>;
-export const updateUserAutoSavedSettingsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserAutoSavedSettings"),_1249,_1627),_62,_230,_955,_985,_275,_994]) as unknown as DocumentNode<updateUserAutoSavedSettingsMutation, updateUserAutoSavedSettingsMutationVariables>;
-export const KarmaChangeNotifierDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"KarmaChangeNotifier"),_1276,_1618),_926]) as unknown as DocumentNode<KarmaChangeNotifierQuery, KarmaChangeNotifierQueryVariables>;
-export const karmaChangesCheckedKarmaChangeNotifierDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"karmaChangesCheckedKarmaChangeNotifier"),[_1485,_1487],_o5(_7,[_o10(_8,_o3(_3,"karmaChangesChecked"),[_1488,_1489])]))]) as unknown as DocumentNode<karmaChangesCheckedKarmaChangeNotifierMutation, karmaChangesCheckedKarmaChangeNotifierMutationVariables>;
-export const KarmaChangePostBodiesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"KarmaChangePostBodies"),_1110,_o5(_7,[_o7(_8,_254,_1830,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_o6(_8,_36,_398)]))]))]))]) as unknown as DocumentNode<KarmaChangePostBodiesQuery, KarmaChangePostBodiesQueryVariables>;
-export const KarmaChangeCommentBodiesDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"KarmaChangeCommentBodies"),_1886,_o5(_7,[_o7(_8,_919,_1830,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_1431]))]))]))]) as unknown as DocumentNode<KarmaChangeCommentBodiesQuery, KarmaChangeCommentBodiesQueryVariables>;
-export const SubscribedUserDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedUser"),_1047,_o5(_7,[_o7(_8,_30,_1989,_1457)])),_62]) as unknown as DocumentNode<SubscribedUserQuery, SubscribedUserQueryVariables>;
-export const SubscribedPostDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedPost"),_1047,_o5(_7,[_o7(_8,_206,_1989,_1520)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SubscribedPostQuery, SubscribedPostQueryVariables>;
-export const SubscribedCommentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedComment"),_1047,_o5(_7,[_o7(_8,_215,_1989,_1327)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<SubscribedCommentQuery, SubscribedCommentQueryVariables>;
-export const SubscribedLocalgroupDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedLocalgroup"),_1047,_o5(_7,[_o7(_8,_1151,_1989,_o5(_7,[_o6(_8,_1057,_995)]))])),_62,_483]) as unknown as DocumentNode<SubscribedLocalgroupQuery, SubscribedLocalgroupQueryVariables>;
-export const SubscribedTagDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedTag"),_1047,_o5(_7,[_o7(_8,_161,_1989,_1944)])),_154,_401]) as unknown as DocumentNode<SubscribedTagQuery, SubscribedTagQueryVariables>;
-export const SubscribedSequenceDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SubscribedSequence"),_1047,_o5(_7,[_o7(_8,_623,_1989,_1988)])),_234]) as unknown as DocumentNode<SubscribedSequenceQuery, SubscribedSequenceQueryVariables>;
-export const updateUserReactionsPaletteDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"updateUserReactionsPalette"),_1249,_1292),_62,_230,_985]) as unknown as DocumentNode<updateUserReactionsPaletteMutation, updateUserReactionsPaletteMutationVariables>;
-export const performVoteCommentDocument = _o1(_1,[_o11(_1036,_1037,_1355,_1921,_o5(_7,[_o7(_8,_1355,_1923,_1356)])),_328]) as unknown as DocumentNode<performVoteCommentMutation, performVoteCommentMutationVariables>;
-export const performVotePostDocument = _o1(_1,[_o11(_1036,_1037,_1348,_1921,_o5(_7,[_o7(_8,_1348,_1923,_1354)])),_685]) as unknown as DocumentNode<performVotePostMutation, performVotePostMutationVariables>;
-export const performVoteTagRelDocument = _o1(_1,[_o11(_1036,_1037,_1922,_1921,_o5(_7,[_o7(_8,_1922,_1923,_o5(_7,[_1924,_1353]))])),_597]) as unknown as DocumentNode<performVoteTagRelMutation, performVoteTagRelMutationVariables>;
-export const performVoteRevisionDocument = _o1(_1,[_o11(_1036,_1037,_2027,_1921,_o5(_7,[_o7(_8,_2027,_1923,_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_791)])),_1353]))])),_792]) as unknown as DocumentNode<performVoteRevisionMutation, performVoteRevisionMutationVariables>;
-export const performVoteTagDocument = _o1(_1,[_o11(_1036,_1037,_2028,_1921,_o5(_7,[_o7(_8,_2028,_1923,_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_890)])),_1353]))])),_154,_891]) as unknown as DocumentNode<performVoteTagMutation, performVoteTagMutationVariables>;
-export const performVoteMultiDocumentDocument = _o1(_1,[_o11(_1036,_1037,_2029,_1921,_o5(_7,[_o7(_8,_2029,_1923,_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_515)])),_1353]))])),_514,_518]) as unknown as DocumentNode<performVoteMultiDocumentMutation, performVoteMultiDocumentMutationVariables>;
-export const performVoteMessageDocument = _o1(_1,[_o11(_1036,_1037,_2030,_1921,_o5(_7,[_o7(_8,_2030,_1923,_o5(_7,[_o6(_8,_1352,_o5(_7,[_o4(_25,_501)])),_1353]))])),_503]) as unknown as DocumentNode<performVoteMessageMutation, performVoteMessageMutationVariables>;
-export const emailstestsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"emailstests"),_1658,_2031),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_621]) as unknown as DocumentNode<emailstestsQuery, emailstestsQueryVariables>;
-export const getCurrentUserDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"getCurrentUser"),_o5(_7,[_o6(_8,_o3(_3,"currentUser"),_1291)])),_62,_230,_985]) as unknown as DocumentNode<getCurrentUserQuery, getCurrentUserQueryVariables>;
-export const createLWEventwithNewEventsDocument = _o1(_1,[_o11(_1036,_1037,_o3(_3,"createLWEventwithNewEvents"),[_o12(_1038,_1164,_o13(_1040,_o4(_5,_o3(_3,"CreateLWEventDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createLWEvent"),_1166,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_491)]))]))])),_496]) as unknown as DocumentNode<createLWEventwithNewEventsMutation, createLWEventwithNewEventsMutationVariables>;
-export const Lightcone2024FundraiserStripeAmountsDocument = _o1(_1,[_o18(_1036,_470,_2032,_o5(_7,[_o4(_8,_2032)]))]) as unknown as DocumentNode<Lightcone2024FundraiserStripeAmountsQuery, Lightcone2024FundraiserStripeAmountsQueryVariables>;
-export const Lightcone2025FundraiserAirtableAmountsDocument = _o1(_1,[_o18(_1036,_470,_2033,_o5(_7,[_o4(_8,_2033)]))]) as unknown as DocumentNode<Lightcone2025FundraiserAirtableAmountsQuery, Lightcone2025FundraiserAirtableAmountsQueryVariables>;
-export const multiPostsForAutocompleteQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostsForAutocompleteQuery"),_2034,_o5(_7,[_o7(_8,_254,_1211,_o5(_7,[_o6(_8,_1074,_333)]))])),_62,_331]) as unknown as DocumentNode<multiPostsForAutocompleteQueryQuery, multiPostsForAutocompleteQueryQueryVariables>;
-export const multiCommentsForAutocompleteQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentsForAutocompleteQuery"),_2035,_o5(_7,[_o7(_8,_919,_1211,_o5(_7,[_o6(_8,_1074,_337)]))])),_62,_331,_334]) as unknown as DocumentNode<multiCommentsForAutocompleteQueryQuery, multiCommentsForAutocompleteQueryQueryVariables>;
-export const multiCommentsForAutocompleteWithParentsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiCommentsForAutocompleteWithParentsQuery"),_2035,_o5(_7,[_o7(_8,_919,_1211,_o5(_7,[_o6(_8,_1074,_o5(_7,[_o4(_25,_335)]))]))])),_62,_331,_334,_338]) as unknown as DocumentNode<multiCommentsForAutocompleteWithParentsQueryQuery, multiCommentsForAutocompleteWithParentsQueryQueryVariables>;
-export const AiDigestEmailPostsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AiDigestEmailPosts"),_1340,_o5(_7,[_1238])),_701]) as unknown as DocumentNode<AiDigestEmailPostsQuery, AiDigestEmailPostsQueryVariables>;
-export const AiDigestEmailCommentsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"AiDigestEmailComments"),_1344,_o5(_7,[_o7(_8,_919,[_1158,_1236,_1237],_1239)])),_349]) as unknown as DocumentNode<AiDigestEmailCommentsQuery, AiDigestEmailCommentsQueryVariables>;
-export const EmailComment2Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailComment2"),_1276,_1328),_154,_62,_180,_23,_213]) as unknown as DocumentNode<EmailComment2Query, EmailComment2QueryVariables>;
-export const EmailComment1Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailComment1"),_1276,_1945),_154,_401]) as unknown as DocumentNode<EmailComment1Query, EmailComment1QueryVariables>;
-export const EmailCommentDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailComment"),_1276,_1521),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<EmailCommentQuery, EmailCommentQueryVariables>;
-export const EmailFooterRecommendationsQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailFooterRecommendationsQuery"),_1689,_1690),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_234,_230,_243,_560]) as unknown as DocumentNode<EmailFooterRecommendationsQueryQuery, EmailFooterRecommendationsQueryQueryVariables>;
-export const EmailUsernameByIDDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"EmailUsernameByID"),_1276,_1458),_62]) as unknown as DocumentNode<EmailUsernameByIDQuery, EmailUsernameByIDQueryVariables>;
-export const EventUpdatedEmailDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"EventUpdatedEmail"),_1276,_o5(_7,[_o7(_8,_206,_1056,_o5(_7,[_o6(_8,_1057,_319)]))])),_23,_135]) as unknown as DocumentNode<EventUpdatedEmailQuery, EventUpdatedEmailQueryVariables>;
-export const NewDialogueMessagesEmail1Document = _o1(_1,[_o11(_1036,_470,_o3(_3,"NewDialogueMessagesEmail1"),_1276,_1458),_62]) as unknown as DocumentNode<NewDialogueMessagesEmail1Query, NewDialogueMessagesEmail1QueryVariables>;
-export const NewDialogueMessagesEmailDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"NewDialogueMessagesEmail"),_1658,_2031),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_621]) as unknown as DocumentNode<NewDialogueMessagesEmailQuery, NewDialogueMessagesEmailQueryVariables>;
-export const PostNominatedEmailDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostNominatedEmail"),_1658,_2031),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_621]) as unknown as DocumentNode<PostNominatedEmailQuery, PostNominatedEmailQueryVariables>;
-export const multiPostPostsEmailQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostPostsEmailQuery"),_1548,_o5(_7,[_o7(_8,_254,_1177,_o5(_7,[_o6(_8,_1074,_o5(_7,[_641,_202])),_844]))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_613,_621]) as unknown as DocumentNode<multiPostPostsEmailQueryQuery, multiPostPostsEmailQueryQueryVariables>;
-export const PostMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"PostMetadata"),_1524,_o5(_7,[_o7(_8,_206,_1430,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_12,_113,_117,_569,_o6(_8,_42,_o5(_7,[_10,_43,_381])),_o6(_8,_183,_38),_39,_33,_35,_21,_16,_570,_22,_27,_48]))]))]))]) as unknown as DocumentNode<PostMetadataQuery, PostMetadataQueryVariables>;
-export const SequenceMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"SequenceMetadata"),[_1648],_o5(_7,[_o7(_8,_623,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_9,_624)]))],_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_14,_241,_240,_150,_39]))]))]))]) as unknown as DocumentNode<SequenceMetadataQuery, SequenceMetadataQueryVariables>;
-export const CommentPermalinkMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentPermalinkMetadata"),[_1161],_o5(_7,[_o7(_8,_215,_1095,_o5(_7,[_o6(_8,_1057,_o5(_7,[_10,_158,_o6(_8,_30,_o5(_7,[_31])),_347,_55]))]))]))]) as unknown as DocumentNode<CommentPermalinkMetadataQuery, CommentPermalinkMetadataQueryVariables>;
-export const TagMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"TagMetadata"),[_o12(_1038,_2036,_1041)],_o5(_7,[_o7(_8,_187,[_o8(_599,_1052,_o14(_1050,[_o8(_1051,_1121,_o14(_1050,[_o8(_1051,_11,_2036)]))]))],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_131,_12,_150,_o6(_8,_397,_610)]))]))]))]) as unknown as DocumentNode<TagMetadataQuery, TagMetadataQueryVariables>;
-export const UserMetadataDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"UserMetadata"),[_o12(_1038,_1118,_1041)],_o5(_7,[_o7(_8,_293,[_1126],_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_31,_50,_12,_51,_57,_58,_52,_150]))]))]))]) as unknown as DocumentNode<UserMetadataQuery, UserMetadataQueryVariables>;
-export const singleDraftPostForLLMQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"singleDraftPostForLLMQuery"),[_2037,_1322],_o5(_7,[_o7(_8,_206,_1211,_1324)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_275,_658,_662]) as unknown as DocumentNode<singleDraftPostForLLMQueryQuery, singleDraftPostForLLMQueryQueryVariables>;
-export const singlePublishedPostForLLMQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"singlePublishedPostForLLMQuery"),_2038,_o5(_7,[_o7(_8,_206,_1211,_1278)])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<singlePublishedPostForLLMQueryQuery, singlePublishedPostForLLMQueryQueryVariables>;
-export const multiPostsForLLMQueryDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"multiPostsForLLMQuery"),_2034,_o5(_7,[_o7(_8,_254,_1211,_o5(_7,[_o6(_8,_1074,_1277)]))])),_23,_135,_62,_144,_154,_180,_188,_401,_567,_194,_199,_203,_574,_230,_649]) as unknown as DocumentNode<multiPostsForLLMQueryQuery, multiPostsForLLMQueryQueryVariables>;
-export const GetReviewWinnersDocument = _o1(_1,[_o18(_1036,_470,_o3(_3,"GetReviewWinners"),_1776),_23,_539,_542,_552,_556]) as unknown as DocumentNode<GetReviewWinnersQuery, GetReviewWinnersQueryVariables>;
-export const postWithMarkdownForCoverImageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"postWithMarkdownForCoverImage"),_2038,_o5(_7,[_o7(_8,_206,_1211,_o5(_7,[_o6(_8,_1057,_2039)]))]))]) as unknown as DocumentNode<postWithMarkdownForCoverImageQuery, postWithMarkdownForCoverImageQueryVariables>;
-export const postsWithMarkdownForCoverImageDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"postsWithMarkdownForCoverImage"),_2034,_o5(_7,[_o7(_8,_254,_1211,_o5(_7,[_o6(_8,_1074,_2039)]))]))]) as unknown as DocumentNode<postsWithMarkdownForCoverImageQuery, postsWithMarkdownForCoverImageQueryVariables>;
-export const CommentsForEmbeddingsDocument = _o1(_1,[_o11(_1036,_470,_o3(_3,"CommentsForEmbeddings"),[_1181],_o5(_7,[_o7(_8,_919,_1433,_o5(_7,[_o6(_8,_1074,_o5(_7,[_10,_28,_1431,_o6(_8,_30,_o5(_7,[_10,_31,_50,_935])),_o6(_8,_206,_232)]))]))]))]) as unknown as DocumentNode<CommentsForEmbeddingsQuery, CommentsForEmbeddingsQueryVariables>;
+export const RevisionHTMLDoc = _o1(_1,[_739]) as unknown as DocumentNode<RevisionHTML, unknown>;
+export const PostsHTMLDoc = _o1(_1,[_o2(_2,_o3(_3,"PostsHTML"),_6,_o5(_7,[_10,_o6(_8,_36,_o5(_7,[_o4(_25,_738)]))])),_739]) as unknown as DocumentNode<PostsHTML, unknown>;
+export const SuggestAlignmentPostDoc = _o1(_1,[_741,_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SuggestAlignmentPost, unknown>;
+export const AiDigestEmailPostDoc = _o1(_1,[_743]) as unknown as DocumentNode<AiDigestEmailPost, unknown>;
+export const UnclaimedReportsListDoc = _o1(_1,[_751,_154,_62,_23,_135,_144,_180,_188,_368,_374,_194,_398]) as unknown as DocumentNode<UnclaimedReportsList, unknown>;
+export const reviewVoteFragmentDoc = _o1(_1,[_757]) as unknown as DocumentNode<reviewVoteFragment, unknown>;
+export const reviewAdminDashboardDoc = _o1(_1,[_759]) as unknown as DocumentNode<reviewAdminDashboard, unknown>;
+export const ReviewWinnerAnnouncementDoc = _o1(_1,[_761]) as unknown as DocumentNode<ReviewWinnerAnnouncement, unknown>;
+export const RevisionMetadataWithChangeMetricsDoc = _o1(_1,[_764,_650,_62]) as unknown as DocumentNode<RevisionMetadataWithChangeMetrics, unknown>;
+export const RevisionHistoryEntryDoc = _o1(_1,[_766,_650,_62]) as unknown as DocumentNode<RevisionHistoryEntry, unknown>;
+export const RevisionHistorySummaryEditDoc = _o1(_1,[_769,_650,_62,_766,_541]) as unknown as DocumentNode<RevisionHistorySummaryEdit, unknown>;
+export const TagDetailsFragmentDoc = _o1(_1,[_771,_234,_62,_230,_154,_243]) as unknown as DocumentNode<TagDetailsFragment, unknown>;
+export const TagFragmentDoc = _o1(_1,[_774,_154,_62,_234,_230,_243,_771]) as unknown as DocumentNode<TagFragment, unknown>;
+export const MultiDocumentContentDisplayDoc = _o1(_1,[_777,_230,_541,_275]) as unknown as DocumentNode<MultiDocumentContentDisplay, unknown>;
+export const TagHistoryFragmentDoc = _o1(_1,[_782,_154,_62,_234,_230,_243,_771,_541,_275,_774,_777]) as unknown as DocumentNode<TagHistoryFragment, unknown>;
+export const ArbitalLinkedPagesFragmentDoc = _o1(_1,[_785]) as unknown as DocumentNode<ArbitalLinkedPagesFragment, unknown>;
+export const MultiDocumentEditDoc = _o1(_1,[_789,_541,_230,_275,_777,_785]) as unknown as DocumentNode<MultiDocumentEdit, unknown>;
+export const MultiDocumentParentDocumentDoc = _o1(_1,[_793,_541,_230,_275,_777,_785,_154,_62,_234,_243,_771,_774,_789,_782]) as unknown as DocumentNode<MultiDocumentParentDocument, unknown>;
+export const RevisionTagFragmentDoc = _o1(_1,[_798,_650,_62,_154,_234,_230,_243,_771,_774,_541,_275,_777,_785,_789,_782,_766,_793]) as unknown as DocumentNode<RevisionTagFragment, unknown>;
+export const TagRecentDiscussionDoc = _o1(_1,[_802,_154,_62,_234,_230,_243,_771,_774,_180]) as unknown as DocumentNode<TagRecentDiscussion, unknown>;
+export const RecentDiscussionRevisionTagFragmentDoc = _o1(_1,[_805,_650,_62,_154,_234,_230,_243,_771,_774,_180,_766,_802]) as unknown as DocumentNode<RecentDiscussionRevisionTagFragment, unknown>;
+export const WithVoteRevisionDoc = _o1(_1,[_807]) as unknown as DocumentNode<WithVoteRevision, unknown>;
+export const newRSSFeedFragmentDoc = _o1(_1,[_809]) as unknown as DocumentNode<newRSSFeedFragment, unknown>;
+export const SequenceContinueReadingFragmentDoc = _o1(_1,[_811]) as unknown as DocumentNode<SequenceContinueReadingFragment, unknown>;
+export const SequencesEditDoc = _o1(_1,[_813,_234,_62,_230,_243,_275]) as unknown as DocumentNode<SequencesEdit, unknown>;
+export const SpotlightMinimumInfoDoc = _o1(_1,[_818]) as unknown as DocumentNode<SpotlightMinimumInfo, unknown>;
+export const SpotlightHeaderEventSubtitleDoc = _o1(_1,[_o2(_2,_o3(_3,"SpotlightHeaderEventSubtitle"),_815,_o5(_7,[_819,_o6(_8,_206,_162),_o6(_8,_660,_666),_163])),_818]) as unknown as DocumentNode<SpotlightHeaderEventSubtitle, unknown>;
+export const SpotlightEditQueryFragmentDoc = _o1(_1,[_822,_230,_818,_275]) as unknown as DocumentNode<SpotlightEditQueryFragment, unknown>;
+export const SubscriptionStateDoc = _o1(_1,[_825]) as unknown as DocumentNode<SubscriptionState, unknown>;
+export const MembersOfGroupFragmentDoc = _o1(_1,[_827,_62]) as unknown as DocumentNode<MembersOfGroupFragment, unknown>;
+export const TagFlagFragmentDoc = _o1(_1,[_830]) as unknown as DocumentNode<TagFlagFragment, unknown>;
+export const TagFlagEditFragmentDoc = _o1(_1,[_833,_230,_830,_275]) as unknown as DocumentNode<TagFlagEditFragment, unknown>;
+export const TagRelHistoryFragmentDoc = _o1(_1,[_835,_23,_135,_62,_144,_154,_180,_188,_423,_194]) as unknown as DocumentNode<TagRelHistoryFragment, unknown>;
+export const TagRelCreationFragmentDoc = _o1(_1,[_837,_154,_23,_135,_62,_144,_180,_188,_423,_433,_194,_634]) as unknown as DocumentNode<TagRelCreationFragment, unknown>;
+export const TagCreationHistoryFragmentDoc = _o1(_1,[_840,_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<TagCreationHistoryFragment, unknown>;
+export const TagSectionPreviewFragmentDoc = _o1(_1,[_842,_154]) as unknown as DocumentNode<TagSectionPreviewFragment, unknown>;
+export const TagWithFlagsFragmentDoc = _o1(_1,[_848,_154,_62,_234,_230,_243,_771,_774,_830]) as unknown as DocumentNode<TagWithFlagsFragment, unknown>;
+export const TagPageFragmentDoc = _o1(_1,[_864,_154,_62,_234,_230,_243,_771,_774,_830,_23,_135,_144,_180,_188,_194,_199,_848,_203]) as unknown as DocumentNode<TagPageFragment, unknown>;
+export const MultiDocumentWithContributorsDoc = _o1(_1,[_866,_541,_230,_275,_777,_785,_789,_62]) as unknown as DocumentNode<MultiDocumentWithContributors, unknown>;
+export const TagPageArbitalContentFragmentDoc = _o1(_1,[_869,_541,_230,_275,_777,_785,_789,_62,_866]) as unknown as DocumentNode<TagPageArbitalContentFragment, unknown>;
+export const TagPageWithArbitalContentFragmentDoc = _o1(_1,[_873,_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_541,_275,_777,_785,_789,_866,_864,_869]) as unknown as DocumentNode<TagPageWithArbitalContentFragment, unknown>;
+export const AllTagsPageFragmentDoc = _o1(_1,[_875,_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<AllTagsPageFragment, unknown>;
+export const TagRevisionFragmentDoc = _o1(_1,[_877,_154,_62,_234,_230,_243,_771]) as unknown as DocumentNode<TagRevisionFragment, unknown>;
+export const TagWithFlagsAndRevisionFragmentDoc = _o1(_1,[_879,_154,_62,_234,_230,_243,_771,_877,_830]) as unknown as DocumentNode<TagWithFlagsAndRevisionFragment, unknown>;
+export const TagPageWithRevisionFragmentDoc = _o1(_1,[_882,_154,_62,_234,_230,_243,_771,_877,_830,_23,_135,_144,_180,_188,_194,_199,_879,_203]) as unknown as DocumentNode<TagPageWithRevisionFragment, unknown>;
+export const TagPageRevisionWithArbitalContentFragmentDoc = _o1(_1,[_885,_154,_62,_234,_230,_243,_771,_877,_830,_879,_23,_135,_144,_180,_188,_194,_199,_203,_541,_275,_777,_785,_789,_866,_882,_869]) as unknown as DocumentNode<TagPageRevisionWithArbitalContentFragment, unknown>;
+export const TagFullContributorsListDoc = _o1(_1,[_887,_62]) as unknown as DocumentNode<TagFullContributorsList, unknown>;
+export const TagEditFragmentDoc = _o1(_1,[_889,_154,_62,_234,_230,_243,_771,_275]) as unknown as DocumentNode<TagEditFragment, unknown>;
+export const SunshineTagFragmentDoc = _o1(_1,[_891,_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<SunshineTagFragment, unknown>;
+export const ExplorePageTagFragmentDoc = _o1(_1,[_893,_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<ExplorePageTagFragment, unknown>;
+export const ConceptItemFragmentDoc = _o1(_1,[_896]) as unknown as DocumentNode<ConceptItemFragment, unknown>;
+export const MultiDocumentRevisionDoc = _o1(_1,[_898,_230,_541,_275]) as unknown as DocumentNode<MultiDocumentRevision, unknown>;
+export const MultiDocumentWithContributorsRevisionDoc = _o1(_1,[_900,_541,_230,_275,_898,_62,_785]) as unknown as DocumentNode<MultiDocumentWithContributorsRevision, unknown>;
+export const TagPageWithArbitalContentAndLensRevisionFragmentDoc = _o1(_1,[_904,_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_541,_275,_898,_785,_864,_900]) as unknown as DocumentNode<TagPageWithArbitalContentAndLensRevisionFragment, unknown>;
+export const WithVoteTagDoc = _o1(_1,[_906,_154]) as unknown as DocumentNode<WithVoteTag, unknown>;
+export const TypoSuggestionsDefaultFragmentDoc = _o1(_1,[_909,_62]) as unknown as DocumentNode<TypoSuggestionsDefaultFragment, unknown>;
+export const UserMostValuablePostInfoDoc = _o1(_1,[_911]) as unknown as DocumentNode<UserMostValuablePostInfo, unknown>;
+export const UserRateLimitMutationFragmentDoc = _o1(_1,[_913]) as unknown as DocumentNode<UserRateLimitMutationFragment, unknown>;
+export const UsersCurrentCommentRateLimitDoc = _o1(_1,[_918]) as unknown as DocumentNode<UsersCurrentCommentRateLimit, unknown>;
+export const UsersCurrentPostRateLimitDoc = _o1(_1,[_922]) as unknown as DocumentNode<UsersCurrentPostRateLimit, unknown>;
+export const UserKarmaChangesDoc = _o1(_1,[_941]) as unknown as DocumentNode<UserKarmaChanges, unknown>;
+export const UserAltAccountsFragmentDoc = _o1(_1,[_946,_62,_368,_374,_398]) as unknown as DocumentNode<UserAltAccountsFragment, unknown>;
+export const UserClientIdsInfoDoc = _o1(_1,[_948]) as unknown as DocumentNode<UserClientIdsInfo, unknown>;
+export const UsersMapEntryDoc = _o1(_1,[_956]) as unknown as DocumentNode<UsersMapEntry, unknown>;
+export const UsersProfileDoc = _o1(_1,[_970,_62,_230]) as unknown as DocumentNode<UsersProfile, unknown>;
+export const UsersCurrentDoc = _o1(_1,[_1001,_62,_230]) as unknown as DocumentNode<UsersCurrent, unknown>;
+export const UsersEditDoc = _o1(_1,[_1010,_62,_230,_970,_1001,_275]) as unknown as DocumentNode<UsersEdit, unknown>;
+export const UsersWithReviewInfoDoc = _o1(_1,[_o2(_2,_o3(_3,"UsersWithReviewInfo"),_47,_o5(_7,[_67,_127,_377])),_62]) as unknown as DocumentNode<UsersWithReviewInfo, unknown>;
+export const UsersProfileEditDoc = _o1(_1,[_o2(_2,_o3(_3,"UsersProfileEdit"),_47,_o5(_7,[_10,_12,_31,_51,_1005,_958,_o6(_8,_o3(_3,"organizerOfGroups"),_1011),_o4(_8,_o3(_3,"programParticipation")),_383,_111,_959,_960,_961,_962,_963])),_230,_62,_275,_510]) as unknown as DocumentNode<UsersProfileEdit, unknown>;
+export const UsersCrosspostInfoDoc = _o1(_1,[_1013]) as unknown as DocumentNode<UsersCrosspostInfo, unknown>;
+export const SuggestAlignmentUserDoc = _o1(_1,[_1015,_62]) as unknown as DocumentNode<SuggestAlignmentUser, unknown>;
+export const UsersMergeSearchResultDoc = _o1(_1,[_1017,_62]) as unknown as DocumentNode<UsersMergeSearchResult, unknown>;
+export const TagRelVotesDoc = _o1(_1,[_1025,_634]) as unknown as DocumentNode<TagRelVotes, unknown>;
+export const TagRelFragmentDoc = _o1(_1,[_1027,_154,_23,_135,_62,_144,_180,_188,_423,_433,_194]) as unknown as DocumentNode<TagRelFragment, unknown>;
+export const TagVotingActivityDoc = _o1(_1,[_1030,_634,_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1025,_1027]) as unknown as DocumentNode<TagVotingActivity, unknown>;
+export const UserVotesDoc = _o1(_1,[_1032]) as unknown as DocumentNode<UserVotes, unknown>;
+export const UserVotesWithDocumentDoc = _o1(_1,[_1035,_154,_62,_180,_23,_135,_144,_188,_194,_199,_1032,_213,_203]) as unknown as DocumentNode<UserVotesWithDocument, unknown>;
+export const FeedPostFragmentDoc = _o1(_1,[_1038,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<FeedPostFragment, unknown>;
+export const FeedCommentThreadFragmentDoc = _o1(_1,[_1040,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222]) as unknown as DocumentNode<FeedCommentThreadFragment, unknown>;
+export const SpotlightDisplayDoc = _o1(_1,[_1042,_818,_62]) as unknown as DocumentNode<SpotlightDisplay, unknown>;
+export const FeedSpotlightFragmentDoc = _o1(_1,[_1047,_818,_62,_23,_135,_144,_154,_180,_188,_194,_199,_1042,_203]) as unknown as DocumentNode<FeedSpotlightFragment, unknown>;
+export const FeedSubscriptionSuggestionsFragmentDoc = _o1(_1,[_1049,_62]) as unknown as DocumentNode<FeedSubscriptionSuggestionsFragment, unknown>;
+export const FeedMarkerFragmentDoc = _o1(_1,[_1051]) as unknown as DocumentNode<FeedMarkerFragment, unknown>;
+export const RunPangramOnTextDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RunPangramOnText"),[_o12(_1054,_1055,_1058),_o12(_1054,_1060,_o4(_5,_o3(_3,"PangramModel")))],_o5(_7,[_o7(_8,_o3(_3,"runPangramOnText"),[_o8(_636,_414,_1055),_o8(_636,_1059,_1060)],_o5(_7,[_o4(_8,_o3(_3,"analyzedText")),_409,_410,_411,_412,_o6(_8,_413,_o5(_7,[_415,_96,_416,_417]))]))]))]) as unknown as DocumentNode<RunPangramOnTextMutation, RunPangramOnTextMutationVariables>;
+export const MarkdownCollectionByDocumentIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownCollectionByDocumentId"),_1063,_o5(_7,[_o7(_8,_1064,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_12,_14,_300,_1074,_o6(_8,_301,_o5(_7,[_10,_14,_249,_253,_262,_o6(_8,_263,_232)]))]))]))]))]) as unknown as DocumentNode<MarkdownCollectionByDocumentIdQuery, MarkdownCollectionByDocumentIdQueryVariables>;
+export const MarkdownCollectionPostsByDocumentIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownCollectionPostsByDocumentId"),_1063,_o5(_7,[_o7(_8,_1064,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_o6(_8,_301,_o5(_7,[_10,_1075,_o6(_8,_263,_o5(_7,[_10,_o6(_8,_258,_o5(_7,[_10,_1075]))]))]))]))]))]))]) as unknown as DocumentNode<MarkdownCollectionPostsByDocumentIdQuery, MarkdownCollectionPostsByDocumentIdQueryVariables>;
+export const MarkdownCommunityPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownCommunityPage"),[_o12(_1054,_1076,_1077),_o12(_1054,_1078,_1077),_o12(_1054,_1079,_1080),_o12(_1054,_1081,_1080),_o12(_1054,_1082,_1084)],_o5(_7,[_o15(_8,_o3(_3,"upcomingInPerson"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1085,_o14(_1066,[_1088,_o8(_1067,_105,_1087)]))])),_1089],_1092),_o15(_8,_1093,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1093,_1094)])),_1089],_1092),_o16(_8,_o3(_3,"nearbyInPerson"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"nearbyEvents"),_o14(_1066,[_o8(_1067,_951,_1079),_o8(_1067,_953,_1081),_1088]))])),_o8(_636,_856,_1078)],[_o10(_1095,_1096,[_o8(_636,_1097,_1082)])],_1092)]))]) as unknown as DocumentNode<MarkdownCommunityPageQuery, MarkdownCommunityPageQueryVariables>;
+export const MarkdownFrontPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownFrontPage"),[_o12(_1054,_1098,_1077),_o12(_1054,_1099,_1077)],_o5(_7,[_o6(_8,_1100,_o5(_7,[_10,_816,_817,_348,_o6(_8,_660,_232),_o6(_8,_161,_784)])),_o15(_8,_1101,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1101,_1094)])),_1103],_1105),_o15(_8,_o3(_3,"recent"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"magic"),_1094)])),_o8(_636,_856,_1098)],_1105),_o15(_8,_o3(_3,"latest"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,_1106),_1094)])),_o8(_636,_856,_1099)],_1105)])),_23,_135,_62,_144,_154,_180,_188,_624]) as unknown as DocumentNode<MarkdownFrontPageQuery, MarkdownFrontPageQueryVariables>;
+export const PostMarkdownCommentByIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMarkdownCommentById"),[_1108,_o12(_1054,_1109,_1084)],_o5(_7,[_o7(_8,_215,_1111,_o5(_7,[_o6(_8,_1073,_o5(_7,[_1112,_o6(_8,_36,_o5(_7,[_o17(_8,_273,[_o10(_1095,_1096,[_o8(_636,_1097,_1109)])])]))]))]))])),_345]) as unknown as DocumentNode<PostMarkdownCommentByIdQuery, PostMarkdownCommentByIdQueryVariables>;
+export const PostMarkdownCommentsPostDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMarkdownCommentsPost"),_1115,_o5(_7,[_o7(_8,_206,_1116,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_12,_14,_58]))]))]))]) as unknown as DocumentNode<PostMarkdownCommentsPostQuery, PostMarkdownCommentsPostQueryVariables>;
+export const PostMarkdownCommentsTopDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMarkdownCommentsTop"),_1119,_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"postCommentsTop"),_1120)])),_1121],_1122)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsTopQuery, PostMarkdownCommentsTopQueryVariables>;
+export const PostMarkdownCommentsNewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMarkdownCommentsNew"),_1119,_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"postCommentsNew"),_1120)])),_1121],_1122)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsNewQuery, PostMarkdownCommentsNewQueryVariables>;
+export const PostMarkdownCommentsOldDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMarkdownCommentsOld"),_1119,_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"postCommentsOld"),_1120)])),_1121],_1122)])),_345]) as unknown as DocumentNode<PostMarkdownCommentsOldQuery, PostMarkdownCommentsOldQueryVariables>;
+export const MarkdownLatestPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownLatestPosts"),_1126,_o5(_7,[_o7(_8,_254,_1128,_1105)])),_23,_135,_62,_144,_154,_180,_188,_624]) as unknown as DocumentNode<MarkdownLatestPostsQuery, MarkdownLatestPostsQueryVariables>;
+export const MarkdownSequenceByIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownSequenceById"),[_1131,_o12(_1054,_1132,_1077)],_o5(_7,[_o7(_8,_660,[_1133],_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_48,_65,_1091,_1074]))])),_o7(_8,_258,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"SequenceChapters"),_o14(_1066,[_o8(_1067,_250,_1130)]))])),_o8(_636,_856,_1132)],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_14,_249,_o6(_8,_254,_1104)]))]))])),_23,_135,_62,_144,_154,_180,_188,_624]) as unknown as DocumentNode<MarkdownSequenceByIdQuery, MarkdownSequenceByIdQueryVariables>;
+export const MarkdownTagBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownTagBySlug"),_1136,_o5(_7,[_o7(_8,_187,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1137,_1138)])),_1139],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_131,_12,_248,_149,_o6(_8,_425,_784),_o6(_8,_427,_784),_o6(_8,_429,_o5(_7,[_10,_343]))]))]))]))]) as unknown as DocumentNode<MarkdownTagBySlugQuery, MarkdownTagBySlugQueryVariables>;
+export const MarkdownTagPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownTagPosts"),[_1140,_1118],_o5(_7,[_o7(_8,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_91,_o14(_1066,[_o8(_1067,_159,_638)]))])),_1121],_1105)])),_23,_135,_62,_144,_154,_180,_188,_624]) as unknown as DocumentNode<MarkdownTagPostsQuery, MarkdownTagPostsQueryVariables>;
+export const MarkdownUserProfileDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownUserProfile"),_1136,_o5(_7,[_o7(_8,_293,[_1142,_1139],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_12,_31,_50,_o4(_8,_o3(_3,"bio")),_52,_53,_57,_58,_48]))]))]))]) as unknown as DocumentNode<MarkdownUserProfileQuery, MarkdownUserProfileQueryVariables>;
+export const MarkdownUserProfilePostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownUserProfilePosts"),[_1144,_o12(_1054,_1145,_1077)],_o5(_7,[_o15(_8,_o3(_3,"topPosts"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1146,_o14(_1066,[_1147,_o8(_1067,_1148,_o9(_665,"top",false)),_1150]))])),_1103],_1105),_o15(_8,_o3(_3,"recentPosts"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1146,_o14(_1066,[_1147,_1152,_1150]))])),_o8(_636,_856,_1145)],_1105)])),_23,_135,_62,_144,_154,_180,_188,_624]) as unknown as DocumentNode<MarkdownUserProfilePostsQuery, MarkdownUserProfilePostsQueryVariables>;
+export const MarkdownUserProfileRecentCommentsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MarkdownUserProfileRecentComments"),[_1144,_1153],_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1154,_o14(_1066,[_1147,_o8(_1067,_1155,_1151)]))])),_o8(_636,_856,_712)],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_28,_27,_94,_168,_1091,_348,_344]))]))]))]) as unknown as DocumentNode<MarkdownUserProfileRecentCommentsQuery, MarkdownUserProfileRecentCommentsQueryVariables>;
+export const HocuspocusAuthQueryServerDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HocuspocusAuthQueryServer"),_1159,_1165)]) as unknown as DocumentNode<HocuspocusAuthQueryServerQuery, HocuspocusAuthQueryServerQueryVariables>;
+export const McpPostMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"McpPostMetadata"),_1115,_o5(_7,[_o7(_8,_206,_1116,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_15]))]))]))]) as unknown as DocumentNode<McpPostMetadataQuery, McpPostMetadataQueryVariables>;
+export const LocalgroupMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LocalgroupMetadata"),[_o12(_1054,_1166,_1057)],_o5(_7,[_o7(_8,_1167,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1166)]))],_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_131,_241,_39]))]))]))]) as unknown as DocumentNode<LocalgroupMetadataQuery, LocalgroupMetadataQueryVariables>;
+export const multiModeratorCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModeratorCommentsQuery"),[_o12(_1054,_1169,_1172)],_o5(_7,[_o7(_8,_934,[_1174],_o5(_7,[_1175]))])),_154,_62,_180,_23,_310]) as unknown as DocumentNode<multiModeratorCommentsQueryQuery, multiModeratorCommentsQueryQueryVariables>;
+export const RejectionAppealPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"RejectionAppealPageQuery"),[_1176,_1177],_o5(_7,[_o7(_8,_o3(_3,"rejectionReview"),[_916,_1178],_o5(_7,[_o6(_8,_206,_o5(_7,[_10,_12,_14,_179])),_o6(_8,_215,_o5(_7,[_10,_179,_348])),_o6(_8,_o3(_3,"appeal"),_1179),_457,_o4(_8,_o3(_3,"unavailableReason"))]))])),_407]) as unknown as DocumentNode<RejectionAppealPageQueryQuery, RejectionAppealPageQueryQueryVariables>;
+export const createRejectionAppealRejectionAppealPageDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createRejectionAppealRejectionAppealPage"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateRejectionAppealDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createRejectionAppeal"),_1182,_o5(_7,[_o6(_8,_270,_1179)]))])),_407]) as unknown as DocumentNode<createRejectionAppealRejectionAppealPageMutation, createRejectionAppealRejectionAppealPageMutationVariables>;
+export const ProfilePostDiamondDataQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfilePostDiamondDataQuery"),_1185,_o5(_7,[_o7(_8,_o3(_3,"ProfileDiamondPosts"),_1187,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_12,_1188,_52,_o4(_8,_o3(_3,"isReviewWinner")),_o4(_8,_o3(_3,"isCurated"))])),_859]))]))]) as unknown as DocumentNode<ProfilePostDiamondDataQueryQuery, ProfilePostDiamondDataQueryQueryVariables>;
+export const ProfileCommentDiamondDataQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfileCommentDiamondDataQuery"),_1185,_o5(_7,[_o7(_8,_o3(_3,"ProfileDiamondComments"),_1187,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_8,_1129),_1188,_52,_158])),_859]))]))]) as unknown as DocumentNode<ProfileCommentDiamondDataQueryQuery, ProfileCommentDiamondDataQueryQueryVariables>;
+export const ProfileUserQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfileUserQuery"),_1192,_1195),_62,_230,_970]) as unknown as DocumentNode<ProfileUserQueryQuery, ProfileUserQueryQueryVariables>;
+export const ProfilePostsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfilePostsQuery"),_1196,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_24)])),_859]))])),_23,_40]) as unknown as DocumentNode<ProfilePostsQueryQuery, ProfilePostsQueryQueryVariables>;
+export const ProfilePageCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfilePageCommentsQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<ProfilePageCommentsQueryQuery, ProfilePageCommentsQueryQueryVariables>;
+export const ProfilePageQuickTakesTabDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfilePageQuickTakesTab"),_1198,_1201),_154,_62,_180,_23,_310,_314]) as unknown as DocumentNode<ProfilePageQuickTakesTabQuery, ProfilePageQuickTakesTabQueryVariables>;
+export const ProfileSequencesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfileSequencesQuery"),_1202,_o5(_7,[_o7(_8,_263,_1193,_o5(_7,[_o6(_8,_1090,_1203),_859]))])),_811]) as unknown as DocumentNode<ProfileSequencesQueryQuery, ProfileSequencesQueryQueryVariables>;
+export const ProfilePageWikiEditsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfilePageWikiEditsQuery"),_1204,_1207),_650,_62,_766,_154,_234,_230,_243,_771,_774,_541,_275,_777,_782,_785,_789,_793,_798]) as unknown as DocumentNode<ProfilePageWikiEditsQueryQuery, ProfilePageWikiEditsQueryQueryVariables>;
+export const ProfileTopPostsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfileTopPostsQuery"),_1196,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_41)])),_859]))])),_23,_45]) as unknown as DocumentNode<ProfileTopPostsQueryQuery, ProfileTopPostsQueryQueryVariables>;
+export const AdminMetadataQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"AdminMetadataQuery"),_o5(_7,[_o4(_8,_o3(_3,"AdminMetadata"))]))]) as unknown as DocumentNode<AdminMetadataQueryQuery, AdminMetadataQueryQueryVariables>;
+export const SearchSynonymsDocument = _o1(_1,[_o18(_1052,_498,_1208,_o5(_7,[_o4(_8,_1208)]))]) as unknown as DocumentNode<SearchSynonymsQuery, SearchSynonymsQueryVariables>;
+export const UpdateSearchSynonymsDocument = _o1(_1,[_o11(_1052,_1053,_1209,[_o12(_1054,_1211,_1172)],_o5(_7,[_o10(_8,_1209,[_o8(_636,_1210,_1211)])]))]) as unknown as DocumentNode<UpdateSearchSynonymsMutation, UpdateSearchSynonymsMutationVariables>;
+export const updateCurationNoticeCurationNoticesFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCurationNoticeCurationNoticesForm"),_1214,_1217),_62,_154,_180,_23,_230,_275,_626]) as unknown as DocumentNode<updateCurationNoticeCurationNoticesFormMutation, updateCurationNoticeCurationNoticesFormMutationVariables>;
+export const createCurationNoticeCurationNoticesFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createCurationNoticeCurationNoticesForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateCurationNoticeDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createCurationNotice"),_1182,_1216)])),_62,_154,_180,_23,_230,_275,_626]) as unknown as DocumentNode<createCurationNoticeCurationNoticesFormMutation, createCurationNoticeCurationNoticesFormMutationVariables>;
+export const updatePostCurationNoticesItem1Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostCurationNoticesItem1"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostCurationNoticesItem1Mutation, updatePostCurationNoticesItem1MutationVariables>;
+export const updateCurationNoticeCurationNoticesItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCurationNoticeCurationNoticesItem"),_1214,_1217),_62,_154,_180,_23,_230,_275,_626]) as unknown as DocumentNode<updateCurationNoticeCurationNoticesItemMutation, updateCurationNoticeCurationNoticesItemMutationVariables>;
+export const createCommentCurationNoticesItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createCommentCurationNoticesItem"),_1221,_1224),_154,_62,_180]) as unknown as DocumentNode<createCommentCurationNoticesItemMutation, createCommentCurationNoticesItemMutationVariables>;
+export const multiCurationNoticeCurationPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCurationNoticeCurationPageQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"CurationNoticeSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_628,_1193,_o5(_7,[_1225,_859]))])),_62,_154,_180,_23,_230,_275,_626]) as unknown as DocumentNode<multiCurationNoticeCurationPageQueryQuery, multiCurationNoticeCurationPageQueryQueryVariables>;
+export const AdminEmailPreviewAudienceDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AdminEmailPreviewAudience"),[_o12(_1054,_1226,_o13(_1056,_o4(_5,_o3(_3,"AdminEmailPreviewAudienceInput"))))],_o5(_7,[_o7(_8,_o3(_3,"adminEmailPreviewAudience"),_1227,_o5(_7,[_859,_o6(_8,_o3(_3,"sample"),_o5(_7,[_20,_377]))]))]))]) as unknown as DocumentNode<AdminEmailPreviewAudienceQuery, AdminEmailPreviewAudienceQueryVariables>;
+export const AdminSendTestEmailDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"AdminSendTestEmail"),_1228,_o5(_7,[_o7(_8,_1229,_1227,_o5(_7,[_1230,_88,_377,_o4(_8,_o3(_3,"unsubscribeUrl"))]))]))]) as unknown as DocumentNode<AdminSendTestEmailMutation, AdminSendTestEmailMutationVariables>;
+export const AdminSendBulkEmailDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"AdminSendBulkEmail"),[_o12(_1054,_1226,_o13(_1056,_o4(_5,_o3(_3,"AdminSendBulkEmailInput"))))],_o5(_7,[_o7(_8,_o3(_3,"adminSendBulkEmail"),_1227,_o5(_7,[_1230,_o4(_8,_1231),_o4(_8,_o3(_3,"processed")),_o4(_8,_o3(_3,"batches")),_o6(_8,_o3(_3,"errors"),_o5(_7,[_o4(_8,_o3(_3,"batch")),_88])),_o4(_8,_o3(_3,"lastAfterUserId"))]))]))]) as unknown as DocumentNode<AdminSendBulkEmailMutation, AdminSendBulkEmailMutationVariables>;
+export const randomUserDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"randomUser"),[_o12(_1054,_1233,_1058)],_o5(_7,[_o7(_8,_o3(_3,"GetRandomUser"),[_o8(_636,_1232,_1233)],_68)])),_62]) as unknown as DocumentNode<randomUserQuery, randomUserQueryVariables>;
+export const AdminHomePageDesignsDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"AdminHomePageDesigns"),_o5(_7,[_o6(_8,_o3(_3,"adminHomePageDesigns"),_o5(_7,[_10,_1235,_14,_170,_1237,_1239,_1240,_48,_1241,_502,_406,_o4(_8,_o3(_3,"ownerDisplayName")),_o4(_8,_o3(_3,"ownerSlug"))]))]))]) as unknown as DocumentNode<AdminHomePageDesignsQuery, AdminHomePageDesignsQueryVariables>;
+export const SetHomePageDesignVerifiedDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SetHomePageDesignVerified"),[_o12(_1054,_1243,_1058),_o12(_1054,_1244,_1083),_o12(_1054,_1245,_1083)],_o5(_7,[_o7(_8,_o3(_3,"setHomePageDesignVerified"),[_o8(_636,_1242,_1243),_o8(_636,_1236,_1244),_o8(_636,_1238,_1245)],_o5(_7,[_10,_1237,_1239,_1240]))]))]) as unknown as DocumentNode<SetHomePageDesignVerifiedMutation, SetHomePageDesignVerifiedMutationVariables>;
+export const UpdateCommentDeletedDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"UpdateCommentDeleted"),_1246,_o5(_7,[_o7(_8,_1247,_1215,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_55]))]))]))]) as unknown as DocumentNode<UpdateCommentDeletedMutation, UpdateCommentDeletedMutationVariables>;
+export const MigrationsDashboardQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"MigrationsDashboardQuery"),_o5(_7,[_o6(_8,_o3(_3,"MigrationsDashboard"),_o5(_7,[_o6(_8,_o3(_3,"migrations"),_o5(_7,[_131,_o4(_8,_o3(_3,"dateWritten")),_o6(_8,_o3(_3,"runs"),_o5(_7,[_131,_o4(_8,_o3(_3,"started")),_o4(_8,_o3(_3,"finished")),_o4(_8,_o3(_3,"succeeded"))])),_o4(_8,_o3(_3,"lastRun"))]))]))]))]) as unknown as DocumentNode<MigrationsDashboardQueryQuery, MigrationsDashboardQueryQueryVariables>;
+export const AiDigestIssueContentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AiDigestIssueContent"),[_1249,_1250],_o5(_7,[_1254,_o7(_8,_934,[_1174,_o8(_636,_856,_o3(_1102,"40")),_1253],_1255)])),_743,_349]) as unknown as DocumentNode<AiDigestIssueContentQuery, AiDigestIssueContentQueryVariables>;
+export const ContentForYouOverviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ContentForYouOverview"),[_1144,_1118],_o5(_7,[_o7(_8,_30,_1256,_o5(_7,[_o6(_8,_1073,_1257)])),_o7(_8,_1258,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1259,_o14(_1066,[_o8(_1067,_1260,_1143)]))])),_1121,_1253],_1261)])),_77]) as unknown as DocumentNode<ContentForYouOverviewQuery, ContentForYouOverviewQueryVariables>;
+export const ContentForYouIssueQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ContentForYouIssueQuery"),_1264,_o5(_7,[_o7(_8,_o3(_3,"aiDigestIssue"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1263)]))],_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_78)]))]))])),_77,_80]) as unknown as DocumentNode<ContentForYouIssueQueryQuery, ContentForYouIssueQueryQueryVariables>;
+export const UpdateContentForYouInstructionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"UpdateContentForYouInstructions"),_1265,_o5(_7,[_o7(_8,_1266,_1215,_o5(_7,[_o6(_8,_270,_1257)]))]))]) as unknown as DocumentNode<UpdateContentForYouInstructionsMutation, UpdateContentForYouInstructionsMutationVariables>;
+export const GenerateContentForYouIssueMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"GenerateContentForYouIssueMutation"),[_1268],_o5(_7,[_o10(_8,_1269,[_1270])]))]) as unknown as DocumentNode<GenerateContentForYouIssueMutationMutation, GenerateContentForYouIssueMutationMutationVariables>;
+export const ClearContentForYouRecommendationHistoryMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ClearContentForYouRecommendationHistoryMutation"),[_1273],_o5(_7,[_o10(_8,_1274,[_1275])]))]) as unknown as DocumentNode<ClearContentForYouRecommendationHistoryMutationMutation, ClearContentForYouRecommendationHistoryMutationMutationVariables>;
+export const multiCommentAFUnreviewedCommentCountQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentAFUnreviewedCommentCountQuery"),_1198,_1277),_154,_62,_180,_23,_341]) as unknown as DocumentNode<multiCommentAFUnreviewedCommentCountQueryQuery, multiCommentAFUnreviewedCommentCountQueryQueryVariables>;
+export const setPostSuggestedForAlignmentDocument = _o1(_1,[_o11(_1052,_1053,_1278,_1283,_o5(_7,[_o7(_8,_1278,_1285,_1286)])),_23,_135,_62,_144,_154,_180,_188,_194,_741]) as unknown as DocumentNode<setPostSuggestedForAlignmentMutation, setPostSuggestedForAlignmentMutationVariables>;
+export const setCommentSuggestedForAlignmentDocument = _o1(_1,[_o11(_1052,_1053,_1287,[_1108,_1282],_o5(_7,[_o7(_8,_1287,[_1178,_1284],_1276)])),_154,_62,_180,_23,_341]) as unknown as DocumentNode<setCommentSuggestedForAlignmentMutation, setCommentSuggestedForAlignmentMutationVariables>;
+export const alignmentPostDocument = _o1(_1,[_o11(_1052,_1053,_1288,[_1176,_1289],_o5(_7,[_o7(_8,_1288,[_916,_717],_745)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<alignmentPostMutation, alignmentPostMutationVariables>;
+export const multiUserAuthorAnalyticsPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserAuthorAnalyticsPageQuery"),_1192,_1291),_62]) as unknown as DocumentNode<multiUserAuthorAnalyticsPageQueryQuery, multiUserAuthorAnalyticsPageQueryQueryVariables>;
+export const PostsAnalyticsPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsAnalyticsPage"),_1292,_1295),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<PostsAnalyticsPageQuery, PostsAnalyticsPageQueryVariables>;
+export const multiBookmarkBookmarkedCommentsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiBookmarkBookmarkedCommentsListQuery"),_1296,_o5(_7,[_o7(_8,_1297,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_214)])),_859]))])),_84,_154,_62,_180,_23,_213,_219]) as unknown as DocumentNode<multiBookmarkBookmarkedCommentsListQueryQuery, multiBookmarkBookmarkedCommentsListQueryQueryVariables>;
+export const multiBookmarkBookmarksFeedQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiBookmarkBookmarksFeedQuery"),_1296,_o5(_7,[_o7(_8,_1297,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_223)])),_859]))])),_84,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_227]) as unknown as DocumentNode<multiBookmarkBookmarksFeedQueryQuery, multiBookmarkBookmarksFeedQueryQueryVariables>;
+export const multiBookmarkBookmarksListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiBookmarkBookmarksListQuery"),_1296,_o5(_7,[_o7(_8,_1297,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_204)])),_859]))])),_84,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_210]) as unknown as DocumentNode<multiBookmarkBookmarksListQueryQuery, multiBookmarkBookmarksListQueryQueryVariables>;
+export const getReadHistoryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getReadHistory"),_1302,_o5(_7,[_o7(_8,_o3(_3,"UserReadHistory"),_1304,_o5(_7,[_o6(_8,_254,_o5(_7,[_207,_97]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getReadHistoryQuery, getReadHistoryQueryVariables>;
+export const multiVoteVoteHistoryTabQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiVoteVoteHistoryTabQuery"),_1305,_o5(_7,[_o7(_8,_1306,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_1033)])),_859]))])),_1032,_154,_62,_180,_23,_213,_135,_144,_188,_194,_199,_203,_1035]) as unknown as DocumentNode<multiVoteVoteHistoryTabQueryQuery, multiVoteVoteHistoryTabQueryQueryVariables>;
+export const updateUserBookFrontpageWidgetDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserBookFrontpageWidget"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserBookFrontpageWidgetMutation, updateUserBookFrontpageWidgetMutationVariables>;
+export const CommentEmbeddingsSearchQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentEmbeddingsSearchQuery"),[_1310,_1313],_o5(_7,[_o7(_8,_o3(_3,"CommentEmbeddingSearch"),[_1314,_1315],_217)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<CommentEmbeddingsSearchQueryQuery, CommentEmbeddingsSearchQueryQueryVariables>;
+export const CommentEmbeddingsSimilaritySearchQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentEmbeddingsSimilaritySearchQuery"),[_1108,_1313],_o5(_7,[_o7(_8,_o3(_3,"CommentEmbeddingSimilaritySearch"),[_1178,_1315],_217)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<CommentEmbeddingsSimilaritySearchQueryQuery, CommentEmbeddingsSimilaritySearchQueryQueryVariables>;
+export const CommentByIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentById"),_1292,_1317),_154,_62,_180]) as unknown as DocumentNode<CommentByIdQuery, CommentByIdQueryVariables>;
+export const updateCommentCommentFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentCommentForm"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentCommentFormMutation, updateCommentCommentFormMutationVariables>;
+export const createCommentCommentFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createCommentCommentForm"),_1221,_1224),_154,_62,_180]) as unknown as DocumentNode<createCommentCommentFormMutation, createCommentCommentFormMutationVariables>;
+export const CommentPermalinkDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentPermalink"),_1292,_1321),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<CommentPermalinkQuery, CommentPermalinkQueryVariables>;
+export const LinkedDraftCommentQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LinkedDraftCommentQuery"),_1063,_o5(_7,[_o7(_8,_215,_1323,_o5(_7,[_o6(_8,_1073,_1324)]))])),_154,_62,_180,_23,_317]) as unknown as DocumentNode<LinkedDraftCommentQueryQuery, LinkedDraftCommentQueryQueryVariables>;
+export const CommentEditDocument = _o1(_1,[_o11(_1052,_498,_321,_1292,_o5(_7,[_o7(_8,_215,_1072,_o5(_7,[_o6(_8,_1073,_1325)]))])),_154,_62,_180,_230,_275,_322]) as unknown as DocumentNode<CommentEditQuery, CommentEditQueryVariables>;
+export const CommentDeletedMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentDeletedMetadata"),_1292,_o5(_7,[_o7(_8,_215,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_323)]))]))])),_324]) as unknown as DocumentNode<CommentDeletedMetadataQuery, CommentDeletedMetadataQueryVariables>;
+export const CommentsNewFormDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentsNewForm"),[_1157,_1176],_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_914)]))]))])),_918]) as unknown as DocumentNode<CommentsNewFormQuery, CommentsNewFormQueryVariables>;
+export const multiLWEventLastVisitListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLWEventLastVisitListQuery"),_1326,_o5(_7,[_o7(_8,_1327,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_524)])),_859]))])),_525]) as unknown as DocumentNode<multiLWEventLastVisitListQueryQuery, multiLWEventLastVisitListQueryQueryVariables>;
+export const PostsModerationGuidelinesDocument = _o1(_1,[_o11(_1052,_498,_621,_1292,_o5(_7,[_o15(_8,_621,_206,_1328,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_621)])),_326]))])),_23,_622]) as unknown as DocumentNode<PostsModerationGuidelinesQuery, PostsModerationGuidelinesQueryVariables>;
+export const TagModerationGuidelinesDocument = _o1(_1,[_o11(_1052,_498,_1329,_1292,_o5(_7,[_o15(_8,_1329,_161,_1328,_o5(_7,[_1331,_326]))])),_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<TagModerationGuidelinesQuery, TagModerationGuidelinesQueryVariables>;
+export const updatePostModerationGuidelinesEditFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostModerationGuidelinesEditForm"),_1218,_1332),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<updatePostModerationGuidelinesEditFormMutation, updatePostModerationGuidelinesEditFormMutationVariables>;
+export const updateTagModerationGuidelinesEditFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagModerationGuidelinesEditForm"),_1333,_1337),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<updateTagModerationGuidelinesEditFormMutation, updateTagModerationGuidelinesEditFormMutationVariables>;
+export const PostsEditQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsEditQuery"),[_1062,_1338],_o5(_7,[_o7(_8,_206,_1328,_1340)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<PostsEditQueryQuery, PostsEditQueryQueryVariables>;
+export const TagEditQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagEditQuery"),_1063,_o5(_7,[_o7(_8,_161,_1328,_1342)])),_154,_62,_234,_230,_243,_771,_275,_889]) as unknown as DocumentNode<TagEditQueryQuery, TagEditQueryQueryVariables>;
+export const multiCommentModeratorCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentModeratorCommentsQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentModeratorCommentsQueryQuery, multiCommentModeratorCommentsQueryQueryVariables>;
+export const NewUserGuidelinesDialogDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NewUserGuidelinesDialog"),_1292,_1317),_154,_62,_180]) as unknown as DocumentNode<NewUserGuidelinesDialogQuery, NewUserGuidelinesDialogQueryVariables>;
+export const ParentCommentSingleDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ParentCommentSingle"),_1292,_1344),_154,_62,_180,_23,_213]) as unknown as DocumentNode<ParentCommentSingleQuery, ParentCommentSingleQueryVariables>;
+export const PopularCommentsDocument = _o1(_1,[_o11(_1052,_498,_1345,_1346,_o5(_7,[_o7(_8,_1345,_1347,_1348)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<PopularCommentsQuery, PopularCommentsQueryVariables>;
+export const SideCommentSingleDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SideCommentSingle"),_1349,_o5(_7,[_o7(_8,_215,[_o8(_636,_1065,_o14(_1066,[_o8(_1067,_1068,_1110)]))],_1320)])),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<SideCommentSingleQuery, SideCommentSingleQueryVariables>;
+export const multiCommentUserCommentsRepliesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentUserCommentsRepliesQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentUserCommentsRepliesQueryQuery, multiCommentUserCommentsRepliesQueryQueryVariables>;
+export const multiUserUserCommentsRepliesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserUserCommentsRepliesQuery"),_1192,_1195),_62,_230,_970]) as unknown as DocumentNode<multiUserUserCommentsRepliesQueryQuery, multiUserUserCommentsRepliesQueryQueryVariables>;
+export const DraftCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"DraftCommentsQuery"),_1198,_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_1324),_859]))])),_154,_62,_180,_23,_317]) as unknown as DocumentNode<DraftCommentsQueryQuery, DraftCommentsQueryQueryVariables>;
+export const multiCommentRecentCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentRecentCommentsQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentRecentCommentsQueryQuery, multiCommentRecentCommentsQueryQueryVariables>;
+export const multiCommentuseCommentQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentuseCommentQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentuseCommentQueryQuery, multiCommentuseCommentQueryQueryVariables>;
+export const MyHomePageDesignSummariesDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"MyHomePageDesignSummaries"),_o5(_7,[_o6(_8,_o3(_3,"myHomePageDesignSummaries"),_o5(_7,[_1235,_14,_48]))]))]) as unknown as DocumentNode<MyHomePageDesignSummariesQuery, MyHomePageDesignSummariesQueryVariables>;
+export const HomePageDesignByPublicIdFullDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomePageDesignByPublicIdFull"),_1352,_o5(_7,[_o7(_8,_1353,_1354,_o5(_7,[_10,_1235,_170,_14,_1241,_o4(_8,_o3(_3,"conversationHistory"))]))]))]) as unknown as DocumentNode<HomePageDesignByPublicIdFullQuery, HomePageDesignByPublicIdFullQueryVariables>;
+export const MarketplaceHomePageDesignsDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"MarketplaceHomePageDesigns"),_o5(_7,[_o6(_8,_o3(_3,"marketplaceHomePageDesigns"),_o5(_7,[_1235,_14,_170,_1237,_406,_o4(_8,_o3(_3,"commentBaseScore"))]))]))]) as unknown as DocumentNode<MarketplaceHomePageDesignsQuery, MarketplaceHomePageDesignsQueryVariables>;
+export const PublishHomePageDesignDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"PublishHomePageDesign"),[_o12(_1054,_1226,_o13(_1056,_o4(_5,_o3(_3,"PublishHomePageDesignInput"))))],_o5(_7,[_o7(_8,_o3(_3,"publishHomePageDesign"),_1227,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_1235,_406]))]))]))]) as unknown as DocumentNode<PublishHomePageDesignMutation, PublishHomePageDesignMutationVariables>;
+export const HomePageDesignByPublicIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomePageDesignByPublicId"),_1352,_o5(_7,[_o7(_8,_1353,_1354,_1355)]))]) as unknown as DocumentNode<HomePageDesignByPublicIdQuery, HomePageDesignByPublicIdQueryVariables>;
+export const MyHomePageDesignsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MyHomePageDesigns"),_1346,_o5(_7,[_o7(_8,_o3(_3,"myHomePageDesigns"),_1347,_1355)]))]) as unknown as DocumentNode<MyHomePageDesignsQuery, MyHomePageDesignsQueryVariables>;
+export const HomeDesignKarmaChangesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomeDesignKarmaChanges"),_1292,_o5(_7,[_o7(_8,_30,_1328,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_o6(_8,_924,_o5(_7,[_925,_926,_928,_930,_931,_o6(_8,_254,_o5(_7,[_10,_932,_158,_14,_12,_225])),_o6(_8,_934,_o5(_7,[_10,_932,_406,_749,_158,_935,_936,_938,_939,_167,_225])),_o6(_8,_940,_o5(_7,[_10,_932,_160,_938,_939,_225]))]))]))]))]))]) as unknown as DocumentNode<HomeDesignKarmaChangesQuery, HomeDesignKarmaChangesQueryVariables>;
+export const HomeDesignReadStatusesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomeDesignReadStatuses"),_1356,_o5(_7,[_o7(_8,_254,_1358,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_99]))]))]))]) as unknown as DocumentNode<HomeDesignReadStatusesQuery, HomeDesignReadStatusesQueryVariables>;
+export const HomeDesignPostVoteStatusesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomeDesignPostVoteStatuses"),_1356,_o5(_7,[_o7(_8,_254,_1358,_1359)]))]) as unknown as DocumentNode<HomeDesignPostVoteStatusesQuery, HomeDesignPostVoteStatusesQueryVariables>;
+export const HomeDesignCommentVoteStatusesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomeDesignCommentVoteStatuses"),_1360,_o5(_7,[_o7(_8,_934,[_1174,_1357],_1359)]))]) as unknown as DocumentNode<HomeDesignCommentVoteStatusesQuery, HomeDesignCommentVoteStatusesQueryVariables>;
+export const HomeDesignPerformVotePostDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"HomeDesignPerformVotePost"),_1363,_o5(_7,[_o7(_8,_1364,_1366,_1370)])),_727]) as unknown as DocumentNode<HomeDesignPerformVotePostMutation, HomeDesignPerformVotePostMutationVariables>;
+export const HomeDesignPerformVoteCommentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"HomeDesignPerformVoteComment"),_1363,_o5(_7,[_o7(_8,_1371,_1366,_1372)])),_328]) as unknown as DocumentNode<HomeDesignPerformVoteCommentMutation, HomeDesignPerformVoteCommentMutationVariables>;
+export const PostExcerptDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostExcerpt"),_1374,_1375),_733]) as unknown as DocumentNode<PostExcerptQuery, PostExcerptQueryVariables>;
+export const AllTagsActivityFeedDocument = _o1(_1,[_o11(_1052,_498,_1376,[_1118,_1380,_1383],_o5(_7,[_o7(_8,_1376,[_1121,_1384,_1385],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_o6(_8,_1388,_o5(_7,[_o4(_25,_838)])),_o6(_8,_1389,_1205),_o6(_8,_1390,_217)]))]))])),_154,_62,_234,_230,_243,_771,_774,_650,_766,_541,_275,_777,_782,_785,_789,_793,_180,_23,_840,_798,_213]) as unknown as DocumentNode<AllTagsActivityFeedQuery, AllTagsActivityFeedQueryVariables>;
+export const TagHistoryFeedDocument = _o1(_1,[_o11(_1052,_498,_1391,[_1118,_1380,_1383,_1140,_o12(_1054,_1393,_1394)],_o5(_7,[_o7(_8,_1391,[_1121,_1384,_1385,_639,_o8(_636,_1392,_1393)],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_o6(_8,_1388,_792),_o6(_8,_1389,_1395),_o6(_8,_o3(_3,"lensRevision"),_1395),_o6(_8,_o3(_3,"summaryRevision"),_o5(_7,[_o4(_25,_767)])),_o6(_8,_o3(_3,"tagApplied"),_o5(_7,[_o4(_25,_834)])),_o6(_8,_1390,_186),_o6(_8,_o3(_3,"wikiMetadataChanged"),_1396),_o6(_8,_o3(_3,"lensOrSummaryMetadataChanged"),_1396)]))]))])),_154,_62,_234,_230,_243,_771,_774,_541,_275,_777,_650,_766,_423,_23,_135,_144,_180,_188,_194,_782,_769,_835,_475]) as unknown as DocumentNode<TagHistoryFeedQuery, TagHistoryFeedQueryVariables>;
+export const RecentDiscussionFeedDocument = _o1(_1,[_o11(_1052,_498,_1397,[_1118,_1380,_1383,_1289,_1153,_1398,_o12(_1054,_801,_1077)],_o5(_7,[_o7(_8,_1397,[_1121,_1384,_1385,_717],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_o6(_8,_o3(_3,"postCommented"),_1399),_o6(_8,_o3(_3,"shortformCommented"),_o5(_7,[_o4(_25,_723)])),_o6(_8,_o3(_3,"tagDiscussed"),_804),_o6(_8,_o3(_3,"tagRevised"),_o5(_7,[_o4(_25,_803)]))]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_722,_234,_230,_243,_771,_774,_650,_766,_802,_719,_725,_805]) as unknown as DocumentNode<RecentDiscussionFeedQuery, RecentDiscussionFeedQueryVariables>;
+export const UltraFeedDocument = _o1(_1,[_o11(_1052,_498,_1400,[_1118,_1380,_1383,_o12(_1054,_1402,_1057),_1405,_o12(_1054,_1407,_1394)],_o5(_7,[_o7(_8,_1400,[_1121,_1384,_1385,_o8(_636,_1401,_1402),_1408,_1409],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_1410,_1411,_o6(_8,_o3(_3,"feedSpotlight"),_o5(_7,[_o4(_25,_1043)])),_1412,_1413]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_818,_1042,_1040,_1038,_1047,_1049,_1051]) as unknown as DocumentNode<UltraFeedQuery, UltraFeedQueryVariables>;
+export const UltraFeedSubscriptionsDocument = _o1(_1,[_o11(_1052,_498,_1414,[_1118,_1380,_1383,_1405],_o5(_7,[_o7(_8,_1414,[_1121,_1384,_1385,_1408],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_1410,_1411,_1412,_1413]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_222,_1040,_1038,_1049,_1051]) as unknown as DocumentNode<UltraFeedSubscriptionsQuery, UltraFeedSubscriptionsQueryVariables>;
+export const UserContentFeedDocument = _o1(_1,[_o11(_1052,_498,_1415,[_1144,_1118,_1380,_1383,_1417,_o12(_1054,_1299,_1057)],_o5(_7,[_o7(_8,_1415,[_1186,_1121,_1384,_1385,_1418,_1303],_o5(_7,[_326,_1386,_1387,_o6(_8,_1090,_o5(_7,[_269,_o6(_8,_o3(_3,"userPost"),_208),_o6(_8,_o3(_3,"profileComment"),_221),_o6(_8,_o3(_3,"shortformComment"),_221),_o6(_8,_o3(_3,"wikiEdit"),_1205)]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_650,_766,_234,_230,_243,_771,_774,_541,_275,_777,_782,_785,_789,_793,_203,_798]) as unknown as DocumentNode<UserContentFeedQuery, UserContentFeedQueryVariables>;
+export const ElicitBlockDataDocument = _o1(_1,[_o11(_1052,_498,_1419,[_1422],_o5(_7,[_o7(_8,_1419,[_1423],_1425)])),_62]) as unknown as DocumentNode<ElicitBlockDataQuery, ElicitBlockDataQueryVariables>;
+export const ElicitPredictionDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ElicitPrediction"),[_1422,_o12(_1054,_1426,_1077)],_o5(_7,[_o7(_8,_o3(_3,"MakeElicitPrediction"),[_1423,_o8(_636,_1424,_1426)],_1425)])),_62]) as unknown as DocumentNode<ElicitPredictionMutation, ElicitPredictionMutationVariables>;
+export const IframeWidgetSrcdocQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"IframeWidgetSrcdocQuery"),[_o12(_1054,_1427,_1058)],_o5(_7,[_o7(_8,_o3(_3,"iframeWidgetSrcdoc"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1427)]))],_o5(_7,[_o6(_8,_1073,_445)]))]))]) as unknown as DocumentNode<IframeWidgetSrcdocQueryQuery, IframeWidgetSrcdocQueryQueryVariables>;
+export const RecentlyActiveDialoguesDocument = _o1(_1,[_o11(_1052,_498,_1428,_1346,_o5(_7,[_o7(_8,_1428,_1347,_1430)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<RecentlyActiveDialoguesQuery, RecentlyActiveDialoguesQueryVariables>;
+export const MyDialoguesDocument = _o1(_1,[_o11(_1052,_498,_1431,_1346,_o5(_7,[_o7(_8,_1431,_1347,_1430)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<MyDialoguesQuery, MyDialoguesQueryVariables>;
+export const DialoguesPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"DialoguesPage"),_1292,_1433),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<DialoguesPageQuery, DialoguesPageQueryVariables>;
+export const updatePostBanUserFromPostDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostBanUserFromPostDropdownItem"),_1218,_1332),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<updatePostBanUserFromPostDropdownItemMutation, updatePostBanUserFromPostDropdownItemMutationVariables>;
+export const CommentActionsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentActions"),_1292,_1435),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<CommentActionsQuery, CommentActionsQueryVariables>;
+export const updateCommentEditQuickTakeTagsDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentEditQuickTakeTagsDialog"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentEditQuickTakeTagsDialogMutation, updateCommentEditQuickTakeTagsDialogMutationVariables>;
+export const lockThreadDocument = _o1(_1,[_o11(_1052,_1053,_1436,[_1108,_o12(_1054,_1438,_1057)],_o5(_7,[_o10(_8,_1436,[_1178,_o8(_636,_1437,_1438)])]))]) as unknown as DocumentNode<lockThreadMutation, lockThreadMutationVariables>;
+export const unlockThreadDocument = _o1(_1,[_o11(_1052,_1053,_1439,_1349,_o5(_7,[_o10(_8,_1439,_1440)]))]) as unknown as DocumentNode<unlockThreadMutation, unlockThreadMutationVariables>;
+export const alignmentCommentDocument = _o1(_1,[_o11(_1052,_1053,_1441,[_1108,_o12(_1054,_716,_1084)],_o5(_7,[_o7(_8,_1441,[_1178,_717],_186)])),_154,_62,_180]) as unknown as DocumentNode<alignmentCommentMutation, alignmentCommentMutationVariables>;
+export const updateCommentMoveToAnswersDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentMoveToAnswersDropdownItem"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentMoveToAnswersDropdownItemMutation, updateCommentMoveToAnswersDropdownItemMutationVariables>;
+export const updateCommentPinToProfileDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentPinToProfileDropdownItem"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentPinToProfileDropdownItemMutation, updateCommentPinToProfileDropdownItemMutationVariables>;
+export const updateCommentRetractCommentDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentRetractCommentDropdownItem"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentRetractCommentDropdownItemMutation, updateCommentRetractCommentDropdownItemMutationVariables>;
+export const updateCommentShortformFrontpageDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentShortformFrontpageDropdownItem"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentShortformFrontpageDropdownItemMutation, updateCommentShortformFrontpageDropdownItemMutationVariables>;
+export const updateCommentToggleIsModeratorCommentDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentToggleIsModeratorCommentDropdownItem"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentToggleIsModeratorCommentDropdownItemMutation, updateCommentToggleIsModeratorCommentDropdownItemMutationVariables>;
+export const moderateCommentDocument = _o1(_1,[_o11(_1052,_1053,_1442,[_1177,_o12(_1054,_1443,_1083),_o12(_1054,_1444,_1057),_o12(_1054,_1445,_1083)],_o5(_7,[_o7(_8,_1442,[_1178,_o8(_636,_54,_1443),_o8(_636,_174,_1444),_o8(_636,_172,_1445)],_186)])),_154,_62,_180]) as unknown as DocumentNode<moderateCommentMutation, moderateCommentMutationVariables>;
+export const updateUserApproveNewUserDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserApproveNewUserDropdownItem"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserApproveNewUserDropdownItemMutation, updateUserApproveNewUserDropdownItemMutationVariables>;
+export const updatePostDeleteDraftDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostDeleteDraftDropdownItem"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostDeleteDraftDropdownItemMutation, updatePostDeleteDraftDropdownItemMutationVariables>;
+export const updatePostExcludeFromRecommendationsDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostExcludeFromRecommendationsDropdownItem"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostExcludeFromRecommendationsDropdownItemMutation, updatePostExcludeFromRecommendationsDropdownItemMutationVariables>;
+export const PostLLMScoreQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostLLMScoreQuery"),_1446,_o5(_7,[_o7(_8,_206,_1447,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_1448,_443]))]))])),_420]) as unknown as DocumentNode<PostLLMScoreQueryQuery, PostLLMScoreQueryQueryVariables>;
+export const llmPolicyViolationTemplateQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"llmPolicyViolationTemplateQuery"),[_o12(_1054,_1123,_1212)],_o5(_7,[_o7(_8,_1449,_1450,_1452)])),_230,_275,_533]) as unknown as DocumentNode<llmPolicyViolationTemplateQueryQuery, llmPolicyViolationTemplateQueryQueryVariables>;
+export const unlistLlmPostDocument = _o1(_1,[_o11(_1052,_1053,_1453,[_1279,_o12(_1054,_1455,_1058)],_o5(_7,[_o10(_8,_1453,[_916,_o8(_636,_1454,_1455)])]))]) as unknown as DocumentNode<unlistLlmPostMutation, unlistLlmPostMutationVariables>;
+export const unapproveUserLlmPolicyViolationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"unapproveUserLlmPolicyViolation"),_1265,_o5(_7,[_o7(_8,_1266,_1215,_o5(_7,[_o6(_8,_270,_68)]))])),_62]) as unknown as DocumentNode<unapproveUserLlmPolicyViolationMutation, unapproveUserLlmPolicyViolationMutationVariables>;
+export const markAsReadOrUnreadDocument = _o1(_1,[_o11(_1052,_1053,_1456,[_1176,_o12(_1054,_1457,_1083)],_o5(_7,[_o10(_8,_1456,[_916,_o8(_636,_98,_1457)])]))]) as unknown as DocumentNode<markAsReadOrUnreadMutation, markAsReadOrUnreadMutationVariables>;
+export const updatePostMoveToDraftDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostMoveToDraftDropdownItem"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostMoveToDraftDropdownItemMutation, updatePostMoveToDraftDropdownItemMutationVariables>;
+export const updatePostMoveToFrontpageDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostMoveToFrontpageDropdownItem"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostMoveToFrontpageDropdownItemMutation, updatePostMoveToFrontpageDropdownItemMutationVariables>;
+export const updatePostResyncRssDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostResyncRssDropdownItem"),_1218,_1460),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<updatePostResyncRssDropdownItemMutation, updatePostResyncRssDropdownItemMutationVariables>;
+export const getRssPostChangesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getRssPostChanges"),_1446,_o5(_7,[_o7(_8,_o3(_3,"RssPostChanges"),_917,_o5(_7,[_o4(_8,_o3(_3,"isChanged")),_o4(_8,_o3(_3,"newHtml")),_o4(_8,_o3(_3,"htmlDiff"))]))]))]) as unknown as DocumentNode<getRssPostChangesQuery, getRssPostChangesQueryVariables>;
+export const updateUserShortformDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserShortformDropdownItem"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserShortformDropdownItemMutation, updateUserShortformDropdownItemMutationVariables>;
+export const setPostSuggestedForCurationSuggestCuratedDropdownItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"setPostSuggestedForCurationSuggestCuratedDropdownItem"),_1283,_o5(_7,[_o7(_8,_1461,_1285,_745)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<setPostSuggestedForCurationSuggestCuratedDropdownItemMutation, setPostSuggestedForCurationSuggestCuratedDropdownItemMutationVariables>;
+export const setIsHiddenDocument = _o1(_1,[_o11(_1052,_1053,_1462,[_1279,_o12(_1054,_1464,_1084)],_o5(_7,[_o7(_8,_1462,[_916,_o8(_636,_1463,_1464)],_1307)])),_62,_230,_1001]) as unknown as DocumentNode<setIsHiddenMutation, setIsHiddenMutationVariables>;
+export const multiPostCKPostEditorQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostCKPostEditorQuery"),_1196,_1465),_23]) as unknown as DocumentNode<multiPostCKPostEditorQueryQuery, multiPostCKPostEditorQueryQueryVariables>;
+export const sendNewDialogueMessageNotificationDocument = _o1(_1,[_o11(_1052,_1053,_1466,[_1279,_o12(_1054,_1468,_1058)],_o5(_7,[_o10(_8,_1466,[_916,_o8(_636,_1467,_1468)])]))]) as unknown as DocumentNode<sendNewDialogueMessageNotificationMutation, sendNewDialogueMessageNotificationMutationVariables>;
+export const updatePostEditTitleDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostEditTitle"),_1218,_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_o6(_8,_270,_308)]))])),_23]) as unknown as DocumentNode<updatePostEditTitleMutation, updatePostEditTitleMutationVariables>;
+export const multiRevisionPostVersionHistoryQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionPostVersionHistoryQuery"),_1204,_1469),_650,_62,_764]) as unknown as DocumentNode<multiRevisionPostVersionHistoryQueryQuery, multiRevisionPostVersionHistoryQueryQueryVariables>;
+export const PostVersionHistoryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostVersionHistory"),_1292,_o5(_7,[_o7(_8,_1470,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_237,_656]))]))])),_230,_650]) as unknown as DocumentNode<PostVersionHistoryQuery, PostVersionHistoryQueryVariables>;
+export const revertPostToRevisionDocument = _o1(_1,[_o11(_1052,_1053,_1471,[_1279,_o12(_1054,_1473,_1058)],_o5(_7,[_o7(_8,_1471,[_916,_o8(_636,_1472,_1473)],_1458)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<revertPostToRevisionMutation, revertPostToRevisionMutationVariables>;
+export const PresenceListDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PresenceList"),_1292,_1475),_62]) as unknown as DocumentNode<PresenceListQuery, PresenceListQueryVariables>;
+export const multiRevisionTagVersionHistoryQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionTagVersionHistoryQuery"),_1204,_1469),_650,_62,_764]) as unknown as DocumentNode<multiRevisionTagVersionHistoryQueryQuery, multiRevisionTagVersionHistoryQueryQueryVariables>;
+export const TagVersionHistoryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagVersionHistory"),_1292,_o5(_7,[_o7(_8,_1470,_1072,_o5(_7,[_o6(_8,_1073,_238)]))])),_230]) as unknown as DocumentNode<TagVersionHistoryQuery, TagVersionHistoryQueryVariables>;
+export const revertToRevisionDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"revertToRevision"),[_1140,_o12(_1054,_1477,_1058),_1478],_o5(_7,[_o7(_8,_o3(_3,"revertTagToRevision"),[_639,_o8(_636,_1476,_1477)],_1479)])),_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_864]) as unknown as DocumentNode<revertToRevisionMutation, revertToRevisionMutationVariables>;
+export const createElicitQuestionCreateClaimDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createElicitQuestionCreateClaimDialog"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateElicitQuestionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createElicitQuestion"),_1182,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_467)]))]))])),_471]) as unknown as DocumentNode<createElicitQuestionCreateClaimDialogMutation, createElicitQuestionCreateClaimDialogMutationVariables>;
+export const LlmModelOptionsDocument = _o1(_1,[_o18(_1052,_498,_1480,_o5(_7,[_o4(_8,_1480)]))]) as unknown as DocumentNode<LlmModelOptionsQuery, LlmModelOptionsQueryVariables>;
+export const ConvertDocumentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ConvertDocument"),[_o12(_1054,_1481,_1394),_o12(_1054,_1483,_1057)],_o5(_7,[_o10(_8,_o3(_3,"convertDocument"),[_1484,_1485])]))]) as unknown as DocumentNode<ConvertDocumentQuery, ConvertDocumentQueryVariables>;
+export const FMCrosspostControlDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"FMCrosspostControl"),_1292,_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_1012)]))]))])),_1013]) as unknown as DocumentNode<FMCrosspostControlQuery, FMCrosspostControlQueryVariables>;
+export const unlinkCrossposterDocument = _o1(_1,[_o18(_1052,_1053,_1486,_o5(_7,[_o4(_8,_1486)]))]) as unknown as DocumentNode<unlinkCrossposterMutation, unlinkCrossposterMutationVariables>;
+export const ImageUploadDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ImageUpload"),_1292,_1475),_62]) as unknown as DocumentNode<ImageUploadQuery, ImageUploadQueryVariables>;
+export const multiPodcastEpisodePodcastEpisodeInputQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPodcastEpisodePodcastEpisodeInputQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"PodcastEpisodeSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"podcastEpisodes"),_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_569)])),_859]))])),_570]) as unknown as DocumentNode<multiPodcastEpisodePodcastEpisodeInputQueryQuery, multiPodcastEpisodePodcastEpisodeInputQueryQueryVariables>;
+export const multiPodcastPodcastEpisodeInputQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPodcastPodcastEpisodeInputQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"PodcastSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"podcasts"),_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_571)])),_859]))])),_572]) as unknown as DocumentNode<multiPodcastPodcastEpisodeInputQueryQuery, multiPodcastPodcastEpisodeInputQueryQueryVariables>;
+export const createPodcastEpisodePodcastEpisodeInputDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPodcastEpisodePodcastEpisodeInput"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreatePodcastEpisodeDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createPodcastEpisode"),_1182,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_564)]))]))])),_568]) as unknown as DocumentNode<createPodcastEpisodePodcastEpisodeInputMutation, createPodcastEpisodePodcastEpisodeInputMutationVariables>;
+export const multiLocalgroupSelectLocalgroupQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLocalgroupSelectLocalgroupQuery"),_1487,_o5(_7,[_o7(_8,_1488,_1193,_o5(_7,[_o6(_8,_1090,_1011),_859]))])),_62,_510]) as unknown as DocumentNode<multiLocalgroupSelectLocalgroupQueryQuery, multiLocalgroupSelectLocalgroupQueryQueryVariables>;
+export const SequencesListEditorItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequencesListEditorItem"),_1292,_o5(_7,[_o7(_8,_660,_1072,_1489)])),_234,_62,_230,_243]) as unknown as DocumentNode<SequencesListEditorItemQuery, SequencesListEditorItemQueryVariables>;
+export const SingleTagItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SingleTagItem"),_1292,_1490),_154]) as unknown as DocumentNode<SingleTagItemQuery, SingleTagItemQueryVariables>;
+export const SingleUsersItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SingleUsersItem"),_1292,_1491),_62,_230,_970]) as unknown as DocumentNode<SingleUsersItemQuery, SingleUsersItemQueryVariables>;
+export const TagSelectDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagSelect"),_1292,_1490),_154]) as unknown as DocumentNode<TagSelectQuery, TagSelectQueryVariables>;
+export const MultiPostAnalyticsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MultiPostAnalyticsQuery"),[_1492,_1494,_1417,_o12(_1054,_1496,_1083),_1118],_o5(_7,[_o7(_8,_o3(_3,"MultiPostAnalytics"),[_1186,_1497,_1418,_o8(_636,_1495,_1496),_1121],_o5(_7,[_o6(_8,_254,_o5(_7,[_10,_14,_12,_28,_1498,_o4(_8,_o3(_3,"uniqueViews")),_1499,_o4(_8,_o3(_3,"meanReadingTime")),_52,_1500])),_859]))]))]) as unknown as DocumentNode<MultiPostAnalyticsQueryQuery, MultiPostAnalyticsQueryQueryVariables>;
+export const AnalyticsSeriesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AnalyticsSeriesQuery"),[_1492,_1494,_1502,_1504],_o5(_7,[_o7(_8,_o3(_3,"AnalyticsSeries"),[_1186,_1497,_1505,_1506],_o5(_7,[_1188,_1498,_1499,_52,_1500]))]))]) as unknown as DocumentNode<AnalyticsSeriesQueryQuery, AnalyticsSeriesQueryQueryVariables>;
+export const multiBookmarkuseBookmarkQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiBookmarkuseBookmarkQuery"),_1296,_o5(_7,[_o7(_8,_1297,_1193,_o5(_7,[_o6(_8,_1090,_1507),_859]))])),_84]) as unknown as DocumentNode<multiBookmarkuseBookmarkQueryQuery, multiBookmarkuseBookmarkQueryQueryVariables>;
+export const SetIsBookmarkedMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SetIsBookmarkedMutation"),[_o12(_1054,_1226,_o13(_1056,_o4(_5,_o3(_3,"SetIsBookmarkedInput"))))],_o5(_7,[_o7(_8,_o3(_3,"setIsBookmarked"),_1227,_o5(_7,[_o6(_8,_270,_1507)]))])),_84]) as unknown as DocumentNode<SetIsBookmarkedMutationMutation, SetIsBookmarkedMutationMutationVariables>;
+export const reviewVotesForPostAndUserDocument = _o1(_1,[_o11(_1052,_498,_1508,[_1279,_1144],_o5(_7,[_o7(_8,_1509,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1508,_o14(_1066,[_1510,_1147]))])),_1139],_o5(_7,[_o6(_8,_1090,_619)]))]))]) as unknown as DocumentNode<reviewVotesForPostAndUserQuery, reviewVotesForPostAndUserQueryVariables>;
+export const UserExpandFrontpageSectionDocument = _o1(_1,[_o11(_1052,_1053,_1511,[_o12(_1054,_1513,_1058),_o12(_1054,_1515,_1084)],_o5(_7,[_o10(_8,_1511,[_o8(_636,_1512,_1513),_o8(_636,_1514,_1515)])]))]) as unknown as DocumentNode<UserExpandFrontpageSectionMutation, UserExpandFrontpageSectionMutationVariables>;
+export const multiTagfilterSettingsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagfilterSettingsQuery"),_1517,_1519),_154]) as unknown as DocumentNode<multiTagfilterSettingsQueryQuery, multiTagfilterSettingsQueryQueryVariables>;
+export const initiateConversationDocument = _o1(_1,[_o11(_1052,_1053,_1520,[_o12(_1054,_1521,_1172),_1289,_o12(_1054,_1522,_1083)],_o5(_7,[_o7(_8,_1520,[_o8(_636,_352,_1521),_717,_o8(_636,_353,_1522)],_1523)])),_354]) as unknown as DocumentNode<initiateConversationMutation, initiateConversationMutationVariables>;
+export const markConversationReadDocument = _o1(_1,[_o11(_1052,_1053,_1524,_1527,_o5(_7,[_o10(_8,_1524,_1529)]))]) as unknown as DocumentNode<markConversationReadMutation, markConversationReadMutationVariables>;
+export const multiCommentModerationSidebarQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentModerationSidebarQuery"),_1198,_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_o6(_8,_1090,_459),_859]))])),_154,_62,_180,_23,_213,_420,_453]) as unknown as DocumentNode<multiCommentModerationSidebarQueryQuery, multiCommentModerationSidebarQueryQueryVariables>;
+export const multiSubscriptionuseNotifyMeQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSubscriptionuseNotifyMeQuery"),_1530,_1533),_825]) as unknown as DocumentNode<multiSubscriptionuseNotifyMeQueryQuery, multiSubscriptionuseNotifyMeQueryQueryVariables>;
+export const createSubscriptionuseNotifyMeDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSubscriptionuseNotifyMe"),_1534,_1535),_825]) as unknown as DocumentNode<createSubscriptionuseNotifyMeMutation, createSubscriptionuseNotifyMeMutationVariables>;
+export const PostAnalyticsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostAnalyticsQuery"),_1446,_o5(_7,[_o7(_8,_o3(_3,"PostAnalytics"),_917,_o5(_7,[_o4(_8,_o3(_3,"allViews")),_1536,_o4(_8,_o3(_3,"uniqueClientViews10Sec")),_o4(_8,_o3(_3,"medianReadingTime")),_o4(_8,_o3(_3,"uniqueClientViews5Min")),_o6(_8,_o3(_3,"uniqueClientViewsSeries"),_o5(_7,[_1188,_1536]))]))]))]) as unknown as DocumentNode<PostAnalyticsQueryQuery, PostAnalyticsQueryQueryVariables>;
+export const PostsPreviewTooltipSingleDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsPreviewTooltipSingle"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsPreviewTooltipSingleQuery, PostsPreviewTooltipSingleQueryVariables>;
+export const multiPostusePublishedPostsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostusePublishedPostsQuery"),_1196,_1540),_23,_135,_62,_144,_154,_180,_188,_420,_230,_368,_423,_433,_439,_451]) as unknown as DocumentNode<multiPostusePublishedPostsQueryQuery, multiPostusePublishedPostsQueryQueryVariables>;
+export const increasePostViewCountMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"increasePostViewCountMutation"),_1541,_o5(_7,[_o10(_8,_o3(_3,"increasePostViewCount"),_917)]))]) as unknown as DocumentNode<increasePostViewCountMutationMutation, increasePostViewCountMutationMutationVariables>;
+export const markPostCommentsReadDocument = _o1(_1,[_o11(_1052,_1053,_1542,_1446,_o5(_7,[_o10(_8,_1542,_917)]))]) as unknown as DocumentNode<markPostCommentsReadMutation, markPostCommentsReadMutationVariables>;
+export const RefreshDbSettingsDocument = _o1(_1,[_o18(_1052,_1053,_1543,_o5(_7,[_o4(_8,_1543)]))]) as unknown as DocumentNode<RefreshDbSettingsMutation, RefreshDbSettingsMutationVariables>;
+export const multiModerationTemplateRejectContentDialogQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModerationTemplateRejectContentDialogQuery"),_1544,_1545),_230,_275,_533]) as unknown as DocumentNode<multiModerationTemplateRejectContentDialogQueryQuery, multiModerationTemplateRejectContentDialogQueryQueryVariables>;
+export const rejectPostMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"rejectPostMutation"),_1218,_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_o6(_8,_270,_458)]))])),_23,_135,_62,_144,_154,_180,_188,_420,_230,_368,_423,_433,_439,_451]) as unknown as DocumentNode<rejectPostMutationMutation, rejectPostMutationMutationVariables>;
+export const rejectCommentMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"rejectCommentMutation"),_1246,_1546),_154,_62,_180,_23,_213]) as unknown as DocumentNode<rejectCommentMutationMutation, rejectCommentMutationMutationVariables>;
+export const multiMultiDocumentuseTagOrLensQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiMultiDocumentuseTagOrLensQuery"),_1547,_o5(_7,[_o7(_8,_1548,_1193,_o5(_7,[_o6(_8,_1090,_797),_859]))])),_541,_230,_275,_777,_785,_789,_154,_62,_234,_243,_771,_774,_782,_793]) as unknown as DocumentNode<multiMultiDocumentuseTagOrLensQueryQuery, multiMultiDocumentuseTagOrLensQueryQueryVariables>;
+export const UnreadNotificationCountQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"UnreadNotificationCountQuery"),_o5(_7,[_o6(_8,_o3(_3,"unreadNotificationCounts"),_o5(_7,[_o4(_8,_o3(_3,"unreadNotifications")),_o4(_8,_o3(_3,"unreadPrivateMessages")),_o4(_8,_o3(_3,"faviconBadgeNumber")),_o4(_8,_o3(_3,"checkedAt"))]))]))]) as unknown as DocumentNode<UnreadNotificationCountQueryQuery, UnreadNotificationCountQueryQueryVariables>;
+export const updateUseruseUpdateCurrentUserDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUseruseUpdateCurrentUser"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUseruseUpdateCurrentUserMutation, updateUseruseUpdateCurrentUserMutationVariables>;
+export const updateUseruseUpdateGlossaryPinnedStateDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUseruseUpdateGlossaryPinnedState"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUseruseUpdateGlossaryPinnedStateMutation, updateUseruseUpdateGlossaryPinnedStateMutationVariables>;
+export const UserClientIdsInfoQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserClientIdsInfoQuery"),[_1492],_o5(_7,[_o7(_8,_30,_1256,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_947)]))]))])),_948]) as unknown as DocumentNode<UserClientIdsInfoQueryQuery, UserClientIdsInfoQueryQueryVariables>;
+export const multiJargonTermGlossaryEditFormQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiJargonTermGlossaryEditFormQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"JargonTermSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_1549,_1193,_o5(_7,[_o6(_8,_1090,_1550),_859]))])),_230,_275,_483]) as unknown as DocumentNode<multiJargonTermGlossaryEditFormQueryQuery, multiJargonTermGlossaryEditFormQueryQueryVariables>;
+export const updateJargonTermGlossaryEditForm1Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateJargonTermGlossaryEditForm1"),_1551,_1553),_230,_275,_483]) as unknown as DocumentNode<updateJargonTermGlossaryEditForm1Mutation, updateJargonTermGlossaryEditForm1MutationVariables>;
+export const updatePostGlossaryEditFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostGlossaryEditForm"),_1218,_1460),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<updatePostGlossaryEditFormMutation, updatePostGlossaryEditFormMutationVariables>;
+export const getNewJargonTermsDocument = _o1(_1,[_o11(_1052,_1053,_1554,[_1279,_o12(_1054,_1556,_1057),_o12(_1054,_1558,_1057),_o12(_1054,_1560,_1057),_o12(_1054,_1562,_1057),_o12(_1054,_1564,_1057)],_o5(_7,[_o7(_8,_1554,[_916,_o8(_636,_1555,_1556),_o8(_636,_1557,_1558),_o8(_636,_1559,_1560),_o8(_636,_1561,_1562),_o8(_636,_1563,_1564)],_1550)])),_230,_275,_483]) as unknown as DocumentNode<getNewJargonTermsMutation, getNewJargonTermsMutationVariables>;
+export const multiPostGlossaryEditorPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostGlossaryEditorPageQuery"),_1565,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_1339),_859]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<multiPostGlossaryEditorPageQueryQuery, multiPostGlossaryEditorPageQueryQueryVariables>;
+export const updateJargonTermJargonEditorRowDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateJargonTermJargonEditorRow"),_1551,_1553),_230,_275,_483]) as unknown as DocumentNode<updateJargonTermJargonEditorRowMutation, updateJargonTermJargonEditorRowMutationVariables>;
+export const updateJargonTermJargonTermFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateJargonTermJargonTermForm"),_1551,_1553),_230,_275,_483]) as unknown as DocumentNode<updateJargonTermJargonTermFormMutation, updateJargonTermJargonTermFormMutationVariables>;
+export const createJargonTermJargonTermFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createJargonTermJargonTermForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateJargonTermDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createJargonTerm"),_1182,_1552)])),_230,_275,_483]) as unknown as DocumentNode<createJargonTermJargonTermFormMutation, createJargonTermJargonTermFormMutationVariables>;
+export const getPostsWithApprovedJargonDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getPostsWithApprovedJargon"),_1566,_o5(_7,[_o7(_8,_o3(_3,"PostsWithApprovedJargon"),_1347,_o5(_7,[_o6(_8,_1090,_o5(_7,[_209,_o6(_8,_1549,_1550)]))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_230,_275,_203,_483]) as unknown as DocumentNode<getPostsWithApprovedJargonQuery, getPostsWithApprovedJargonQueryVariables>;
+export const multiCommentAutocompleteModelSettingsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentAutocompleteModelSettingsQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentAutocompleteModelSettingsQueryQuery, multiCommentAutocompleteModelSettingsQueryQueryVariables>;
+export const multiPostAutocompleteModelSettingsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostAutocompleteModelSettingsQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostAutocompleteModelSettingsQueryQuery, multiPostAutocompleteModelSettingsQueryQueryVariables>;
+export const multiLlmConversationLlmChatWrapperQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLlmConversationLlmChatWrapperQuery"),_1569,_o5(_7,[_o7(_8,_1570,_1193,_o5(_7,[_o6(_8,_1090,_1571),_859]))])),_486]) as unknown as DocumentNode<multiLlmConversationLlmChatWrapperQueryQuery, multiLlmConversationLlmChatWrapperQueryQueryVariables>;
+export const updateLlmConversationLlmChatWrapperDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateLlmConversationLlmChatWrapper"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateLlmConversationDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateLlmConversation"),_1215,_o5(_7,[_o6(_8,_270,_1571)]))])),_486]) as unknown as DocumentNode<updateLlmConversationLlmChatWrapperMutation, updateLlmConversationLlmChatWrapperMutationVariables>;
+export const LlmChatWrapperDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LlmChatWrapper"),_1292,_1572),_486,_492,_495]) as unknown as DocumentNode<LlmChatWrapperQuery, LlmChatWrapperQueryVariables>;
+export const multiLlmConversationLlmConversationsViewingPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLlmConversationLlmConversationsViewingPageQuery"),_1569,_o5(_7,[_o7(_8,_1570,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_487)])),_859]))])),_486,_62,_489]) as unknown as DocumentNode<multiLlmConversationLlmConversationsViewingPageQueryQuery, multiLlmConversationLlmConversationsViewingPageQueryQueryVariables>;
+export const LlmConversationsViewingPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LlmConversationsViewingPage"),_1292,_1572),_486,_492,_495]) as unknown as DocumentNode<LlmConversationsViewingPageQuery, LlmConversationsViewingPageQueryVariables>;
+export const LlmRunPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LlmRunPageQuery"),[_o12(_1054,_1573,_1058)],_o5(_7,[_o7(_8,_o3(_3,"llmRun"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1573)]))],_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_501)]))]))])),_500,_505]) as unknown as DocumentNode<LlmRunPageQueryQuery, LlmRunPageQueryQueryVariables>;
+export const LlmRunPageCommentQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LlmRunPageCommentQuery"),_1292,_o5(_7,[_o7(_8,_215,_1323,_1316)])),_154,_62,_180]) as unknown as DocumentNode<LlmRunPageCommentQueryQuery, LlmRunPageCommentQueryQueryVariables>;
+export const updateUserLayoutDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserLayout"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserLayoutMutation, updateUserLayoutMutationVariables>;
+export const HocuspocusAuthQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HocuspocusAuthQuery"),_1159,_1165)]) as unknown as DocumentNode<HocuspocusAuthQueryQuery, HocuspocusAuthQueryQueryVariables>;
+export const GetReviewResultsTableDataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GetReviewResultsTableData"),[_1575],_o5(_7,[_o7(_8,_o3(_3,"ReviewResultsTableData"),[_1576],_o5(_7,[_755,_o6(_8,_1090,_o5(_7,[_o4(_8,_o3(_3,"rank")),_14,_o4(_8,_o3(_3,"postUrl")),_o4(_8,_o3(_3,"authorName")),_o4(_8,_o3(_3,"coauthorNames")),_o4(_8,_1306)]))]))]))]) as unknown as DocumentNode<GetReviewResultsTableDataQuery, GetReviewResultsTableDataQueryVariables>;
+export const CrossSiteLinkPreviewWithImageDimensionsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CrossSiteLinkPreviewWithImageDimensionsQuery"),_1581,_o5(_7,[_o7(_8,_1582,[_1583,_1584,_o8(_636,_1585,_1087)],_o5(_7,[_14,_43,_1586,_1587,_170,_379,_88,_1588,_1589]))]))]) as unknown as DocumentNode<CrossSiteLinkPreviewWithImageDimensionsQueryQuery, CrossSiteLinkPreviewWithImageDimensionsQueryQueryVariables>;
+export const CrossSiteLinkPreviewDebugQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CrossSiteLinkPreviewDebugQuery"),_1581,_o5(_7,[_o7(_8,_1582,[_1583,_1584,_o8(_636,_1585,_1149)],_o5(_7,[_14,_43,_1586,_1587,_170,_379,_88,_1588,_1589,_o4(_8,_o3(_3,"debugTitleSource")),_o4(_8,_o3(_3,"debugImageSource")),_o4(_8,_o3(_3,"debugHtmlSource"))]))]))]) as unknown as DocumentNode<CrossSiteLinkPreviewDebugQueryQuery, CrossSiteLinkPreviewDebugQueryQueryVariables>;
+export const SequencePreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequencePreview"),_1592,_o5(_7,[_o7(_8,_660,_1593,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_63)]))]))])),_62,_72]) as unknown as DocumentNode<SequencePreviewQuery, SequencePreviewQueryVariables>;
+export const PostLinkPreviewCommentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostLinkPreviewComment"),_1592,_o5(_7,[_o7(_8,_215,_1593,_1316)])),_154,_62,_180]) as unknown as DocumentNode<PostLinkPreviewCommentQuery, PostLinkPreviewCommentQueryVariables>;
+export const PostLinkPreviewPostDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostLinkPreviewPost"),_1592,_o5(_7,[_o7(_8,_206,_1593,_1537)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostLinkPreviewPostQuery, PostLinkPreviewPostQueryVariables>;
+export const ArbitalPageRequestDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ArbitalPageRequest"),[_o12(_1054,_1594,_1058)],_o5(_7,[_o7(_8,_o3(_3,"ArbitalPageData"),[_o8(_636,_o3(_3,"pageAlias"),_1594)],_o5(_7,[_14,_170]))]))]) as unknown as DocumentNode<ArbitalPageRequestQuery, ArbitalPageRequestQueryVariables>;
+export const UserLinkPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserLinkPreview"),_1136,_o5(_7,[_o7(_8,_293,[_1142,_1139,_1253],_1595)])),_62]) as unknown as DocumentNode<UserLinkPreviewQuery, UserLinkPreviewQueryVariables>;
+export const multiUserCommunityMapQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserCommunityMapQuery"),_1192,_o5(_7,[_o7(_8,_293,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_949)])),_859]))])),_956]) as unknown as DocumentNode<multiUserCommunityMapQueryQuery, multiUserCommunityMapQueryQueryVariables>;
+export const multiLocalgroupCommunityMapQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLocalgroupCommunityMapQuery"),_1487,_1597),_62,_510,_230,_513]) as unknown as DocumentNode<multiLocalgroupCommunityMapQueryQuery, multiLocalgroupCommunityMapQueryQueryVariables>;
+export const multiPostCommunityMapQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostCommunityMapQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostCommunityMapQueryQuery, multiPostCommunityMapQueryQueryVariables>;
+export const updateLocalgroupGroupFormDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateLocalgroupGroupFormDialog"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateLocalgroupDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateLocalgroup"),_1215,_1600)])),_62,_510,_230,_513]) as unknown as DocumentNode<updateLocalgroupGroupFormDialogMutation, updateLocalgroupGroupFormDialogMutationVariables>;
+export const createLocalgroupGroupFormDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createLocalgroupGroupFormDialog"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateLocalgroupDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createLocalgroup"),_1182,_1600)])),_62,_510,_230,_513]) as unknown as DocumentNode<createLocalgroupGroupFormDialogMutation, createLocalgroupGroupFormDialogMutationVariables>;
+export const GroupFormDialogDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GroupFormDialog"),_1292,_o5(_7,[_o7(_8,_1167,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_514)]))]))])),_62,_510,_230,_275,_515]) as unknown as DocumentNode<GroupFormDialogQuery, GroupFormDialogQueryVariables>;
+export const multiPostLocalGroupPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostLocalGroupPageQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostLocalGroupPageQueryQuery, multiPostLocalGroupPageQueryQueryVariables>;
+export const LocalGroupPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LocalGroupPage"),_1292,_o5(_7,[_o7(_8,_1167,_1601,_1602)])),_62,_510,_230,_513]) as unknown as DocumentNode<LocalGroupPageQuery, LocalGroupPageQueryVariables>;
+export const multiSubscriptionLocalGroupSubscribersQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSubscriptionLocalGroupSubscribersQuery"),_1530,_o5(_7,[_o7(_8,_1531,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_826)])),_859]))])),_62,_827]) as unknown as DocumentNode<multiSubscriptionLocalGroupSubscribersQueryQuery, multiSubscriptionLocalGroupSubscribersQueryQueryVariables>;
+export const multiLocalgroupLocalGroupsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLocalgroupLocalGroupsListQuery"),_1487,_1597),_62,_510,_230,_513]) as unknown as DocumentNode<multiLocalgroupLocalGroupsListQueryQuery, multiLocalgroupLocalGroupsListQueryQueryVariables>;
+export const SetPersonalMapLocationDialogDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SetPersonalMapLocationDialog"),_1292,_1604),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<SetPersonalMapLocationDialogQuery, SetPersonalMapLocationDialogQueryVariables>;
+export const multiPostTabNavigationEventsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostTabNavigationEventsListQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostTabNavigationEventsListQueryQuery, multiPostTabNavigationEventsListQueryQueryVariables>;
+export const multiMessageConversationContentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiMessageConversationContentsQuery"),_1605,_1606),_62,_359]) as unknown as DocumentNode<multiMessageConversationContentsQueryQuery, multiMessageConversationContentsQueryQueryVariables>;
+export const updateConversationInboxNavigationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateConversationInboxNavigation"),_1607,_1610),_354,_62,_359,_363]) as unknown as DocumentNode<updateConversationInboxNavigationMutation, updateConversationInboxNavigationMutationVariables>;
+export const multiMessageConversationPreviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiMessageConversationPreviewQuery"),_1605,_1606),_62,_359]) as unknown as DocumentNode<multiMessageConversationPreviewQueryQuery, multiMessageConversationPreviewQueryQueryVariables>;
+export const singleMessageConversationPreviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"singleMessageConversationPreviewQuery"),_1292,_o5(_7,[_o7(_8,_559,_1328,_o5(_7,[_o6(_8,_1073,_362)]))])),_62,_359]) as unknown as DocumentNode<singleMessageConversationPreviewQueryQuery, singleMessageConversationPreviewQueryQueryVariables>;
+export const ConversationPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ConversationPreview"),_1292,_o5(_7,[_o7(_8,_460,_1072,_o5(_7,[_o6(_8,_1073,_1609)]))])),_354,_62,_359,_363]) as unknown as DocumentNode<ConversationPreviewQuery, ConversationPreviewQueryVariables>;
+export const updateConversationConversationTitleEditFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateConversationConversationTitleEditForm"),_1607,_1610),_354,_62,_359,_363]) as unknown as DocumentNode<updateConversationConversationTitleEditFormMutation, updateConversationConversationTitleEditFormMutationVariables>;
+export const multiConversationFriendlyInboxQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiConversationFriendlyInboxQuery"),_1611,_o5(_7,[_o7(_8,_1612,_1193,_o5(_7,[_o6(_8,_1090,_1613),_859]))])),_354,_62,_359,_363,_366]) as unknown as DocumentNode<multiConversationFriendlyInboxQueryQuery, multiConversationFriendlyInboxQueryQueryVariables>;
+export const FriendlyInboxDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"FriendlyInbox"),_1292,_o5(_7,[_o7(_8,_460,_1072,_o5(_7,[_o6(_8,_1073,_1613)]))])),_354,_62,_359,_363,_366]) as unknown as DocumentNode<FriendlyInboxQuery, FriendlyInboxQueryVariables>;
+export const MessageUserGetUserBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MessageUserGetUserBySlug"),_1136,_1617),_62]) as unknown as DocumentNode<MessageUserGetUserBySlugQuery, MessageUserGetUserBySlugQueryVariables>;
+export const createMessageMessagesNewFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createMessageMessagesNewForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateMessageDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createMessage"),_1182,_o5(_7,[_o6(_8,_270,_362)]))])),_62,_359]) as unknown as DocumentNode<createMessageMessagesNewFormMutation, createMessageMessagesNewFormMutationVariables>;
+export const MessagesNewFormDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MessagesNewForm"),_1292,_o5(_7,[_o7(_8,_1449,_1072,_1452)])),_230,_275,_533]) as unknown as DocumentNode<MessagesNewFormQuery, MessagesNewFormQueryVariables>;
+export const updateModerationTemplateModerationTemplateFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateModerationTemplateModerationTemplateForm"),_1618,_1620),_230,_275,_533]) as unknown as DocumentNode<updateModerationTemplateModerationTemplateFormMutation, updateModerationTemplateModerationTemplateFormMutationVariables>;
+export const createModerationTemplateModerationTemplateFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createModerationTemplateModerationTemplateForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateModerationTemplateDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createModerationTemplate"),_1182,_1619)])),_230,_275,_533]) as unknown as DocumentNode<createModerationTemplateModerationTemplateFormMutation, createModerationTemplateModerationTemplateFormMutationVariables>;
+export const multiModerationTemplateModerationTemplatesPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModerationTemplateModerationTemplatesPageQuery"),_1544,_1545),_230,_275,_533]) as unknown as DocumentNode<multiModerationTemplateModerationTemplatesPageQueryQuery, multiModerationTemplateModerationTemplatesPageQueryQueryVariables>;
+export const PreviewNarrationNamePronunciationMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"PreviewNarrationNamePronunciationMutation"),[_1144,_o12(_1054,_1622,_1058)],_o5(_7,[_o10(_8,_o3(_3,"previewNarrationNamePronunciation"),[_1186,_o8(_636,_1621,_1622)])]))]) as unknown as DocumentNode<PreviewNarrationNamePronunciationMutationMutation, PreviewNarrationNamePronunciationMutationMutationVariables>;
+export const NarrationOptionsQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"NarrationOptionsQuery"),_o5(_7,[_o6(_8,_o3(_3,"narrationOptions"),_o5(_7,[_1624,_o6(_8,_o3(_3,"adminOptions"),_o5(_7,[_1624,_o6(_8,_o3(_3,"models"),_o5(_7,[_1625,_131]))]))]))]))]) as unknown as DocumentNode<NarrationOptionsQueryQuery, NarrationOptionsQueryQueryVariables>;
+export const NarrationSelectableVoicesQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"NarrationSelectableVoicesQuery"),_o5(_7,[_o6(_8,_o3(_3,"narrationSelectableVoices"),_1623)]))]) as unknown as DocumentNode<NarrationSelectableVoicesQueryQuery, NarrationSelectableVoicesQueryQueryVariables>;
+export const PrepareNarrationMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"PrepareNarrationMutation"),_1446,_o5(_7,[_o7(_8,_o3(_3,"prepareNarration"),_917,_1626)])),_550]) as unknown as DocumentNode<PrepareNarrationMutationMutation, PrepareNarrationMutationMutationVariables>;
+export const PrepareCommentNarrationMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"PrepareCommentNarrationMutation"),_1349,_o5(_7,[_o7(_8,_o3(_3,"prepareCommentNarration"),_1440,_1626)])),_550]) as unknown as DocumentNode<PrepareCommentNarrationMutationMutation, PrepareCommentNarrationMutationMutationVariables>;
+export const GenerateNarrationSegmentAudioMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"GenerateNarrationSegmentAudioMutation"),[_o12(_1054,_1627,_1058),_1630],_o5(_7,[_o7(_8,_o3(_3,"generateNarrationSegmentAudio"),[_o8(_636,_552,_1627),_1631],_1632)])),_555]) as unknown as DocumentNode<GenerateNarrationSegmentAudioMutationMutation, GenerateNarrationSegmentAudioMutationMutationVariables>;
+export const AlignNarrationRecordingMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"AlignNarrationRecordingMutation"),[_1635],_o5(_7,[_o7(_8,_o3(_3,"alignNarrationRecording"),[_1636],_o5(_7,[_o4(_25,_546)]))])),_548]) as unknown as DocumentNode<AlignNarrationRecordingMutationMutation, AlignNarrationRecordingMutationMutationVariables>;
+export const NarrationSegmentAudiosQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NarrationSegmentAudiosQuery"),[_1635,_1630],_o5(_7,[_o7(_8,_o3(_3,"narrationSegmentAudios"),[_1636,_1631],_1632)])),_555]) as unknown as DocumentNode<NarrationSegmentAudiosQueryQuery, NarrationSegmentAudiosQueryQueryVariables>;
+export const CommentOnYourDraftNotificationHoverDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentOnYourDraftNotificationHover"),_1292,_o5(_7,[_o7(_8,_206,_1072,_1637)])),_23]) as unknown as DocumentNode<CommentOnYourDraftNotificationHoverQuery, CommentOnYourDraftNotificationHoverQueryVariables>;
+export const GenerateAiDigestEmailSamplesMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"GenerateAiDigestEmailSamplesMutation"),[_1640,_1643,_1268],_o5(_7,[_o10(_8,_1269,[_1644,_1645,_1270])]))]) as unknown as DocumentNode<GenerateAiDigestEmailSamplesMutationMutation, GenerateAiDigestEmailSamplesMutationMutationVariables>;
+export const DigestPreviewReaderQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"DigestPreviewReaderQuery"),[_1640],_o5(_7,[_o7(_8,_293,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1141,_o14(_1066,[_o8(_1067,_11,_1639)]))])),_1139,_1253],_1647)]))]) as unknown as DocumentNode<DigestPreviewReaderQueryQuery, DigestPreviewReaderQueryQueryVariables>;
+export const AiDigestEmailSamplesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AiDigestEmailSamplesQuery"),[_o12(_1054,_1648,_1058),_1118],_o5(_7,[_o7(_8,_1258,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1259,_o14(_1066,[_o8(_1067,_1260,_1648)]))])),_1121,_1253],_1261)])),_77]) as unknown as DocumentNode<AiDigestEmailSamplesQueryQuery, AiDigestEmailSamplesQueryQueryVariables>;
+export const ClearAiDigestEmailSampleHistoryMutationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ClearAiDigestEmailSampleHistoryMutation"),[_1640,_1273],_o5(_7,[_o10(_8,_1274,[_1644,_1275])]))]) as unknown as DocumentNode<ClearAiDigestEmailSampleHistoryMutationMutation, ClearAiDigestEmailSampleHistoryMutationMutationVariables>;
+export const AiDigestEmailSamplePreviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AiDigestEmailSamplePreviewQuery"),_1264,_o5(_7,[_o7(_8,_o3(_3,"AiDigestEmailSamplePreview"),[_o8(_636,_1262,_1263)],_o5(_7,[_o6(_8,_376,_1649),_554,_o6(_8,_o3(_3,"calls"),_o5(_7,[_o4(_8,_o3(_3,"purpose")),_1625,_o4(_8,_o3(_3,"promptVersion")),_503,_o4(_8,_1650),_o4(_8,_o3(_3,"inputTokenCount")),_o4(_8,_o3(_3,"outputTokenCount")),_o4(_8,_o3(_3,"uncachedInputTokenCount")),_o4(_8,_o3(_3,"cacheReadInputTokenCount")),_o4(_8,_o3(_3,"cacheWriteInputTokenCount")),_o4(_8,_o3(_3,"costUsd")),_o6(_8,_o3(_3,"toolCalls"),_o5(_7,[_497,_o4(_8,_1065)]))]))]))]))]) as unknown as DocumentNode<AiDigestEmailSamplePreviewQueryQuery, AiDigestEmailSamplePreviewQueryQueryVariables>;
+export const EmailPreviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailPreviewQuery"),[_o12(_1054,_1652,_1493),_1176],_o5(_7,[_o7(_8,_o3(_3,"EmailPreview"),[_o8(_636,_1651,_1652),_916],_1649)]))]) as unknown as DocumentNode<EmailPreviewQueryQuery, EmailPreviewQueryQueryVariables>;
+export const SendEmailPreviewToSelfDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SendEmailPreviewToSelf"),_1228,_o5(_7,[_o7(_8,_1229,_1227,_o5(_7,[_1230,_88,_377]))]))]) as unknown as DocumentNode<SendEmailPreviewToSelfMutation, SendEmailPreviewToSelfMutationVariables>;
+export const multiNotificationNotificationsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiNotificationNotificationsListQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"NotificationSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"notifications"),_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_556)])),_859]))])),_561]) as unknown as DocumentNode<multiNotificationNotificationsListQueryQuery, multiNotificationNotificationsListQueryQueryVariables>;
+export const NotificationsMenuButtonDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NotificationsMenuButton"),_1292,_1653),_941]) as unknown as DocumentNode<NotificationsMenuButtonQuery, NotificationsMenuButtonQueryVariables>;
+export const TagRelNotificationItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagRelNotificationItem"),_1292,_1654),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027]) as unknown as DocumentNode<TagRelNotificationItemQuery, TagRelNotificationItemQueryVariables>;
+export const TypoSuggestionHoverQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TypoSuggestionHoverQuery"),[_o12(_1054,_1656,_1057)],_o5(_7,[_o7(_8,_o3(_3,"typoSuggestion"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1656)]))],_o5(_7,[_o6(_8,_1073,_1657)]))])),_62,_909]) as unknown as DocumentNode<TypoSuggestionHoverQueryQuery, TypoSuggestionHoverQueryQueryVariables>;
+export const acceptTypoSuggestionFromHoverDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"acceptTypoSuggestionFromHover"),[_1658,_o12(_1054,_1660,_o13(_1056,_o4(_5,_o3(_3,"TypoAcceptMode"))))],_o5(_7,[_o7(_8,_o3(_3,"acceptTypoSuggestion"),[_1661,_o8(_636,_1659,_1660)],_1657)])),_62,_909]) as unknown as DocumentNode<acceptTypoSuggestionFromHoverMutation, acceptTypoSuggestionFromHoverMutationVariables>;
+export const rejectTypoSuggestionFromHoverDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"rejectTypoSuggestionFromHover"),[_1658],_o5(_7,[_o7(_8,_o3(_3,"rejectTypoSuggestion"),[_1661],_1657)])),_62,_909]) as unknown as DocumentNode<rejectTypoSuggestionFromHoverMutation, rejectTypoSuggestionFromHoverMutationVariables>;
+export const multiUserAdminPaymentsPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserAdminPaymentsPageQuery"),_1192,_1195),_62,_230,_970]) as unknown as DocumentNode<multiUserAdminPaymentsPageQueryQuery, multiUserAdminPaymentsPageQueryQueryVariables>;
+export const updateUserEditPaymentInfoPageDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserEditPaymentInfoPage"),_1265,_1662),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<updateUserEditPaymentInfoPageMutation, updateUserEditPaymentInfoPageMutationVariables>;
+export const AddToCalendarButtonDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AddToCalendarButton"),_1292,_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_646)]))]))])),_648]) as unknown as DocumentNode<AddToCalendarButtonQuery, AddToCalendarButtonQueryVariables>;
+export const getClaudeAccessLinkDocument = _o1(_1,[_o18(_1052,_1053,_1663,_o5(_7,[_o4(_8,_1663)]))]) as unknown as DocumentNode<getClaudeAccessLinkMutation, getClaudeAccessLinkMutationVariables>;
+export const multiPostCurrentOpenThreadPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostCurrentOpenThreadPageQuery"),_1196,_1465),_23]) as unknown as DocumentNode<multiPostCurrentOpenThreadPageQueryQuery, multiPostCurrentOpenThreadPageQueryQueryVariables>;
+export const multiPostDraftsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostDraftsListQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostDraftsListQueryQuery, multiPostDraftsListQueryQueryVariables>;
+export const updatePostDraftsListDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostDraftsList"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostDraftsListMutation, updatePostDraftsListMutationVariables>;
+export const latestGoogleDocMetadataSidebarDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"latestGoogleDocMetadataSidebar"),_1446,_o5(_7,[_o10(_8,_o3(_3,"latestGoogleDocMetadata"),_917)]))]) as unknown as DocumentNode<latestGoogleDocMetadataSidebarQuery, latestGoogleDocMetadataSidebarQueryVariables>;
+export const ImportGoogleDocSidebarDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ImportGoogleDocSidebar"),[_o12(_1054,_1665,_1058),_1176],_o5(_7,[_o7(_8,_o3(_3,"ImportGoogleDoc"),[_o8(_636,_1664,_1665),_916],_319)])),_23,_135]) as unknown as DocumentNode<ImportGoogleDocSidebarMutation, ImportGoogleDocSidebarMutationVariables>;
+export const ConvertDocumentEditorTypeDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ConvertDocumentEditorType"),[_1062,_o12(_1054,_1156,_o13(_1056,_o4(_5,_o3(_3,"ConvertibleCollectionName")))),_1667,_o12(_1054,_1481,_1668),_o12(_1054,_1483,_1058)],_o5(_7,[_o10(_8,_o3(_3,"convertDocumentEditorType"),[_1161,_1160,_1669,_1484,_1485])]))]) as unknown as DocumentNode<ConvertDocumentEditorTypeMutation, ConvertDocumentEditorTypeMutationVariables>;
+export const updatePostExternalPostImporterDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostExternalPostImporter"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostExternalPostImporterMutation, updatePostExternalPostImporterMutationVariables>;
+export const createCommentExternalPostImporterDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createCommentExternalPostImporter"),_1221,_1224),_154,_62,_180]) as unknown as DocumentNode<createCommentExternalPostImporterMutation, createCommentExternalPostImporterMutationVariables>;
+export const importUrlAsDraftPostDocument = _o1(_1,[_o11(_1052,_1053,_1670,[_1578],_o5(_7,[_o7(_8,_1670,[_1583],_o5(_7,[_o4(_8,_o3(_3,"alreadyExists")),_o6(_8,_206,_o5(_7,[_10,_12,_14,_491,_87,_28,_48,_o4(_8,_o3(_3,"modifiedAt")),_20,_15,_21]))]))]))]) as unknown as DocumentNode<importUrlAsDraftPostMutation, importUrlAsDraftPostMutationVariables>;
+export const FeedPostsHighlightDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"FeedPostsHighlight"),_1292,_1671),_645]) as unknown as DocumentNode<FeedPostsHighlightQuery, FeedPostsHighlightQueryVariables>;
+export const getRecombeeLatestPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getRecombeeLatestPosts"),_1672,_o5(_7,[_o7(_8,_o3(_3,"RecombeeLatestPosts"),_1673,_1674)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getRecombeeLatestPostsQuery, getRecombeeLatestPostsQueryVariables>;
+export const getRecombeeHybridPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getRecombeeHybridPosts"),_1672,_o5(_7,[_o7(_8,_o3(_3,"RecombeeHybridPosts"),_1673,_1674)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getRecombeeHybridPostsQuery, getRecombeeHybridPostsQueryVariables>;
+export const getClassicFrontpagePostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getClassicFrontpagePosts"),_1672,_o5(_7,[_o7(_8,_o3(_3,"ClassicFrontpagePosts"),_1673,_1674)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getClassicFrontpagePostsQuery, getClassicFrontpagePostsQueryVariables>;
+export const multiPostLWPostsByVoteQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostLWPostsByVoteQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostLWPostsByVoteQueryQuery, multiPostLWPostsByVoteQueryQueryVariables>;
+export const createPostNewDialogueDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPostNewDialogueDialog"),_1675,_1677),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<createPostNewDialogueDialogMutation, createPostNewDialogueDialogMutationVariables>;
+export const multiPostPingbacksListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostPingbacksListQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostPingbacksListQueryQuery, multiPostPingbacksListQueryQueryVariables>;
+export const updatePostPostFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostPostForm"),_1218,_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_1679,_o4(_8,_o3(_3,"crosspostUpdateWarning"))]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_706]) as unknown as DocumentNode<updatePostPostFormMutation, updatePostPostFormMutationVariables>;
+export const createPostPostFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPostPostForm"),_1675,_o5(_7,[_o7(_8,_1676,_1182,_o5(_7,[_1679]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_706]) as unknown as DocumentNode<createPostPostFormMutation, createPostPostFormMutationVariables>;
+export const multiUserMostValuablePostPostMostValuableCheckboxQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserMostValuablePostPostMostValuableCheckboxQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"UserMostValuablePostSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"userMostValuablePosts"),_1193,_o5(_7,[_o6(_8,_1090,_1680),_859]))])),_911]) as unknown as DocumentNode<multiUserMostValuablePostPostMostValuableCheckboxQueryQuery, multiUserMostValuablePostPostMostValuableCheckboxQueryQueryVariables>;
+export const updateUserMostValuablePostPostMostValuableCheckboxDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserMostValuablePostPostMostValuableCheckbox"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateUserMostValuablePostDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateUserMostValuablePost"),_1215,_1681)])),_911]) as unknown as DocumentNode<updateUserMostValuablePostPostMostValuableCheckboxMutation, updateUserMostValuablePostPostMostValuableCheckboxMutationVariables>;
+export const createUserMostValuablePostPostMostValuableCheckboxDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createUserMostValuablePostPostMostValuableCheckbox"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateUserMostValuablePostDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createUserMostValuablePost"),_1182,_1681)])),_911]) as unknown as DocumentNode<createUserMostValuablePostPostMostValuableCheckboxMutation, createUserMostValuablePostPostMostValuableCheckboxMutationVariables>;
+export const multiPostPostsByVoteQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostPostsByVoteQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostPostsByVoteQueryQuery, multiPostPostsByVoteQueryQueryVariables>;
+export const multiVotePostsByVoteWrapperQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiVotePostsByVoteWrapperQuery"),_1305,_o5(_7,[_o7(_8,_1306,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_1034])),_859]))])),_1032]) as unknown as DocumentNode<multiVotePostsByVoteWrapperQueryQuery, multiVotePostsByVoteWrapperQueryQueryVariables>;
+export const multiRevisionPostsCompareRevisionsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionPostsCompareRevisionsQuery"),_1204,_1682),_650,_62,_766]) as unknown as DocumentNode<multiRevisionPostsCompareRevisionsQueryQuery, multiRevisionPostsCompareRevisionsQueryQueryVariables>;
+export const PostsCompareRevisionsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsCompareRevisions"),_1684,_o5(_7,[_o7(_8,_206,_1072,_1685)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691,_234,_243,_668,_576,_579,_670,_674,_676,_678,_680,_696]) as unknown as DocumentNode<PostsCompareRevisionsQuery, PostsCompareRevisionsQueryVariables>;
+export const multiCommentPostsDialogItemNewCommentsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentPostsDialogItemNewCommentsListQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsDialogItemNewCommentsListQueryQuery, multiCommentPostsDialogItemNewCommentsListQueryQueryVariables>;
+export const PostsEditFormUserDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsEditFormUser"),[_1157,_o12(_1054,_921,_1083)],_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_919),_o4(_8,_o3(_3,"hasApprovedContent"))]))]))])),_922]) as unknown as DocumentNode<PostsEditFormUserQuery, PostsEditFormUserQueryVariables>;
+export const LinkSharingEditQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LinkSharingEditQuery"),[_1279,_o12(_1054,_1158,_1058),_1338],_o5(_7,[_o7(_8,_o3(_3,"getLinkSharedPost"),[_916,_1162],_1339)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<LinkSharingEditQueryQuery, LinkSharingEditQueryQueryVariables>;
+export const PostsGroupDetailsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsGroupDetails"),_1292,_o5(_7,[_o7(_8,_1167,_1072,_1602)])),_62,_510,_230,_513]) as unknown as DocumentNode<PostsGroupDetailsQuery, PostsGroupDetailsQueryVariables>;
+export const PostsHighlightDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsHighlight"),_1292,_1671),_645]) as unknown as DocumentNode<PostsHighlightQuery, PostsHighlightQueryVariables>;
+export const multiCommentPostsItemNewCommentsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentPostsItemNewCommentsListQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsItemNewCommentsListQueryQuery, multiCommentPostsItemNewCommentsListQueryQueryVariables>;
+export const LatestDialogueMessagesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LatestDialogueMessages"),[_o12(_1054,_1687,_1058),_o12(_1054,_1688,_1183)],_o5(_7,[_o10(_8,_o3(_3,"latestDialogueMessages"),[_o8(_636,_1686,_1687),_o8(_636,_o3(_3,"numMessages"),_1688)])]))]) as unknown as DocumentNode<LatestDialogueMessagesQuery, LatestDialogueMessagesQueryVariables>;
+export const PostsItemWrapperDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsItemWrapper"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsItemWrapperQuery, PostsItemWrapperQueryVariables>;
+export const FrontpagePostScoreBreakdownDocument = _o1(_1,[_o11(_1052,_498,_1689,[_1279,_o12(_1054,_1407,_1668),_o12(_1054,_1691,_1080)],_o5(_7,[_o7(_8,_1689,[_916,_1409,_o8(_636,_1690,_1691)],_o5(_7,[_o4(_8,_o3(_3,"filteredScore")),_o6(_8,_o3(_3,"additiveTerms"),_1692),_o6(_8,_o3(_3,"multiplicativeTerms"),_1692),_o4(_8,_o3(_3,"ageHours")),_o4(_8,_o3(_3,"ageOffsetHours")),_o4(_8,_o3(_3,"decayExponent")),_o4(_8,_o3(_3,"decayDivisor")),_o4(_8,_o3(_3,"activityFactor"))]))]))]) as unknown as DocumentNode<FrontpagePostScoreBreakdownQuery, FrontpagePostScoreBreakdownQueryVariables>;
+export const createPostPostsNewFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPostPostsNewForm"),_1675,_1677),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700]) as unknown as DocumentNode<createPostPostsNewFormMutation, createPostPostsNewFormMutationVariables>;
+export const PostsNewForm4Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsNewForm4"),_1292,_1604),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<PostsNewForm4Query, PostsNewForm4QueryVariables>;
+export const PostsNewForm3Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsNewForm3"),_1292,_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_1678)]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_706]) as unknown as DocumentNode<PostsNewForm3Query, PostsNewForm3QueryVariables>;
+export const PostsNewForm2Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsNewForm2"),_1292,_o5(_7,[_o7(_8,_1167,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_516)]))]))])),_517]) as unknown as DocumentNode<PostsNewForm2Query, PostsNewForm2QueryVariables>;
+export const PostsNewForm1Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsNewForm1"),_1693,_1694),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<PostsNewForm1Query, PostsNewForm1QueryVariables>;
+export const PostsNewFormDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsNewForm"),_1292,_1295),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<PostsNewFormQuery, PostsNewFormQueryVariables>;
+export const multiReviewWinnerBestOfLessWrongAnnouncementQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewWinnerBestOfLessWrongAnnouncementQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"ReviewWinnerSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"reviewWinners"),_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_760)])),_859]))])),_761]) as unknown as DocumentNode<multiReviewWinnerBestOfLessWrongAnnouncementQueryQuery, multiReviewWinnerBestOfLessWrongAnnouncementQueryQueryVariables>;
+export const createSplashArtCoordinateImageCropPreviewDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSplashArtCoordinateImageCropPreview"),_1695,_o5(_7,[_o7(_8,_1696,_1182,_o5(_7,[_o6(_8,_270,_o5(_7,[_578]))]))])),_576]) as unknown as DocumentNode<createSplashArtCoordinateImageCropPreviewMutation, createSplashArtCoordinateImageCropPreviewMutationVariables>;
+export const createSplashArtCoordinatePostWithArtGridDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSplashArtCoordinatePostWithArtGrid"),_1695,_1697),_576,_579]) as unknown as DocumentNode<createSplashArtCoordinatePostWithArtGridMutation, createSplashArtCoordinatePostWithArtGridMutationVariables>;
+export const upscaleReviewWinnerArtPostWithArtGridDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"upscaleReviewWinnerArtPostWithArtGrid"),_1699,_o5(_7,[_o7(_8,_o3(_3,"upscaleReviewWinnerArt"),_1700,_672)])),_576,_579,_670]) as unknown as DocumentNode<upscaleReviewWinnerArtPostWithArtGridMutation, upscaleReviewWinnerArtPostWithArtGridMutationVariables>;
+export const multiCommentReviewPillContainerQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentReviewPillContainerQuery"),_1198,_1701),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentReviewPillContainerQueryQuery, multiCommentReviewPillContainerQueryQueryVariables>;
+export const flipSplashArtImageDocument = _o1(_1,[_o11(_1052,_1053,_1702,_1699,_o5(_7,[_o10(_8,_1702,_1700)]))]) as unknown as DocumentNode<flipSplashArtImageMutation, flipSplashArtImageMutationVariables>;
+export const multiReviewWinnerArtSplashImageEditingOptionsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewWinnerArtSplashImageEditingOptionsQuery"),_1703,_1704),_576,_579,_670]) as unknown as DocumentNode<multiReviewWinnerArtSplashImageEditingOptionsQueryQuery, multiReviewWinnerArtSplashImageEditingOptionsQueryQueryVariables>;
+export const PostsPageWrapper1Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsPageWrapper1"),[_1157,_1683,_1338],_o5(_7,[_o7(_8,_206,_1601,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_681)]))]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_658,_234,_243,_668,_576,_579,_670,_674,_676,_678,_680,_687]) as unknown as DocumentNode<PostsPageWrapper1Query, PostsPageWrapper1QueryVariables>;
+export const PostsPageWrapperDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsPageWrapper"),_1684,_o5(_7,[_o7(_8,_206,_1601,_1685)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691,_234,_243,_668,_576,_579,_670,_674,_676,_678,_680,_696]) as unknown as DocumentNode<PostsPageWrapperQuery, PostsPageWrapperQueryVariables>;
+export const PostsRevisionsListDocument = _o1(_1,[_o11(_1052,_498,_707,_1292,_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_707)]))]))])),_650,_708]) as unknown as DocumentNode<PostsRevisionsListQuery, PostsRevisionsListQueryVariables>;
+export const RegisterRSVPDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RegisterRSVP"),[_1176,_1706,_1708,_o12(_1054,_1710,_1083),_o12(_1054,_1711,_1057)],_o5(_7,[_o7(_8,_o3(_3,"RSVPToEvent"),[_916,_1712,_1713,_o8(_636,_1709,_1710),_o8(_636,_504,_1711)],_1434)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<RegisterRSVPMutation, RegisterRSVPMutationVariables>;
+export const CancelRSVPToEventDocument = _o1(_1,[_o11(_1052,_1053,_1714,[_1176,_1706,_1492],_o5(_7,[_o7(_8,_1714,[_916,_1712,_1186],_1434)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<CancelRSVPToEventMutation, CancelRSVPToEventMutationVariables>;
+export const RestoreRSVPToEventDocument = _o1(_1,[_o11(_1052,_1053,_1715,[_1279,_o12(_1054,_1717,_o13(_1056,_o4(_5,_o3(_3,"RSVPInput"))))],_o5(_7,[_o7(_8,_1715,[_916,_o8(_636,_1716,_1717)],_1434)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<RestoreRSVPToEventMutation, RestoreRSVPToEventMutationVariables>;
+export const LWPostsPreviewTooltip1Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"LWPostsPreviewTooltip1"),[_1157,_o12(_1054,_736,_1057)],_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_734)]))]))])),_737]) as unknown as DocumentNode<LWPostsPreviewTooltip1Query, LWPostsPreviewTooltip1QueryVariables>;
+export const LWPostsPreviewTooltipDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LWPostsPreviewTooltip"),_1374,_1375),_733]) as unknown as DocumentNode<LWPostsPreviewTooltipQuery, LWPostsPreviewTooltipQueryVariables>;
+export const PostsPreviewTooltipSingle4Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsPreviewTooltipSingle4"),_1292,_1654),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027]) as unknown as DocumentNode<PostsPreviewTooltipSingle4Query, PostsPreviewTooltipSingle4QueryVariables>;
+export const PostsPreviewTooltipSingle3Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsPreviewTooltipSingle3"),_1292,_1317),_154,_62,_180]) as unknown as DocumentNode<PostsPreviewTooltipSingle3Query, PostsPreviewTooltipSingle3QueryVariables>;
+export const PostsSingleWithoutSlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsSingleWithoutSlug"),_1292,_o5(_7,[_o7(_8,_206,_1601,_1637)])),_23]) as unknown as DocumentNode<PostsSingleWithoutSlugQuery, PostsSingleWithoutSlugQueryVariables>;
+export const multiPostPostsTimeBlockQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostPostsTimeBlockQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostPostsTimeBlockQueryQuery, multiPostPostsTimeBlockQueryQueryVariables>;
+export const createCommentDialogueSubmitDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createCommentDialogueSubmit"),_1221,_o5(_7,[_o7(_8,_1222,_1182,_o5(_7,[_o6(_8,_270,_1325)]))])),_154,_62,_180,_230,_275,_322]) as unknown as DocumentNode<createCommentDialogueSubmitMutation, createCommentDialogueSubmitMutationVariables>;
+export const PostsEditFormPostDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsEditFormPost"),_1693,_1694),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<PostsEditFormPostQuery, PostsEditFormPostQueryVariables>;
+export const multiCommentPostsPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentPostsPageQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentPostsPageQueryQuery, multiCommentPostsPageQueryQueryVariables>;
+export const postCommentsThreadQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"postCommentsThreadQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<postCommentsThreadQueryQuery, postCommentsThreadQueryQueryVariables>;
+export const multiPostusePostQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostusePostQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostusePostQueryQuery, multiPostusePostQueryQueryVariables>;
+export const postsListWithVotesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"postsListWithVotes"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<postsListWithVotesQuery, postsListWithVotesQueryVariables>;
+export const postsListTagWithVotesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"postsListTagWithVotes"),[_1125,_1118,_1191,_1718],_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_642)])),_859]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_634,_643]) as unknown as DocumentNode<postsListTagWithVotesQuery, postsListTagWithVotesQueryVariables>;
+export const RapidPostingConfirmationRecentPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"RapidPostingConfirmationRecentPosts"),_1719,_o5(_7,[_o7(_8,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1146,_o14(_1066,[_1147,_1152,_1720]))])),_1103],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_28,_16,_113]))]))]))]) as unknown as DocumentNode<RapidPostingConfirmationRecentPostsQuery, RapidPostingConfirmationRecentPostsQueryVariables>;
+export const multiCommentQuickTakesSectionQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentQuickTakesSectionQuery"),_1198,_1201),_154,_62,_180,_23,_310,_314]) as unknown as DocumentNode<multiCommentQuickTakesSectionQueryQuery, multiCommentQuickTakesSectionQueryQueryVariables>;
+export const multiPostRecentDiscussionThreadsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostRecentDiscussionThreadsListQuery"),[_1125,_1118,_1191,_1153,_1398,_1289],_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_1399),_859]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_719]) as unknown as DocumentNode<multiPostRecentDiscussionThreadsListQueryQuery, multiPostRecentDiscussionThreadsListQueryQueryVariables>;
+export const CuratedAndPopularThisWeekDocument = _o1(_1,[_o11(_1052,_498,_1721,[_1118,_1289],_o5(_7,[_o7(_8,_1721,[_1121,_717],_1430)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<CuratedAndPopularThisWeekQuery, CuratedAndPopularThisWeekQueryVariables>;
+export const multiPostRecommendationsSamplePageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostRecommendationsSamplePageQuery"),_1196,_1568),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<multiPostRecommendationsSamplePageQueryQuery, multiPostRecommendationsSamplePageQueryQueryVariables>;
+export const observeRecommendationDocument = _o1(_1,[_o11(_1052,_1053,_1722,_1446,_o5(_7,[_o10(_8,_1722,_917)]))]) as unknown as DocumentNode<observeRecommendationMutation, observeRecommendationMutationVariables>;
+export const clickRecommendationDocument = _o1(_1,[_o11(_1052,_1053,_1723,_1446,_o5(_7,[_o10(_8,_1723,_917)]))]) as unknown as DocumentNode<clickRecommendationMutation, clickRecommendationMutationVariables>;
+export const ContinueReadingQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"ContinueReadingQuery"),_o5(_7,[_o6(_8,_o3(_3,"ContinueReading"),_o5(_7,[_o6(_8,_660,_1203),_o6(_8,_1064,_o5(_7,[_o4(_25,_296)])),_o6(_8,_667,_208),_o4(_8,_o3(_3,"numRead")),_o4(_8,_o3(_3,"numTotal")),_o4(_8,_o3(_3,"lastReadTime"))]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_811,_298,_203]) as unknown as DocumentNode<ContinueReadingQueryQuery, ContinueReadingQueryQueryVariables>;
+export const dismissRecommendationDocument = _o1(_1,[_o11(_1052,_1053,_1724,_1541,_o5(_7,[_o10(_8,_1724,_917)]))]) as unknown as DocumentNode<dismissRecommendationMutation, dismissRecommendationMutationVariables>;
+export const RecommendationsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"RecommendationsQuery"),_1727,_1728),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_234,_230,_243,_597]) as unknown as DocumentNode<RecommendationsQueryQuery, RecommendationsQueryQueryVariables>;
+export const SaveResearchEnvironmentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SaveResearchEnvironment"),[_1526,_o12(_1054,_1730,_1084)],_o5(_7,[_o7(_8,_o3(_3,"saveResearchEnvironment"),[_1528,_o8(_636,_1729,_1730)],_o5(_7,[_o6(_8,_270,_1731)]))]))]) as unknown as DocumentNode<SaveResearchEnvironmentMutation, SaveResearchEnvironmentMutationVariables>;
+export const MintDevPreviewUrlDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"MintDevPreviewUrl"),_1527,_o5(_7,[_o7(_8,_o3(_3,"mintDevPreviewUrl"),_1529,_o5(_7,[_87]))]))]) as unknown as DocumentNode<MintDevPreviewUrlMutation, MintDevPreviewUrlMutationVariables>;
+export const ResearchSandboxRunningDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchSandboxRunning"),_1527,_o5(_7,[_o10(_8,_o3(_3,"researchSandboxRunning"),_1529)]))]) as unknown as DocumentNode<ResearchSandboxRunningQuery, ResearchSandboxRunningQueryVariables>;
+export const ConversationChatViewInfoDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ConversationChatViewInfo"),_1527,_o5(_7,[_o7(_8,_1732,_1733,_1734)]))]) as unknown as DocumentNode<ConversationChatViewInfoQuery, ConversationChatViewInfoQueryVariables>;
+export const ContinueResearchConversationFromChatViewDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ContinueResearchConversationFromChatView"),_1741,_1743)]) as unknown as DocumentNode<ContinueResearchConversationFromChatViewMutation, ContinueResearchConversationFromChatViewMutationVariables>;
+export const CancelResearchConversationFromChatViewDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"CancelResearchConversationFromChatView"),_1527,_1744)]) as unknown as DocumentNode<CancelResearchConversationFromChatViewMutation, CancelResearchConversationFromChatViewMutationVariables>;
+export const ResearchDocumentQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchDocumentQuery"),_1063,_o5(_7,[_o7(_8,_o3(_3,"researchDocument"),_1323,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_o6(_8,_36,_o5(_7,[_170,_272]))]))]))]))]) as unknown as DocumentNode<ResearchDocumentQueryQuery, ResearchDocumentQueryQueryVariables>;
+export const FireDocumentConversationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"FireDocumentConversation"),[_1526,_1747,_1740,_1737,_o12(_1054,_1749,_1057),_o12(_1054,_1751,_1057)],_o5(_7,[_o7(_8,_o3(_3,"fireResearchConversation"),[_o8(_636,_1065,_o14(_1066,[_o8(_1067,_357,_1525),_1752,_o8(_1067,_1753,_o3("EnumValue",_1367)),_o8(_1067,_1738,_1739),_o8(_1067,_1735,_1736),_o8(_1067,_1748,_1749),_o8(_1067,_1750,_1751)]))],_1742)]))]) as unknown as DocumentNode<FireDocumentConversationMutation, FireDocumentConversationMutationVariables>;
+export const ProjectCommentsDocumentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProjectCommentsDocumentsQuery"),_1754,_o5(_7,[_o7(_8,_1755,_1759,_o5(_7,[_o6(_8,_1090,_232)]))]))]) as unknown as DocumentNode<ProjectCommentsDocumentsQueryQuery, ProjectCommentsDocumentsQueryQueryVariables>;
+export const CreateResearchDocumentSidebarDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"CreateResearchDocumentSidebar"),[_1747,_1761],_o5(_7,[_o7(_8,_o3(_3,"createResearchDocument"),[_o8(_636,_270,_o14(_1066,[_1752,_1762]))],_o5(_7,[_o6(_8,_270,_1763)]))]))]) as unknown as DocumentNode<CreateResearchDocumentSidebarMutation, CreateResearchDocumentSidebarMutationVariables>;
+export const RenameResearchDocumentSidebarDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RenameResearchDocumentSidebar"),_1764,_o5(_7,[_o7(_8,_1765,_1766,_1767)]))]) as unknown as DocumentNode<RenameResearchDocumentSidebarMutation, RenameResearchDocumentSidebarMutationVariables>;
+export const RenameResearchConversationSidebarDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RenameResearchConversationSidebar"),_1764,_o5(_7,[_o7(_8,_1768,_1766,_1767)]))]) as unknown as DocumentNode<RenameResearchConversationSidebarMutation, RenameResearchConversationSidebarMutationVariables>;
+export const SetResearchDocumentIconDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SetResearchDocumentIcon"),_1771,_o5(_7,[_o7(_8,_1765,_1772,_1774)]))]) as unknown as DocumentNode<SetResearchDocumentIconMutation, SetResearchDocumentIconMutationVariables>;
+export const SetResearchConversationIconDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"SetResearchConversationIcon"),_1771,_o5(_7,[_o7(_8,_1768,_1772,_1774)]))]) as unknown as DocumentNode<SetResearchConversationIconMutation, SetResearchConversationIconMutationVariables>;
+export const ReorderResearchDocumentsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ReorderResearchDocuments"),[_1747,_o12(_1054,_1776,_1172)],_o5(_7,[_o7(_8,_o3(_3,"reorderResearchDocuments"),[_1777,_o8(_636,_1775,_1776)],_1779)]))]) as unknown as DocumentNode<ReorderResearchDocumentsMutation, ReorderResearchDocumentsMutationVariables>;
+export const RenameResearchEnvironmentSidebarDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RenameResearchEnvironmentSidebar"),[_1131,_o12(_1054,_1780,_1058)],_o5(_7,[_o7(_8,_1781,[_1133,_o8(_636,_270,_o14(_1066,[_o8(_1067,_418,_1780)]))],_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_419]))]))]))]) as unknown as DocumentNode<RenameResearchEnvironmentSidebarMutation, RenameResearchEnvironmentSidebarMutationVariables>;
+export const ArchiveResearchDocumentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ArchiveResearchDocument"),_1784,_o5(_7,[_o7(_8,_1765,_1785,_1786)]))]) as unknown as DocumentNode<ArchiveResearchDocumentMutation, ArchiveResearchDocumentMutationVariables>;
+export const ArchiveResearchConversationDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ArchiveResearchConversation"),_1784,_o5(_7,[_o7(_8,_1768,_1785,_1786)]))]) as unknown as DocumentNode<ArchiveResearchConversationMutation, ArchiveResearchConversationMutationVariables>;
+export const ArchiveResearchEnvironmentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ArchiveResearchEnvironment"),_1784,_o5(_7,[_o7(_8,_1781,_1785,_1786)]))]) as unknown as DocumentNode<ArchiveResearchEnvironmentMutation, ArchiveResearchEnvironmentMutationVariables>;
+export const ResearchConversationSidebarStatusesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchConversationSidebarStatuses"),_1754,_o5(_7,[_o7(_8,_o3(_3,"researchConversationSidebarStatuses"),_1787,_o5(_7,[_358,_o4(_8,_o3(_3,"turnActive")),_1788,_o4(_8,_o3(_3,"lastReadAt"))]))]))]) as unknown as DocumentNode<ResearchConversationSidebarStatusesQuery, ResearchConversationSidebarStatusesQueryVariables>;
+export const ResearchProjectListQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"ResearchProjectListQuery"),_o5(_7,[_o7(_8,_o3(_3,"researchProjects"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1173,_1094)])),_o8(_636,_856,_o3(_1102,"100"))],_o5(_7,[_o6(_8,_1090,_1789)]))]))]) as unknown as DocumentNode<ResearchProjectListQueryQuery, ResearchProjectListQueryQueryVariables>;
+export const ResearchClaudeTokenStatusQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchClaudeTokenStatusQuery"),_1719,_o5(_7,[_o7(_8,_30,_1256,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_o4(_8,_o3(_3,"hasClaudeCodeOAuthToken"))]))]))]))]) as unknown as DocumentNode<ResearchClaudeTokenStatusQueryQuery, ResearchClaudeTokenStatusQueryQueryVariables>;
+export const CreateResearchProjectDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"CreateResearchProject"),[_o12(_1054,_1760,_1058),_o12(_1054,_1790,_1057)],_o5(_7,[_o7(_8,_o3(_3,"createResearchProject"),[_o8(_636,_270,_o14(_1066,[_1762,_o8(_1067,_429,_1790)]))],_o5(_7,[_o6(_8,_270,_1789)]))]))]) as unknown as DocumentNode<CreateResearchProjectMutation, CreateResearchProjectMutationVariables>;
+export const ResearchSetClaudeCodeOAuthTokenDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ResearchSetClaudeCodeOAuthToken"),[_o12(_1054,_1791,_1058)],_o5(_7,[_o7(_8,_o3(_3,"setClaudeCodeOAuthToken"),_1793,_1779)]))]) as unknown as DocumentNode<ResearchSetClaudeCodeOAuthTokenMutation, ResearchSetClaudeCodeOAuthTokenMutationVariables>;
+export const AnswerResearchConversationQuestionDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"AnswerResearchConversationQuestion"),[_1526,_o12(_1054,_1795,_1058),_o12(_1054,_1797,_1058)],_o5(_7,[_o7(_8,_o3(_3,"answerResearchConversationQuestion"),[_1528,_o8(_636,_1794,_1795),_o8(_636,_1796,_1797)],_o5(_7,[_1230,_o4(_8,_o3(_3,"expired"))]))]))]) as unknown as DocumentNode<AnswerResearchConversationQuestionMutation, AnswerResearchConversationQuestionMutationVariables>;
+export const ResearchWorkspaceFirstDocumentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchWorkspaceFirstDocument"),_1754,_o5(_7,[_o7(_8,_1755,[_1757,_1139],_1647)]))]) as unknown as DocumentNode<ResearchWorkspaceFirstDocumentQuery, ResearchWorkspaceFirstDocumentQueryVariables>;
+export const EnsureResearchScratchDocumentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"EnsureResearchScratchDocument"),_1754,_o5(_7,[_o7(_8,_o3(_3,"ensureResearchScratchDocument"),_1787,_o5(_7,[_287]))]))]) as unknown as DocumentNode<EnsureResearchScratchDocumentMutation, EnsureResearchScratchDocumentMutationVariables>;
+export const ResearchSandboxDirectoryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchSandboxDirectory"),[_1526,_o12(_1054,_1799,_1057)],_o5(_7,[_o7(_8,_o3(_3,"researchSandboxDirectory"),_1800,_o5(_7,[_1801,_1802,_o6(_8,_o3(_3,"entries"),_o5(_7,[_131,_1803,_1804]))]))]))]) as unknown as DocumentNode<ResearchSandboxDirectoryQuery, ResearchSandboxDirectoryQueryVariables>;
+export const ResearchSandboxFileDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchSandboxFile"),[_1526,_o12(_1054,_1799,_1058)],_o5(_7,[_o7(_8,_o3(_3,"researchSandboxFile"),_1800,_o5(_7,[_1801,_1802,_491,_o4(_8,_o3(_3,"truncated")),_o4(_8,_o3(_3,"binary")),_1804]))]))]) as unknown as DocumentNode<ResearchSandboxFileQuery, ResearchSandboxFileQueryVariables>;
+export const ResearchSandboxStatsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchSandboxStats"),_1527,_o5(_7,[_o7(_8,_o3(_3,"researchSandboxStats"),_1529,_o5(_7,[_1802,_o4(_8,_o3(_3,"cpuPct")),_o4(_8,_o3(_3,"memUsed")),_o4(_8,_o3(_3,"memTotal")),_o4(_8,_o3(_3,"diskUsed")),_o4(_8,_o3(_3,"diskTotal")),_o4(_8,_o3(_3,"hibernatingSince"))]))]))]) as unknown as DocumentNode<ResearchSandboxStatsQuery, ResearchSandboxStatsQueryVariables>;
+export const RestartResearchSandboxDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RestartResearchSandbox"),_1527,_o5(_7,[_o7(_8,_o3(_3,"restartResearchSandbox"),_1529,_o5(_7,[_1802]))]))]) as unknown as DocumentNode<RestartResearchSandboxMutation, RestartResearchSandboxMutationVariables>;
+export const ResearchConversationTranscriptDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchConversationTranscript"),[_1526,_o12(_1054,_1806,_1077),_1118],_o5(_7,[_o7(_8,_o3(_3,"researchConversationTranscript"),[_1528,_1807,_1121],_o5(_7,[_10,_358,_o4(_8,_o3(_3,"seq")),_o4(_8,_o3(_3,"claudeMessageUuid")),_1803,_o4(_8,_o3(_3,"payload")),_48]))]))]) as unknown as DocumentNode<ResearchConversationTranscriptQuery, ResearchConversationTranscriptQueryVariables>;
+export const MarkResearchConversationReadDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"MarkResearchConversationRead"),_1527,_o5(_7,[_o7(_8,_o3(_3,"markResearchConversationRead"),_1529,_o5(_7,[_1230]))]))]) as unknown as DocumentNode<MarkResearchConversationReadMutation, MarkResearchConversationReadMutationVariables>;
+export const ResearchConversationBlockInfoDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchConversationBlockInfo"),_1527,_o5(_7,[_o7(_8,_1732,_1733,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_o4(_8,_o3(_3,"presentationHtml")),_o4(_8,_o3(_3,"userTurnCount"))]))]))]))]) as unknown as DocumentNode<ResearchConversationBlockInfoQuery, ResearchConversationBlockInfoQueryVariables>;
+export const ContinueResearchConversationFromBlockDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"ContinueResearchConversationFromBlock"),_1741,_1743)]) as unknown as DocumentNode<ContinueResearchConversationFromBlockMutation, ContinueResearchConversationFromBlockMutationVariables>;
+export const CancelResearchConversationFromBlockDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"CancelResearchConversationFromBlock"),_1527,_1744)]) as unknown as DocumentNode<CancelResearchConversationFromBlockMutation, CancelResearchConversationFromBlockMutationVariables>;
+export const MentionTypeaheadProjectResourcesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"MentionTypeaheadProjectResourcesQuery"),_1754,_o5(_7,[_o7(_8,_1755,_1759,_o5(_7,[_o6(_8,_1090,_1763)])),_o7(_8,_1808,_1759,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_14,_1788]))]))]))]) as unknown as DocumentNode<MentionTypeaheadProjectResourcesQueryQuery, MentionTypeaheadProjectResourcesQueryQueryVariables>;
+export const ProjectSidebarQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProjectSidebarQuery"),_1754,_o5(_7,[_o7(_8,_o3(_3,"researchProject"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_1746)]))],_1734),_o7(_8,_1755,_1759,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_14,_1773,_o4(_8,_o3(_3,"sortOrder")),_48]))])),_o15(_8,_o3(_3,"archivedDocuments"),_1755,_1809,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_14,_1773,_48]))])),_o7(_8,_1808,_1759,_1810),_o15(_8,_o3(_3,"archivedConversations"),_1808,_1809,_1810)]))]) as unknown as DocumentNode<ProjectSidebarQueryQuery, ProjectSidebarQueryQueryVariables>;
+export const ResearchEnvironmentsByProjectQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ResearchEnvironmentsByProjectQuery"),_1754,_o5(_7,[_o7(_8,_1811,_1759,_1812),_o15(_8,_o3(_3,"archivedEnvironments"),_1811,_1809,_1812)]))]) as unknown as DocumentNode<ResearchEnvironmentsByProjectQueryQuery, ResearchEnvironmentsByProjectQueryQueryVariables>;
+export const multiReviewWinnerArtBestOfLessWrongAdminQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewWinnerArtBestOfLessWrongAdminQuery"),_1703,_1704),_576,_579,_670]) as unknown as DocumentNode<multiReviewWinnerArtBestOfLessWrongAdminQueryQuery, multiReviewWinnerArtBestOfLessWrongAdminQueryQueryVariables>;
+export const BestOfLessWrongAdminDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"BestOfLessWrongAdmin"),_1814),_23,_576,_579,_589,_593]) as unknown as DocumentNode<BestOfLessWrongAdminQuery, BestOfLessWrongAdminQueryVariables>;
+export const FrontpageBestOfLWWidgetDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"FrontpageBestOfLWWidget"),_1292,_1433),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<FrontpageBestOfLWWidgetQuery, FrontpageBestOfLWWidgetQueryVariables>;
+export const GenerateCoverImagesForPostDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"GenerateCoverImagesForPost"),[_1279,_o12(_1054,_1815,_1057)],_o5(_7,[_o7(_8,_o3(_3,"generateCoverImagesForPost"),[_916,_o8(_636,_1650,_1815)],_666)]))]) as unknown as DocumentNode<GenerateCoverImagesForPostMutation, GenerateCoverImagesForPostMutationVariables>;
+export const multiCommentLatestReviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentLatestReviewQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentLatestReviewQueryQuery, multiCommentLatestReviewQueryQueryVariables>;
+export const PostNominatedNotificationDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostNominatedNotification"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostNominatedNotificationQuery, PostNominatedNotificationQueryVariables>;
+export const getPostsUserCommentedOnDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getPostsUserCommentedOn"),_1302,_o5(_7,[_o7(_8,_o3(_3,"PostsUserCommentedOn"),_1304,_o5(_7,[_264]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<getPostsUserCommentedOnQuery, getPostsUserCommentedOnQueryVariables>;
+export const ReviewPredictionPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ReviewPredictionPosts"),[_1575,_1118],_o5(_7,[_o7(_8,_o3(_3,"reviewPredictionPosts"),[_1576,_1121],_o5(_7,[_207,_128,_129]))])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<ReviewPredictionPostsQuery, ReviewPredictionPostsQueryVariables>;
+export const multiPostQuickReviewPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostQuickReviewPageQuery"),_1196,_1817),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_620]) as unknown as DocumentNode<multiPostQuickReviewPageQueryQuery, multiPostQuickReviewPageQueryQueryVariables>;
+export const multiPostQuickReviewPage2022QueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostQuickReviewPage2022Query"),_1196,_1817),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_620]) as unknown as DocumentNode<multiPostQuickReviewPage2022QueryQuery, multiPostQuickReviewPage2022QueryQueryVariables>;
+export const multiReviewVoteReviewAdminDashboardQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewVoteReviewAdminDashboardQuery"),_1818,_o5(_7,[_o7(_8,_1509,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_758)])),_859]))])),_759]) as unknown as DocumentNode<multiReviewVoteReviewAdminDashboardQueryQuery, multiReviewVoteReviewAdminDashboardQueryQueryVariables>;
+export const multiCommentReviewPostCommentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentReviewPostCommentsQuery"),_1198,_1701),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentReviewPostCommentsQueryQuery, multiCommentReviewPostCommentsQueryQueryVariables>;
+export const multiCommentReviewProgressNominationsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentReviewProgressNominationsQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewProgressNominationsQueryQuery, multiCommentReviewProgressNominationsQueryQueryVariables>;
+export const multiCommentReviewProgressReviewsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentReviewProgressReviewsQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewProgressReviewsQueryQuery, multiCommentReviewProgressReviewsQueryQueryVariables>;
+export const multiReviewVoteReviewProgressVotingQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewVoteReviewProgressVotingQuery"),_1818,_1819),_757]) as unknown as DocumentNode<multiReviewVoteReviewProgressVotingQueryQuery, multiReviewVoteReviewProgressVotingQueryQueryVariables>;
+export const multiReviewVoteReviewVotingCanvasQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReviewVoteReviewVotingCanvasQuery"),_1818,_1819),_757]) as unknown as DocumentNode<multiReviewVoteReviewVotingCanvasQueryQuery, multiReviewVoteReviewVotingCanvasQueryQueryVariables>;
+export const GivingSeasonHeartsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GivingSeasonHeartsQuery"),_1823,_o5(_7,[_o7(_8,_o3(_3,"GivingSeasonHearts"),_1825,_1829)]))]) as unknown as DocumentNode<GivingSeasonHeartsQueryQuery, GivingSeasonHeartsQueryQueryVariables>;
+export const AddGivingSeasonHeartDocument = _o1(_1,[_o11(_1052,_1053,_1830,[_1822,_o12(_1054,_1831,_1832),_o12(_1054,_1833,_1832),_o12(_1054,_1834,_1832)],_o5(_7,[_o7(_8,_1830,[_1824,_o8(_636,_1826,_1831),_o8(_636,_1827,_1833),_o8(_636,_1828,_1834)],_1829)]))]) as unknown as DocumentNode<AddGivingSeasonHeartMutation, AddGivingSeasonHeartMutationVariables>;
+export const RemoveGivingSeasonHeartDocument = _o1(_1,[_o11(_1052,_1053,_1835,_1823,_o5(_7,[_o7(_8,_1835,_1825,_1829)]))]) as unknown as DocumentNode<RemoveGivingSeasonHeartMutation, RemoveGivingSeasonHeartMutationVariables>;
+export const ReviewVotingExpandedPostDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ReviewVotingExpandedPost"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<ReviewVotingExpandedPostQuery, ReviewVotingExpandedPostQueryVariables>;
+export const multiPostReviewVotingPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostReviewVotingPageQuery"),_1196,_1817),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_620]) as unknown as DocumentNode<multiPostReviewVotingPageQueryQuery, multiPostReviewVotingPageQueryQueryVariables>;
+export const submitReviewVoteDocument = _o1(_1,[_o11(_1052,_1053,_1836,[_1176,_o12(_1054,_1837,_1077),_o12(_1054,_1839,_1077),_o12(_1054,_1841,_1077),_o12(_1054,_1842,_1057),_o12(_1054,_1574,_1057),_o12(_1054,_1843,_1083)],_o5(_7,[_o7(_8,_1836,[_916,_o8(_636,_616,_1837),_o8(_636,_1838,_1839),_o8(_636,_215,_1842),_o8(_636,_1840,_1841),_1576,_o8(_636,_756,_1843)],_1816)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_620]) as unknown as DocumentNode<submitReviewVoteMutation, submitReviewVoteMutationVariables>;
+export const updateUserReviews2019Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserReviews2019"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserReviews2019Mutation, updateUserReviews2019MutationVariables>;
+export const multiCommentReviewsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentReviewsListQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentReviewsListQueryQuery, multiCommentReviewsListQueryQueryVariables>;
+export const RotatingReviewWinnerSpotlightDisplayDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"RotatingReviewWinnerSpotlightDisplay"),_1292,_o5(_7,[_o7(_8,_1044,_1072,_o5(_7,[_o6(_8,_1073,_1045)]))])),_818,_62,_1042]) as unknown as DocumentNode<RotatingReviewWinnerSpotlightDisplayQuery, RotatingReviewWinnerSpotlightDisplayQueryVariables>;
+export const RotatingReviewWinnerSpotlightDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"RotatingReviewWinnerSpotlight"),_o5(_7,[_o6(_8,_1813,_o5(_7,[_o6(_8,_591,_o5(_7,[_10,_582])),_o6(_8,_1044,_666)]))]))]) as unknown as DocumentNode<RotatingReviewWinnerSpotlightQuery, RotatingReviewWinnerSpotlightQueryVariables>;
+export const multiCommentSingleLineReviewsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentSingleLineReviewsListQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSingleLineReviewsListQueryQuery, multiCommentSingleLineReviewsListQueryQueryVariables>;
+export const multiUserUserReviewsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserUserReviewsQuery"),_1192,_1195),_62,_230,_970]) as unknown as DocumentNode<multiUserUserReviewsQueryQuery, multiUserUserReviewsQueryQueryVariables>;
+export const createSplashArtCoordinateCoordinateEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSplashArtCoordinateCoordinateEditor"),_1695,_1697),_576,_579]) as unknown as DocumentNode<createSplashArtCoordinateCoordinateEditorMutation, createSplashArtCoordinateCoordinateEditorMutationVariables>;
+export const updateRevisionCompareRevisionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateRevisionCompareRevisions"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateRevisionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateRevision"),_1215,_o5(_7,[_o6(_8,_270,_278)]))])),_230,_275]) as unknown as DocumentNode<updateRevisionCompareRevisionsMutation, updateRevisionCompareRevisionsMutationVariables>;
+export const RevisionsDiffDocument = _o1(_1,[_o11(_1052,_498,_1844,[_o12(_1054,_1156,_1058),_1667,_1131,_o12(_1054,_1846,_1057),_o12(_1054,_1848,_1058),_o12(_1054,_1850,_1083)],_o5(_7,[_o10(_8,_1844,[_1160,_1669,_o8(_636,_1129,_1130),_o8(_636,_1845,_1846),_o8(_636,_1847,_1848),_o8(_636,_1849,_1850)])]))]) as unknown as DocumentNode<RevisionsDiffQuery, RevisionsDiffQueryVariables>;
+export const multiRevisionPostsRevisionSelectQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionPostsRevisionSelectQuery"),_1204,_1469),_650,_62,_764]) as unknown as DocumentNode<multiRevisionPostsRevisionSelectQueryQuery, multiRevisionPostsRevisionSelectQueryQueryVariables>;
+export const PostsRevisionSelectDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsRevisionSelect"),_1292,_1435),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611]) as unknown as DocumentNode<PostsRevisionSelectQuery, PostsRevisionSelectQueryVariables>;
+export const multiRevisionTagPageRevisionSelectQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionTagPageRevisionSelectQuery"),_1204,_1682),_650,_62,_766]) as unknown as DocumentNode<multiRevisionTagPageRevisionSelectQueryQuery, multiRevisionTagPageRevisionSelectQueryQueryVariables>;
+export const multiRSSFeedNewFeedButtonQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRSSFeedNewFeedButtonQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"RSSFeedSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"rSSFeeds"),_1193,_o5(_7,[_o6(_8,_1090,_609),_859]))])),_62,_604]) as unknown as DocumentNode<multiRSSFeedNewFeedButtonQueryQuery, multiRSSFeedNewFeedButtonQueryQueryVariables>;
+export const createRSSFeedNewFeedButtonDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createRSSFeedNewFeedButton"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateRSSFeedDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createRSSFeed"),_1182,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_808)]))]))])),_809]) as unknown as DocumentNode<createRSSFeedNewFeedButtonMutation, createRSSFeedNewFeedButtonMutationVariables>;
+export const HomepageCommunityMapDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomepageCommunityMap"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<HomepageCommunityMapQuery, HomepageCommunityMapQueryVariables>;
+export const launchPetrovMissileDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"launchPetrovMissile"),[_o12(_1054,_1852,_1057)],_o5(_7,[_o7(_8,_o3(_3,"PetrovDayLaunchMissile"),[_o8(_636,_1851,_1852)],_o5(_7,[_o4(_8,_1851)]))]))]) as unknown as DocumentNode<launchPetrovMissileMutation, launchPetrovMissileMutationVariables>;
+export const petrovDayLaunchResolversDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"petrovDayLaunchResolvers"),_o5(_7,[_o6(_8,_o3(_3,"PetrovDayCheckIfIncoming"),_o5(_7,[_o4(_8,_o3(_3,"launched")),_48]))]))]) as unknown as DocumentNode<petrovDayLaunchResolversQuery, petrovDayLaunchResolversQueryVariables>;
+export const reviewLibraryWrittenReviewCountQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"reviewLibraryWrittenReviewCountQuery"),_1198,_o5(_7,[_o7(_8,_934,_1193,_1853)]))]) as unknown as DocumentNode<reviewLibraryWrittenReviewCountQueryQuery, reviewLibraryWrittenReviewCountQueryQueryVariables>;
+export const reviewLibraryReviewVoteCountQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"reviewLibraryReviewVoteCountQuery"),_1818,_o5(_7,[_o7(_8,_1509,_1193,_1853)]))]) as unknown as DocumentNode<reviewLibraryReviewVoteCountQueryQuery, reviewLibraryReviewVoteCountQueryQueryVariables>;
+export const meetupMonthQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"meetupMonthQuery"),_o5(_7,[_o7(_8,_o3(_3,"HomepageCommunityEvents"),[_o8(_636,_856,_o3(_1102,"500"))],_o5(_7,[_o6(_8,_1085,_o5(_7,[_10,_952,_954,_115]))]))]))]) as unknown as DocumentNode<meetupMonthQueryQuery, meetupMonthQueryQueryVariables>;
+export const multiPetrovDayActionOptIntoPetrovButtonQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPetrovDayActionOptIntoPetrovButtonQuery"),_1854,_1856),_563]) as unknown as DocumentNode<multiPetrovDayActionOptIntoPetrovButtonQueryQuery, multiPetrovDayActionOptIntoPetrovButtonQueryQueryVariables>;
+export const createPetrovDayActionOptIntoPetrovButtonDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPetrovDayActionOptIntoPetrovButton"),_1857,_1858),_563]) as unknown as DocumentNode<createPetrovDayActionOptIntoPetrovButtonMutation, createPetrovDayActionOptIntoPetrovButtonMutationVariables>;
+export const multiPetrovDayActionPetrovAdminConsoleQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPetrovDayActionPetrovAdminConsoleQuery"),_1854,_1856),_563]) as unknown as DocumentNode<multiPetrovDayActionPetrovAdminConsoleQueryQuery, multiPetrovDayActionPetrovAdminConsoleQueryQueryVariables>;
+export const multiPetrovDayActionPetrovGameWrapperQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPetrovDayActionPetrovGameWrapperQuery"),_1854,_1856),_563]) as unknown as DocumentNode<multiPetrovDayActionPetrovGameWrapperQueryQuery, multiPetrovDayActionPetrovGameWrapperQueryQueryVariables>;
+export const petrov2024checkIfNukedDocument = _o1(_1,[_o18(_1052,_498,_1859,_o5(_7,[_o4(_8,_1859)]))]) as unknown as DocumentNode<petrov2024checkIfNukedQuery, petrov2024checkIfNukedQueryVariables>;
+export const multiPetrovDayActionPetrovLaunchConsoleQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPetrovDayActionPetrovLaunchConsoleQuery"),_1854,_1856),_563]) as unknown as DocumentNode<multiPetrovDayActionPetrovLaunchConsoleQueryQuery, multiPetrovDayActionPetrovLaunchConsoleQueryQueryVariables>;
+export const createPetrovDayActionPetrovLaunchConsoleDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPetrovDayActionPetrovLaunchConsole"),_1857,_1858),_563]) as unknown as DocumentNode<createPetrovDayActionPetrovLaunchConsoleMutation, createPetrovDayActionPetrovLaunchConsoleMutationVariables>;
+export const multiPetrovDayActionPetrovWarningConsoleQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPetrovDayActionPetrovWarningConsoleQuery"),_1854,_1856),_563]) as unknown as DocumentNode<multiPetrovDayActionPetrovWarningConsoleQueryQuery, multiPetrovDayActionPetrovWarningConsoleQueryQueryVariables>;
+export const createPetrovDayActionPetrovWarningConsoleDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createPetrovDayActionPetrovWarningConsole"),_1857,_1858),_563]) as unknown as DocumentNode<createPetrovDayActionPetrovWarningConsoleMutation, createPetrovDayActionPetrovWarningConsoleMutationVariables>;
+export const petrovDay2024ResolversDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"petrovDay2024Resolvers"),_o5(_7,[_o6(_8,_o3(_3,"PetrovDay2024CheckNumberOfIncoming"),_o5(_7,[_o4(_8,_1641)]))]))]) as unknown as DocumentNode<petrovDay2024ResolversQuery, petrovDay2024ResolversQueryVariables>;
+export const HomepageCommunityEventPostsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"HomepageCommunityEventPostsQuery"),_1861,_o5(_7,[_o7(_8,_o3(_3,"HomepageCommunityEventPosts"),_1862,_o5(_7,[_1863]))])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<HomepageCommunityEventPostsQueryQuery, HomepageCommunityEventPostsQueryQueryVariables>;
+export const SequenceAddPostRecentPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequenceAddPostRecentPosts"),[_o12(_1054,_1864,_1124),_o12(_1054,_1865,_1124)],_o5(_7,[_o15(_8,_o3(_3,"drafts"),_254,[_o8(_636,_1068,_1864),_o8(_636,_856,_o3(_1102,"5")),_1253],_1866),_o15(_8,_o3(_3,"published"),_254,[_o8(_636,_1068,_1865),_o8(_636,_856,_o3(_1102,"10")),_1253],_1866)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SequenceAddPostRecentPostsQuery, SequenceAddPostRecentPostsQueryVariables>;
+export const SequenceEditChaptersDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequenceEditChapters"),[_1867,_1118],_o5(_7,[_o7(_8,_258,_1868,_o5(_7,[_o6(_8,_1090,_1869)]))])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<SequenceEditChaptersQuery, SequenceEditChaptersQueryVariables>;
+export const SequenceEditPostRowDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequenceEditPostRow"),_1292,_o5(_7,[_o7(_8,_206,_1601,_1537)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SequenceEditPostRowQuery, SequenceEditPostRowQueryVariables>;
+export const updateSequenceSequenceEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateSequenceSequenceEditor"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateSequenceDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateSequence"),_1215,_o5(_7,[_o6(_8,_270,_1870)]))])),_234,_62,_230,_243,_275,_813]) as unknown as DocumentNode<updateSequenceSequenceEditorMutation, updateSequenceSequenceEditorMutationVariables>;
+export const updateChapterSequenceEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateChapterSequenceEditor"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateChapterDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateChapter"),_1215,_1871)])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<updateChapterSequenceEditorMutation, updateChapterSequenceEditorMutationVariables>;
+export const createChapterSequenceEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createChapterSequenceEditor"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateChapterDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createChapter"),_1182,_1871)])),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282,_275,_285]) as unknown as DocumentNode<createChapterSequenceEditorMutation, createChapterSequenceEditorMutationVariables>;
+export const deleteChapterSequenceEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"deleteChapterSequenceEditor"),[_o12(_1054,_1873,_1058)],_o5(_7,[_o10(_8,_o3(_3,"deleteChapter"),[_o8(_636,_1872,_1873)])]))]) as unknown as DocumentNode<deleteChapterSequenceEditorMutation, deleteChapterSequenceEditorMutationVariables>;
+export const moveSequencePostSequenceEditorDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"moveSequencePostSequenceEditor"),[_1279,_o12(_1054,_1875,_1058),_o12(_1054,_1877,_1058),_o12(_1054,_1879,_1183)],_o5(_7,[_o10(_8,_o3(_3,"moveSequencePost"),[_916,_o8(_636,_1874,_1875),_o8(_636,_1876,_1877),_o8(_636,_1878,_1879)])]))]) as unknown as DocumentNode<moveSequencePostSequenceEditorMutation, moveSequencePostSequenceEditorMutationVariables>;
+export const updateBookBooksFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateBookBooksForm"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateBookDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateBook"),_1215,_1880)])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265]) as unknown as DocumentNode<updateBookBooksFormMutation, updateBookBooksFormMutationVariables>;
+export const createBookBooksFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createBookBooksForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateBookDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createBook"),_1182,_1880)])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265]) as unknown as DocumentNode<createBookBooksFormMutation, createBookBooksFormMutationVariables>;
+export const BooksItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"BooksItem"),_1292,_o5(_7,[_o7(_8,_o3(_3,"book"),_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_276)]))]))])),_230,_234,_62,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_275,_280]) as unknown as DocumentNode<BooksItemQuery, BooksItemQueryVariables>;
+export const GetBookWordCountDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GetBookWordCount"),[_o12(_1054,_1882,_1058)],_o5(_7,[_o10(_8,_o3(_3,"getBookWordCount"),[_o8(_636,_1881,_1882)])]))]) as unknown as DocumentNode<GetBookWordCountQuery, GetBookWordCountQueryVariables>;
+export const multiChapterChaptersListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiChapterChaptersListQuery"),_1883,_1884),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterChaptersListQueryQuery, multiChapterChaptersListQueryQueryVariables>;
+export const updateCollectionCollectionsEditFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCollectionCollectionsEditForm"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateCollectionDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateCollection"),_1215,_o5(_7,[_o6(_8,_270,_1885)]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303]) as unknown as DocumentNode<updateCollectionCollectionsEditFormMutation, updateCollectionCollectionsEditFormMutationVariables>;
+export const CollectionsEditDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CollectionsEdit"),_1292,_o5(_7,[_o7(_8,_1064,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_304)]))]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303,_275,_306]) as unknown as DocumentNode<CollectionsEditQuery, CollectionsEditQueryVariables>;
+export const GetSequenceStatsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GetSequenceStats"),[_1886],_o5(_7,[_o7(_8,_o3(_3,"getSequenceStats"),_663,_o5(_7,[_o4(_8,_o3(_3,"totalWordCount")),_o4(_8,_o3(_3,"totalReadTime"))]))]))]) as unknown as DocumentNode<GetSequenceStatsQuery, GetSequenceStatsQueryVariables>;
+export const multiSequenceSequencesGridWrapperQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSequenceSequencesGridWrapperQuery"),_1202,_o5(_7,[_o7(_8,_263,_1193,_o5(_7,[_o6(_8,_1090,_596),_859]))])),_234,_62,_230,_243]) as unknown as DocumentNode<multiSequenceSequencesGridWrapperQueryQuery, multiSequenceSequencesGridWrapperQueryQueryVariables>;
+export const createSequenceSequencesNewFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSequenceSequencesNewForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateSequenceDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createSequence"),_1182,_1887)]))]) as unknown as DocumentNode<createSequenceSequencesNewFormMutation, createSequenceSequencesNewFormMutationVariables>;
+export const SequencesPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequencesPage"),_1292,_o5(_7,[_o7(_8,_660,_1601,_1489)])),_234,_62,_230,_243]) as unknown as DocumentNode<SequencesPageQuery, SequencesPageQueryVariables>;
+export const SequencesEditDocument = _o1(_1,[_o11(_1052,_498,_812,_1292,_o5(_7,[_o7(_8,_660,_1601,_o5(_7,[_o6(_8,_1073,_1870)]))])),_234,_62,_230,_243,_275,_813]) as unknown as DocumentNode<SequencesEditQuery, SequencesEditQueryVariables>;
+export const multiChapterSequencesSummaryQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiChapterSequencesSummaryQuery"),_1883,_1884),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterSequencesSummaryQueryQuery, multiChapterSequencesSummaryQueryQueryVariables>;
+export const GetAllReviewWinnersDocument = _o1(_1,[_o18(_1052,_498,_1813,_1814),_23,_576,_579,_589,_593]) as unknown as DocumentNode<GetAllReviewWinnersQuery, GetAllReviewWinnersQueryVariables>;
+export const GetReviewWinnerSpotlightsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GetReviewWinnerSpotlights"),_1196,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_182,_592,_1046]))]))])),_23,_576,_579,_818,_62,_135,_589,_1042]) as unknown as DocumentNode<GetReviewWinnerSpotlightsQuery, GetReviewWinnerSpotlightsQueryVariables>;
+export const CollectionsPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CollectionsPage"),_1292,_o5(_7,[_o7(_8,_1064,_1072,_o5(_7,[_o6(_8,_1073,_1885)]))])),_62,_230,_234,_243,_245,_255,_259,_23,_135,_144,_154,_180,_188,_194,_199,_203,_265,_303]) as unknown as DocumentNode<CollectionsPageQuery, CollectionsPageQueryVariables>;
+export const PostsSequenceMetadataQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostsSequenceMetadataQuery"),[_o12(_1054,_1123,_o13(_1056,_1124))],_o5(_7,[_o7(_8,_254,_1450,_1866)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<PostsSequenceMetadataQueryQuery, PostsSequenceMetadataQueryQueryVariables>;
+export const updateContinueReadingDocument = _o1(_1,[_o11(_1052,_1053,_1888,[_1886,_1279],_o5(_7,[_o10(_8,_1888,[_662,_916])]))]) as unknown as DocumentNode<updateContinueReadingMutation, updateContinueReadingMutationVariables>;
+export const ProfileShortformDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ProfileShortform"),_1292,_1433),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<ProfileShortformQuery, ProfileShortformQueryVariables>;
+export const multiCommentRepliesToCommentListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentRepliesToCommentListQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentRepliesToCommentListQueryQuery, multiCommentRepliesToCommentListQueryQueryVariables>;
+export const multiCommentShortformThreadListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentShortformThreadListQuery"),_1198,_1701),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<multiCommentShortformThreadListQueryQuery, multiCommentShortformThreadListQueryQueryVariables>;
+export const multiCommentShortformTimeBlockQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentShortformTimeBlockQuery"),_1198,_o5(_7,[_o7(_8,_934,_1193,_o5(_7,[_1175,_859]))])),_154,_62,_180,_23,_310]) as unknown as DocumentNode<multiCommentShortformTimeBlockQueryQuery, multiCommentShortformTimeBlockQueryQueryVariables>;
+export const updateSpotlightSpotlightFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateSpotlightSpotlightForm"),_1889,_o5(_7,[_o7(_8,_1890,_1215,_1892)])),_818,_230,_275,_822]) as unknown as DocumentNode<updateSpotlightSpotlightFormMutation, updateSpotlightSpotlightFormMutationVariables>;
+export const createSpotlightSpotlightFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSpotlightSpotlightForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateSpotlightDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createSpotlight"),_1182,_1892)])),_818,_230,_275,_822]) as unknown as DocumentNode<createSpotlightSpotlightFormMutation, createSpotlightSpotlightFormMutationVariables>;
+export const multiSpotlightSpotlightHistoryQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSpotlightSpotlightHistoryQuery"),_1893,_1894),_818,_62,_1042]) as unknown as DocumentNode<multiSpotlightSpotlightHistoryQueryQuery, multiSpotlightSpotlightHistoryQueryQueryVariables>;
+export const updateSpotlightSpotlightItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateSpotlightSpotlightItem"),_1889,_o5(_7,[_o7(_8,_1890,_1215,_o5(_7,[_o6(_8,_270,_1045)]))])),_818,_62,_1042]) as unknown as DocumentNode<updateSpotlightSpotlightItemMutation, updateSpotlightSpotlightItemMutationVariables>;
+export const SpotlightItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SpotlightItem"),_1292,_o5(_7,[_o7(_8,_1044,_1072,_o5(_7,[_o6(_8,_1073,_1891)]))])),_818,_230,_275,_822]) as unknown as DocumentNode<SpotlightItemQuery, SpotlightItemQueryVariables>;
+export const SpotlightStartOrContinueReadingQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SpotlightStartOrContinueReadingQuery"),_1897,_o5(_7,[_o7(_8,_1044,[_o8(_636,_1065,_o14(_1066,[_o8(_1067,_1068,_o14(_1066,[_o8(_1067,_286,_1896)]))]))],_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_o6(_8,_o3(_3,"sequenceChapters"),_o5(_7,[_10,_1863]))]))]))])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SpotlightStartOrContinueReadingQueryQuery, SpotlightStartOrContinueReadingQueryQueryVariables>;
+export const multiSpotlightSpotlightsPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSpotlightSpotlightsPageQuery"),_1893,_1894),_818,_62,_1042]) as unknown as DocumentNode<multiSpotlightSpotlightsPageQueryQuery, multiSpotlightSpotlightsPageQueryQueryVariables>;
+export const publishAndDeDuplicateSpotlightDocument = _o1(_1,[_o11(_1052,_1053,_1898,_1897,_o5(_7,[_o7(_8,_1898,[_o8(_636,_1895,_1896)],_1045)])),_818,_62,_1042]) as unknown as DocumentNode<publishAndDeDuplicateSpotlightMutation, publishAndDeDuplicateSpotlightMutationVariables>;
+export const multiSubscriptionFollowUserSearchQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSubscriptionFollowUserSearchQuery"),_1530,_1533),_825]) as unknown as DocumentNode<multiSubscriptionFollowUserSearchQueryQuery, multiSubscriptionFollowUserSearchQueryQueryVariables>;
+export const UserFollowingCountDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserFollowingCount"),_1530,_o5(_7,[_o7(_8,_1531,_1193,_o5(_7,[_859]))]))]) as unknown as DocumentNode<UserFollowingCountQuery, UserFollowingCountQueryVariables>;
+export const SuggestedFeedSubscriptionUsersDocument = _o1(_1,[_o11(_1052,_498,_1899,_1346,_o5(_7,[_o7(_8,_1899,_1347,_1595)])),_62]) as unknown as DocumentNode<SuggestedFeedSubscriptionUsersQuery, SuggestedFeedSubscriptionUsersQueryVariables>;
+export const reviewCommentForAlignmentDocument = _o1(_1,[_o11(_1052,_1053,_1900,[_1108,_1902],_o5(_7,[_o7(_8,_1900,[_1178,_1903],_1276)])),_154,_62,_180,_23,_341]) as unknown as DocumentNode<reviewCommentForAlignmentMutation, reviewCommentForAlignmentMutationVariables>;
+export const multiCommentAFSuggestCommentsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentAFSuggestCommentsListQuery"),_1198,_1277),_154,_62,_180,_23,_341]) as unknown as DocumentNode<multiCommentAFSuggestCommentsListQueryQuery, multiCommentAFSuggestCommentsListQueryQueryVariables>;
+export const reviewPostForAlignmentDocument = _o1(_1,[_o11(_1052,_1053,_1904,[_1279,_1902],_o5(_7,[_o7(_8,_1904,[_916,_1903],_1286)])),_23,_135,_62,_144,_154,_180,_188,_194,_741]) as unknown as DocumentNode<reviewPostForAlignmentMutation, reviewPostForAlignmentMutationVariables>;
+export const multiPostAFSuggestPostsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostAFSuggestPostsListQuery"),_1196,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_1286),_859]))])),_23,_135,_62,_144,_154,_180,_188,_194,_741]) as unknown as DocumentNode<multiPostAFSuggestPostsListQueryQuery, multiPostAFSuggestPostsListQueryQueryVariables>;
+export const updateUserAFSuggestUsersItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserAFSuggestUsersItem"),_1265,_1905),_62,_368,_374,_398]) as unknown as DocumentNode<updateUserAFSuggestUsersItemMutation, updateUserAFSuggestUsersItemMutationVariables>;
+export const multiUserAFSuggestUsersListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserAFSuggestUsersListQuery"),_1192,_o5(_7,[_o7(_8,_293,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_1014)])),_859]))])),_62,_1015]) as unknown as DocumentNode<multiUserAFSuggestUsersListQueryQuery, multiUserAFSuggestUsersListQueryQueryVariables>;
+export const AllReactedCommentsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AllReactedComments"),_1346,_o5(_7,[_o7(_8,_o3(_3,"CommentsWithReacts"),_1347,_1348)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<AllReactedCommentsQuery, AllReactedCommentsQueryVariables>;
+export const multiLWEventEmailHistoryQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiLWEventEmailHistoryQuery"),_1326,_o5(_7,[_o7(_8,_1327,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_526)])),_859]))])),_527]) as unknown as DocumentNode<multiLWEventEmailHistoryQueryQuery, multiLWEventEmailHistoryQueryQueryVariables>;
+export const multiModerationTemplateGroupedTemplateListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModerationTemplateGroupedTemplateListQuery"),_1544,_1545),_230,_275,_533]) as unknown as DocumentNode<multiModerationTemplateGroupedTemplateListQueryQuery, multiModerationTemplateGroupedTemplateListQueryQueryVariables>;
+export const updateModerationTemplateGroupedTemplateListDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateModerationTemplateGroupedTemplateList"),_1618,_1620),_230,_275,_533]) as unknown as DocumentNode<updateModerationTemplateGroupedTemplateListMutation, updateModerationTemplateGroupedTemplateListMutationVariables>;
+export const RunLlmCheckForDocumentDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RunLlmCheckForDocument"),_1907,_o5(_7,[_o7(_8,_o3(_3,"runLlmCheckForDocument"),_1908,_442)])),_420]) as unknown as DocumentNode<RunLlmCheckForDocumentMutation, RunLlmCheckForDocumentMutationVariables>;
+export const multiClientIdModerationAltAccountsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiClientIdModerationAltAccountsQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"ClientIdSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_o3(_3,"clientIds"),_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_289)])),_859]))])),_62,_295]) as unknown as DocumentNode<multiClientIdModerationAltAccountsQueryQuery, multiClientIdModerationAltAccountsQueryQueryVariables>;
+export const multiUserModerationAltAccountsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserModerationAltAccountsQuery"),_1192,_o5(_7,[_o7(_8,_293,_1193,_o5(_7,[_o6(_8,_1090,_1909),_859]))])),_62,_368,_374,_398,_946]) as unknown as DocumentNode<multiUserModerationAltAccountsQueryQuery, multiUserModerationAltAccountsQueryQueryVariables>;
+export const ModerationAltAccountsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ModerationAltAccounts"),_1292,_o5(_7,[_o7(_8,_30,_1072,_o5(_7,[_o6(_8,_1073,_1909)]))])),_62,_368,_374,_398,_946]) as unknown as DocumentNode<ModerationAltAccountsQuery, ModerationAltAccountsQueryVariables>;
+export const ModeratorIPAddressInfoDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ModeratorIPAddressInfo"),[_o12(_1054,_1911,_1058)],_o5(_7,[_o7(_8,_o3(_3,"moderatorViewIPAddress"),[_o8(_636,_1910,_1911)],_o5(_7,[_o4(_8,_o3(_3,"ip")),_944]))]))]) as unknown as DocumentNode<ModeratorIPAddressInfoQuery, ModeratorIPAddressInfoQueryVariables>;
+export const updateUserModeratorActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserModeratorActions"),_1265,_1905),_62,_368,_374,_398]) as unknown as DocumentNode<updateUserModeratorActionsMutation, updateUserModeratorActionsMutationVariables>;
+export const createModeratorActionDocument = _o1(_1,[_o11(_1052,_1053,_1912,_1913,_1915),_62,_368]) as unknown as DocumentNode<createModeratorActionMutation, createModeratorActionMutationVariables>;
+export const multiConversationModeratorMessageCountQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiConversationModeratorMessageCountQuery"),_1611,_o5(_7,[_o7(_8,_1612,_1193,_o5(_7,[_o6(_8,_1090,_1523),_859]))])),_354]) as unknown as DocumentNode<multiConversationModeratorMessageCountQueryQuery, multiConversationModeratorMessageCountQueryQueryVariables>;
+export const multiUserAltAccountInfoQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserAltAccountInfoQuery"),_1192,_o5(_7,[_o7(_8,_293,_1193,_1917)])),_62,_368,_374,_398]) as unknown as DocumentNode<multiUserAltAccountInfoQueryQuery, multiUserAltAccountInfoQueryQueryVariables>;
+export const updateModeratorActionModeratorActionItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateModeratorActionModeratorActionItem"),_1918,_1920),_62,_368]) as unknown as DocumentNode<updateModeratorActionModeratorActionItemMutation, updateModeratorActionModeratorActionItemMutationVariables>;
+export const NewCommentModerationWarningDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NewCommentModerationWarning"),_1292,_1317),_154,_62,_180]) as unknown as DocumentNode<NewCommentModerationWarningQuery, NewCommentModerationWarningQueryVariables>;
+export const createModeratorActionNewModeratorActionDialogDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createModeratorActionNewModeratorActionDialog"),_1913,_1915),_62,_368]) as unknown as DocumentNode<createModeratorActionNewModeratorActionDialogMutation, createModeratorActionNewModeratorActionDialogMutationVariables>;
+export const NewPostModerationWarningDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NewPostModerationWarning"),_1292,_1317),_154,_62,_180]) as unknown as DocumentNode<NewPostModerationWarningQuery, NewPostModerationWarningQueryVariables>;
+export const createReportReportFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createReportReportForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateReportDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createReport"),_1182,_1922)])),_62,_154,_180,_23,_135,_144,_188,_194,_368,_374,_398,_751]) as unknown as DocumentNode<createReportReportFormMutation, createReportReportFormMutationVariables>;
+export const updatePostSunshineCuratedSuggestionsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostSunshineCuratedSuggestionsItem"),_1218,_o5(_7,[_o7(_8,_1219,_1215,_o5(_7,[_o6(_8,_270,_1923)]))])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_626,_630]) as unknown as DocumentNode<updatePostSunshineCuratedSuggestionsItemMutation, updatePostSunshineCuratedSuggestionsItemMutationVariables>;
+export const setPostSuggestedForCurationSunshineCuratedSuggestionsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"setPostSuggestedForCurationSunshineCuratedSuggestionsItem"),_1283,_o5(_7,[_o7(_8,_1461,_1285,_1923)])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_626,_630]) as unknown as DocumentNode<setPostSuggestedForCurationSunshineCuratedSuggestionsItemMutation, setPostSuggestedForCurationSunshineCuratedSuggestionsItemMutationVariables>;
+export const multiPostsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostsListQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostsListQueryQuery, multiPostsListQueryQueryVariables>;
+export const multiSunshineCurationPostsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSunshineCurationPostsListQuery"),_1196,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_1923),_859]))])),_23,_135,_62,_144,_154,_180,_188,_194,_230,_275,_626,_630]) as unknown as DocumentNode<multiSunshineCurationPostsListQueryQuery, multiSunshineCurationPostsListQueryQueryVariables>;
+export const updateCommentSunshineNewCommentsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentSunshineNewCommentsItem"),_1246,_1546),_154,_62,_180,_23,_213]) as unknown as DocumentNode<updateCommentSunshineNewCommentsItemMutation, updateCommentSunshineNewCommentsItemMutationVariables>;
+export const multiCommentSunshineNewCommentsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentSunshineNewCommentsListQuery"),_1924,_o5(_7,[_o7(_8,_934,_1128,_1348)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSunshineNewCommentsListQueryQuery, multiCommentSunshineNewCommentsListQueryQueryVariables>;
+export const updatePostSunshineNewPostsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostSunshineNewPostsItem"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostSunshineNewPostsItemMutation, updatePostSunshineNewPostsItemMutationVariables>;
+export const createModeratorActionSunshineNewPostsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createModeratorActionSunshineNewPostsItem"),_1913,_1925)]) as unknown as DocumentNode<createModeratorActionSunshineNewPostsItemMutation, createModeratorActionSunshineNewPostsItemMutationVariables>;
+export const multiPostSunshineNewPostsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostSunshineNewPostsListQuery"),_1196,_1540),_23,_135,_62,_144,_154,_180,_188,_420,_230,_368,_423,_433,_439,_451]) as unknown as DocumentNode<multiPostSunshineNewPostsListQueryQuery, multiPostSunshineNewPostsListQueryQueryVariables>;
+export const multiTagRelSunshineNewTagsItemQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagRelSunshineNewTagsItemQuery"),_1927,_1929),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027]) as unknown as DocumentNode<multiTagRelSunshineNewTagsItemQueryQuery, multiTagRelSunshineNewTagsItemQueryQueryVariables>;
+export const updateTagSunshineNewTagsItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagSunshineNewTagsItem"),_1333,_1931),_154,_62,_234,_230,_243,_771,_774,_891]) as unknown as DocumentNode<updateTagSunshineNewTagsItemMutation, updateTagSunshineNewTagsItemMutationVariables>;
+export const multiTagSunshineNewTagsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagSunshineNewTagsListQuery"),_1517,_1933),_154,_62,_234,_230,_243,_771,_774,_891]) as unknown as DocumentNode<multiTagSunshineNewTagsListQueryQuery, multiTagSunshineNewTagsListQueryQueryVariables>;
+export const multiCommentSunshineNewUsersInfoQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentSunshineNewUsersInfoQuery"),_1198,_1200),_154,_62,_180,_23,_213]) as unknown as DocumentNode<multiCommentSunshineNewUsersInfoQueryQuery, multiCommentSunshineNewUsersInfoQueryQueryVariables>;
+export const multiUserSunshineNewUsersListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserSunshineNewUsersListQuery"),_1566,_o5(_7,[_o7(_8,_293,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"allUsers"),_1094)])),_1121,_1934],_1917)])),_62,_368,_374,_398]) as unknown as DocumentNode<multiUserSunshineNewUsersListQueryQuery, multiUserSunshineNewUsersListQueryQueryVariables>;
+export const SunshineQueueUsersQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SunshineQueueUsersQuery"),_1566,_o5(_7,[_o15(_8,_293,_1935,_1347,_1917)])),_62,_368,_374,_398]) as unknown as DocumentNode<SunshineQueueUsersQueryQuery, SunshineQueueUsersQueryQueryVariables>;
+export const SunshineNewUsersProfileInfoDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SunshineNewUsersProfileInfo"),_1292,_o5(_7,[_o7(_8,_30,_1072,_1936)])),_62,_368,_374,_398]) as unknown as DocumentNode<SunshineNewUsersProfileInfoQuery, SunshineNewUsersProfileInfoQueryVariables>;
+export const multiReportSunshineReportedContentListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiReportSunshineReportedContentListQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"ReportSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_1937,_1193,_o5(_7,[_1938,_859]))])),_62,_154,_180,_23,_135,_144,_188,_194,_368,_374,_398,_751]) as unknown as DocumentNode<multiReportSunshineReportedContentListQueryQuery, multiReportSunshineReportedContentListQueryQueryVariables>;
+export const updatePostSunshineReportedItem1Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostSunshineReportedItem1"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostSunshineReportedItem1Mutation, updatePostSunshineReportedItem1MutationVariables>;
+export const updateCommentSunshineReportedItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentSunshineReportedItem"),_1246,_1546),_154,_62,_180,_23,_213]) as unknown as DocumentNode<updateCommentSunshineReportedItemMutation, updateCommentSunshineReportedItemMutationVariables>;
+export const updateReportSunshineReportedContentListDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateReportSunshineReportedContentList"),_1939,_o5(_7,[_o7(_8,_1940,_1215,_1922)])),_62,_154,_180,_23,_135,_144,_188,_194,_368,_374,_398,_751]) as unknown as DocumentNode<updateReportSunshineReportedContentListMutation, updateReportSunshineReportedContentListMutationVariables>;
+export const multiModerationTemplateSunshineSendMessageWithDefaultsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModerationTemplateSunshineSendMessageWithDefaultsQuery"),_1544,_1545),_230,_275,_533]) as unknown as DocumentNode<multiModerationTemplateSunshineSendMessageWithDefaultsQueryQuery, multiModerationTemplateSunshineSendMessageWithDefaultsQueryQueryVariables>;
+export const multiConversationSunshineUserMessagesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiConversationSunshineUserMessagesQuery"),_1611,_o5(_7,[_o7(_8,_1612,_1193,_o5(_7,[_o6(_8,_1090,_1609),_859]))])),_354,_62,_359,_363]) as unknown as DocumentNode<multiConversationSunshineUserMessagesQueryQuery, multiConversationSunshineUserMessagesQueryQueryVariables>;
+export const multiUserRateLimitUserRateLimitItemQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserRateLimitUserRateLimitItemQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"UserRateLimitSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_396,_1193,_o5(_7,[_o6(_8,_1090,_397),_859]))])),_62,_374]) as unknown as DocumentNode<multiUserRateLimitUserRateLimitItemQueryQuery, multiUserRateLimitUserRateLimitItemQueryQueryVariables>;
+export const updateUserRateLimitUserRateLimitItem1Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserRateLimitUserRateLimitItem1"),_1941,_o5(_7,[_o7(_8,_1942,_1215,_1943)])),_913]) as unknown as DocumentNode<updateUserRateLimitUserRateLimitItem1Mutation, updateUserRateLimitUserRateLimitItem1MutationVariables>;
+export const updateUserRateLimitUserRateLimitItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserRateLimitUserRateLimitItem"),_1941,_o5(_7,[_o7(_8,_1942,_1215,_1944)])),_62,_374]) as unknown as DocumentNode<updateUserRateLimitUserRateLimitItemMutation, updateUserRateLimitUserRateLimitItemMutationVariables>;
+export const createUserRateLimitUserRateLimitItem1Document = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createUserRateLimitUserRateLimitItem1"),_1945,_o5(_7,[_o7(_8,_1946,_1182,_1943)])),_913]) as unknown as DocumentNode<createUserRateLimitUserRateLimitItem1Mutation, createUserRateLimitUserRateLimitItem1MutationVariables>;
+export const createUserRateLimitUserRateLimitItemDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createUserRateLimitUserRateLimitItem"),_1945,_o5(_7,[_o7(_8,_1946,_1182,_1944)])),_62,_374]) as unknown as DocumentNode<createUserRateLimitUserRateLimitItemMutation, createUserRateLimitUserRateLimitItemMutationVariables>;
+export const CurationPostViewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CurationPostViewQuery"),_1446,_o5(_7,[_o7(_8,_628,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"curationNoticesPostView"),_o14(_1066,[_1510]))]))],_o5(_7,[_1225]))])),_62,_154,_180,_23,_230,_275,_626]) as unknown as DocumentNode<CurationPostViewQueryQuery, CurationPostViewQueryQueryVariables>;
+export const ModerationInboxQueueQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"ModerationInboxQueueQuery"),[_o12(_1054,_1947,_1183),_o12(_1054,_1948,_1183),_o12(_1054,_1949,_1183)],_o5(_7,[_o4(_8,_o3(_3,"supermodQueueSnapshotTime")),_o15(_8,_293,_1935,[_o8(_636,_856,_1947)],_o5(_7,[_1916])),_o15(_8,_o3(_3,"reviewQueueUsers"),_1935,[_o8(_636,_856,_1948)],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_393]))])),_o7(_8,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"sunshineNewPosts"),_1094)])),_1950,_1934],_1539),_o15(_8,_o3(_3,"classifiedPosts"),_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"sunshineAutoClassifiedPosts"),_1094)])),_1950,_1934],_1539)])),_62,_368,_374,_23,_135,_144,_154,_180,_188,_420,_230,_423,_433,_439,_398,_451]) as unknown as DocumentNode<ModerationInboxQueueQueryQuery, ModerationInboxQueueQueryQueryVariables>;
+export const ModerationInboxCurationQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"ModerationInboxCurationQuery"),_o5(_7,[_o7(_8,_o3(_3,"CurationCandidatePosts"),[_1758],_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_631)]))])),_o6(_8,_o3(_3,"LastCuratedDate"),_o5(_7,[_o4(_8,_o3(_3,"lastCuratedDate"))]))])),_632]) as unknown as DocumentNode<ModerationInboxCurationQueryQuery, ModerationInboxCurationQueryQueryVariables>;
+export const ModerationInboxTeamInboxQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"ModerationInboxTeamInboxQuery"),_o5(_7,[_o15(_8,_o3(_3,"teamInboxConversations"),_1612,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"teamInboxAwaitingReply"),_1094)])),_1758],_o5(_7,[_o6(_8,_1090,_462)])),_o15(_8,_1951,_o3(_3,"rejectionAppeals"),[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1951,_1094)])),_1758],_o5(_7,[_o6(_8,_1090,_465)]))])),_354,_62,_359,_363,_368,_374,_398,_407,_23,_135,_144,_154,_180,_188,_420,_230,_423,_433,_439,_451,_213,_453,_402,_463]) as unknown as DocumentNode<ModerationInboxTeamInboxQueryQuery, ModerationInboxTeamInboxQueryQueryVariables>;
+export const ModerationInboxReportsAndTagsQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"ModerationInboxReportsAndTagsQuery"),_o5(_7,[_o7(_8,_1937,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"sunshineSidebarReports"),_1094)])),_1758],_o5(_7,[_1938])),_o15(_8,_1952,_187,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1952,_1094)])),_1758],_o5(_7,[_1932]))])),_62,_154,_180,_23,_135,_144,_188,_194,_368,_374,_398,_234,_230,_243,_771,_774,_751,_891]) as unknown as DocumentNode<ModerationInboxReportsAndTagsQueryQuery, ModerationInboxReportsAndTagsQueryQueryVariables>;
+export const teamInboxDoneModerationInboxQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"teamInboxDoneModerationInboxQuery"),_1346,_o5(_7,[_o7(_8,_1612,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"teamInboxDone"),_1094)])),_1121,_1934],_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_464)])),_859]))])),_354,_62,_359,_363,_368,_374,_398,_402,_407,_23,_135,_144,_154,_180,_188,_420,_230,_423,_433,_439,_451,_213,_453,_463,_466]) as unknown as DocumentNode<teamInboxDoneModerationInboxQueryQuery, teamInboxDoneModerationInboxQueryQueryVariables>;
+export const singleUserSupermodQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"singleUserSupermodQuery"),_1292,_o5(_7,[_o7(_8,_30,_1323,_1936)])),_62,_368,_374,_398]) as unknown as DocumentNode<singleUserSupermodQueryQuery, singleUserSupermodQueryQueryVariables>;
+export const multiTagRelModerationTagViewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagRelModerationTagViewQuery"),[_1926,_1118],_o5(_7,[_o7(_8,_449,_1128,_o5(_7,[_1928]))])),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027]) as unknown as DocumentNode<multiTagRelModerationTagViewQueryQuery, multiTagRelModerationTagViewQueryQueryVariables>;
+export const addOrUpvoteTagModeratorCoreTagsChecklistDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"addOrUpvoteTagModeratorCoreTagsChecklist"),_1953,_1956),_423,_154,_433,_439]) as unknown as DocumentNode<addOrUpvoteTagModeratorCoreTagsChecklistMutation, addOrUpvoteTagModeratorCoreTagsChecklistMutationVariables>;
+export const performVoteTagRelModeratorCoreTagsChecklistDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"performVoteTagRelModeratorCoreTagsChecklist"),_1959,_o5(_7,[_o7(_8,_1960,_1961,_o5(_7,[_1962]))])),_634]) as unknown as DocumentNode<performVoteTagRelModeratorCoreTagsChecklistMutation, performVoteTagRelModeratorCoreTagsChecklistMutationVariables>;
+export const multiModerationTemplateRestrictAndNotifyModalQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiModerationTemplateRestrictAndNotifyModalQuery"),_1544,_1545),_230,_275,_533]) as unknown as DocumentNode<multiModerationTemplateRestrictAndNotifyModalQueryQuery, multiModerationTemplateRestrictAndNotifyModalQueryQueryVariables>;
+export const rejectContentAndRemoveFromQueueRestrictAndNotifyDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"rejectContentAndRemoveFromQueueRestrictAndNotify"),[_1144,_1062,_1906,_1964,_o12(_1054,_1966,_1057)],_o5(_7,[_o10(_8,_1967,[_1186,_1161,_1160,_1968,_o8(_636,_1965,_1966)])]))]) as unknown as DocumentNode<rejectContentAndRemoveFromQueueRestrictAndNotifyMutation, rejectContentAndRemoveFromQueueRestrictAndNotifyMutationVariables>;
+export const updateModeratorActionSupermodDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateModeratorActionSupermod"),_1918,_1920),_62,_368]) as unknown as DocumentNode<updateModeratorActionSupermodMutation, updateModeratorActionSupermodMutationVariables>;
+export const SupermodQueueChangesQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SupermodQueueChangesQuery"),[_o12(_1054,_1969,_1172),_o12(_1054,_1248,_1172),_o12(_1054,_1971,_1972)],_o5(_7,[_o7(_8,_o3(_3,"supermodQueueChanges"),[_o8(_636,_943,_1969),_1497,_o8(_636,_1970,_1971)],_o5(_7,[_287,_o4(_8,_o3(_3,"moderatorName")),_o4(_8,_o3(_3,"lastChangedAt"))]))]))]) as unknown as DocumentNode<SupermodQueueChangesQueryQuery, SupermodQueueChangesQueryQueryVariables>;
+export const updateUserModerationKeyboardDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserModerationKeyboard"),_1265,_1905),_62,_368,_374,_398]) as unknown as DocumentNode<updateUserModerationKeyboardMutation, updateUserModerationKeyboardMutationVariables>;
+export const rejectContentAndRemoveFromQueueModerationKeyboardDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"rejectContentAndRemoveFromQueueModerationKeyboard"),[_1144,_1062,_1906,_1964],_o5(_7,[_o10(_8,_1967,[_1186,_1161,_1160,_1968])]))]) as unknown as DocumentNode<rejectContentAndRemoveFromQueueModerationKeyboardMutation, rejectContentAndRemoveFromQueueModerationKeyboardMutationVariables>;
+export const approveCurrentContentOnlyModerationKeyboardDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"approveCurrentContentOnlyModerationKeyboard"),_1719,_o5(_7,[_o10(_8,_o3(_3,"approveUserCurrentContentOnly"),_1973)]))]) as unknown as DocumentNode<approveCurrentContentOnlyModerationKeyboardMutation, approveCurrentContentOnlyModerationKeyboardMutationVariables>;
+export const updatePostPostReviewActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostPostReviewActions"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostPostReviewActionsMutation, updatePostPostReviewActionsMutationVariables>;
+export const createModeratorActionPostReviewActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createModeratorActionPostReviewActions"),_1913,_1925)]) as unknown as DocumentNode<createModeratorActionPostReviewActionsMutation, createModeratorActionPostReviewActionsMutationVariables>;
+export const updateReportReportActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateReportReportActions"),_1939,_o5(_7,[_o7(_8,_1940,_1215,_o5(_7,[_o6(_8,_270,_o5(_7,[_10,_747,_748,_750]))]))]))]) as unknown as DocumentNode<updateReportReportActionsMutation, updateReportReportActionsMutationVariables>;
+export const updateCommentReportActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateCommentReportActions"),_1246,_1318),_154,_62,_180]) as unknown as DocumentNode<updateCommentReportActionsMutation, updateCommentReportActionsMutationVariables>;
+export const updatePostReportActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updatePostReportActions"),_1218,_1220),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<updatePostReportActionsMutation, updatePostReportActionsMutationVariables>;
+export const RerunLlmCheckHookDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"RerunLlmCheckHook"),_1907,_o5(_7,[_o7(_8,_o3(_3,"rerunLlmCheck"),_1908,_442)])),_420]) as unknown as DocumentNode<RerunLlmCheckHookMutation, RerunLlmCheckHookMutationVariables>;
+export const updateTagTagReviewActionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagTagReviewActions"),_1333,_1931),_154,_62,_234,_230,_243,_771,_774,_891]) as unknown as DocumentNode<updateTagTagReviewActionsMutation, updateTagTagReviewActionsMutationVariables>;
+export const updateRejectionAppealTeamInboxThreadUpdatesDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateRejectionAppealTeamInboxThreadUpdates"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateRejectionAppealDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateRejectionAppeal"),_1215,_o5(_7,[_o6(_8,_270,_465)]))])),_407,_23,_135,_62,_144,_154,_180,_188,_420,_230,_368,_423,_433,_439,_451,_213,_453,_354,_359,_363,_374,_398,_402,_463]) as unknown as DocumentNode<updateRejectionAppealTeamInboxThreadUpdatesMutation, updateRejectionAppealTeamInboxThreadUpdatesMutationVariables>;
+export const updateConversationTeamInboxThreadUpdatesDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateConversationTeamInboxThreadUpdates"),_1607,_o5(_7,[_o7(_8,_1608,_1215,_o5(_7,[_o6(_8,_270,_462)]))])),_354,_62,_359,_363,_368,_374,_398,_402]) as unknown as DocumentNode<updateConversationTeamInboxThreadUpdatesMutation, updateConversationTeamInboxThreadUpdatesMutationVariables>;
+export const updateUserContentPermissionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserContentPermissions"),_1265,_1905),_62,_368,_374,_398]) as unknown as DocumentNode<updateUserContentPermissionsMutation, updateUserContentPermissionsMutationVariables>;
+export const createModeratorActionContentPermissionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createModeratorActionContentPermissions"),_1913,_o5(_7,[_o7(_8,_1912,_1182,_1974)]))]) as unknown as DocumentNode<createModeratorActionContentPermissionsMutation, createModeratorActionContentPermissionsMutationVariables>;
+export const updateModeratorActionContentPermissionsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateModeratorActionContentPermissions"),_1918,_o5(_7,[_o7(_8,_1919,_1215,_1974)]))]) as unknown as DocumentNode<updateModeratorActionContentPermissionsMutation, updateModeratorActionContentPermissionsMutationVariables>;
+export const addModeratorNoteDocument = _o1(_1,[_o11(_1052,_1053,_1975,[_1144,_o12(_1054,_1977,_1058)],_o5(_7,[_o7(_8,_1975,[_1186,_o8(_636,_1976,_1977)],_401)])),_62,_368,_374,_398]) as unknown as DocumentNode<addModeratorNoteMutation, addModeratorNoteMutationVariables>;
+export const addPostsToTagDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"addPostsToTag"),_1953,_o5(_7,[_o7(_8,_1954,_1955,_o5(_7,[_o4(_25,_836)]))])),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_634,_837]) as unknown as DocumentNode<addPostsToTagMutation, addPostsToTagMutationVariables>;
+export const AllPostsPageTagRevisionItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AllPostsPageTagRevisionItem"),_1292,_o5(_7,[_o7(_8,_1470,_1072,_o5(_7,[_o6(_8,_1073,_1395)]))])),_650,_62,_766]) as unknown as DocumentNode<AllPostsPageTagRevisionItemQuery, AllPostsPageTagRevisionItemQueryVariables>;
+export const multiTagAllTagsAlphabeticalQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagAllTagsAlphabeticalQuery"),_1517,_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_1978,_859]))])),_154,_433]) as unknown as DocumentNode<multiTagAllTagsAlphabeticalQueryQuery, multiTagAllTagsAlphabeticalQueryQueryVariables>;
+export const AllWikiTagsPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AllWikiTagsPageQuery"),[_o12(_1054,_1980,_1172)],_o5(_7,[_o7(_8,_187,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"tagsBySlugs"),_o14(_1066,[_o8(_1067,_1979,_1980)]))]))],_o5(_7,[_o6(_8,_1090,_1981)]))])),_896]) as unknown as DocumentNode<AllWikiTagsPageQueryQuery, AllWikiTagsPageQueryQueryVariables>;
+export const multiTagArbitalExplorePageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagArbitalExplorePageQuery"),[_1516,_1118,_1191,_1478],_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_892)])),_859]))])),_154,_62,_234,_230,_243,_771,_774,_893]) as unknown as DocumentNode<multiTagArbitalExplorePageQueryQuery, multiTagArbitalExplorePageQueryQueryVariables>;
+export const multiTagCoreTagsSectionQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagCoreTagsSectionQuery"),_1517,_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_773])),_859]))])),_154,_62,_234,_230,_243,_771]) as unknown as DocumentNode<multiTagCoreTagsSectionQueryQuery, multiTagCoreTagsSectionQueryQueryVariables>;
+export const FilterModeDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"FilterMode"),_1292,_1983),_154,_433]) as unknown as DocumentNode<FilterModeQuery, FilterModeQueryVariables>;
+export const multiTagRelFooterTagListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagRelFooterTagListQuery"),_1927,_o5(_7,[_o7(_8,_449,_1193,_o5(_7,[_o6(_8,_1090,_450),_859]))])),_423,_154,_433,_439]) as unknown as DocumentNode<multiTagRelFooterTagListQueryQuery, multiTagRelFooterTagListQueryQueryVariables>;
+export const addOrUpvoteTagDocument = _o1(_1,[_o11(_1052,_1053,_1954,_1953,_1956),_423,_154,_433,_439]) as unknown as DocumentNode<addOrUpvoteTagMutation, addOrUpvoteTagMutationVariables>;
+export const multiTagLWTagPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagLWTagPageQuery"),_1517,_1984),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<multiTagLWTagPageQueryQuery, multiTagLWTagPageQueryQueryVariables>;
+export const LWTagPageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LWTagPage"),_1292,_1985),_154,_62,_234,_230,_243,_771,_275,_889]) as unknown as DocumentNode<LWTagPageQuery, LWTagPageQueryVariables>;
+export const updateTagNewTagPageDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagNewTagPage"),_1333,_o5(_7,[_o7(_8,_1334,_1215,_o5(_7,[_o6(_8,_270,_1341)]))])),_154,_62,_234,_230,_243,_771,_275,_889]) as unknown as DocumentNode<updateTagNewTagPageMutation, updateTagNewTagPageMutationVariables>;
+export const multiTagNewTagsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagNewTagsListQuery"),_1517,_1933),_154,_62,_234,_230,_243,_771,_774,_891]) as unknown as DocumentNode<multiTagNewTagsListQueryQuery, multiTagNewTagsListQueryQueryVariables>;
+export const getRandomTagDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"getRandomTag"),_o5(_7,[_o6(_8,_o3(_3,"RandomTag"),_o5(_7,[_12]))]))]) as unknown as DocumentNode<getRandomTagQuery, getRandomTagQueryVariables>;
+export const multiMultiDocumentRedlinkTagPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiMultiDocumentRedlinkTagPageQuery"),_1547,_o5(_7,[_o7(_8,_1548,_1193,_o5(_7,[_o6(_8,_1090,_544),_859]))])),_541]) as unknown as DocumentNode<multiMultiDocumentRedlinkTagPageQueryQuery, multiMultiDocumentRedlinkTagPageQueryQueryVariables>;
+export const multiTagRedlinkTagPageQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagRedlinkTagPageQuery"),_1517,_1519),_154]) as unknown as DocumentNode<multiTagRedlinkTagPageQueryQuery, multiTagRedlinkTagPageQueryQueryVariables>;
+export const multiSubscriptionSubscribeButtonQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSubscriptionSubscribeButtonQuery"),_1530,_1533),_825]) as unknown as DocumentNode<multiSubscriptionSubscribeButtonQueryQuery, multiSubscriptionSubscribeButtonQueryQueryVariables>;
+export const createSubscriptionSubscribeButtonDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createSubscriptionSubscribeButton"),_1534,_1535),_825]) as unknown as DocumentNode<createSubscriptionSubscribeButtonMutation, createSubscriptionSubscribeButtonMutationVariables>;
+export const multiMultiDocumentSummariesEditFormQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiMultiDocumentSummariesEditFormQuery"),_1547,_o5(_7,[_o7(_8,_1548,_1193,_o5(_7,[_o6(_8,_1090,_781),_859]))])),_541,_230,_275,_777]) as unknown as DocumentNode<multiMultiDocumentSummariesEditFormQueryQuery, multiMultiDocumentSummariesEditFormQueryQueryVariables>;
+export const reorderSummariesDocument = _o1(_1,[_o11(_1052,_1053,_1986,[_o12(_1054,_1987,_1058),_o12(_1054,_1989,_1058),_o12(_1054,_1991,_1172)],_o5(_7,[_o10(_8,_1986,[_o8(_636,_536,_1987),_o8(_636,_1988,_1989),_o8(_636,_1990,_1991)])]))]) as unknown as DocumentNode<reorderSummariesMutation, reorderSummariesMutationVariables>;
+export const updateMultiDocumentSummaryFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateMultiDocumentSummaryForm"),_1992,_o5(_7,[_o7(_8,_1993,_1215,_1994)])),_541,_230,_275,_777]) as unknown as DocumentNode<updateMultiDocumentSummaryFormMutation, updateMultiDocumentSummaryFormMutationVariables>;
+export const createMultiDocumentSummaryFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createMultiDocumentSummaryForm"),_1995,_o5(_7,[_o7(_8,_1996,_1182,_1994)])),_541,_230,_275,_777]) as unknown as DocumentNode<createMultiDocumentSummaryFormMutation, createMultiDocumentSummaryFormMutationVariables>;
+export const multiRevisionTagCompareRevisionsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionTagCompareRevisionsQuery"),_1204,_1682),_650,_62,_766]) as unknown as DocumentNode<multiRevisionTagCompareRevisionsQueryQuery, multiRevisionTagCompareRevisionsQueryQueryVariables>;
+export const TagContributorsListDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagContributorsList"),_1292,_o5(_7,[_o7(_8,_161,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_886)]))]))])),_62,_887]) as unknown as DocumentNode<TagContributorsListQuery, TagContributorsListQueryVariables>;
+export const multiCommentTagDiscussionQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentTagDiscussionQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionQueryQuery, multiCommentTagDiscussionQueryQueryVariables>;
+export const multiCommentTagDiscussionButtonQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentTagDiscussionButtonQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionButtonQueryQuery, multiCommentTagDiscussionButtonQueryQueryVariables>;
+export const multiCommentTagDiscussionSectionQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentTagDiscussionSectionQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentTagDiscussionSectionQueryQuery, multiCommentTagDiscussionSectionQueryQueryVariables>;
+export const multiRevisionTagEditsByUserQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiRevisionTagEditsByUserQuery"),_1204,_1207),_650,_62,_766,_154,_234,_230,_243,_771,_774,_541,_275,_777,_782,_785,_789,_793,_798]) as unknown as DocumentNode<multiRevisionTagEditsByUserQueryQuery, multiRevisionTagEditsByUserQueryQueryVariables>;
+export const getTagUpdatesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getTagUpdates"),[_o12(_1054,_1806,_1972),_o12(_1054,_1998,_1972)],_o5(_7,[_o7(_8,_o3(_3,"TagUpdatesInTimeBlock"),[_1807,_o8(_636,_1997,_1998)],_o5(_7,[_795,_o4(_8,_o3(_3,"revisionIds")),_58,_o4(_8,_1168),_o4(_8,_o3(_3,"lastRevisedAt")),_100,_o4(_8,_o3(_3,"added")),_o4(_8,_o3(_3,"removed")),_294,_o6(_8,_o3(_3,"documentDeletions"),_o5(_7,[_20,_287,_o4(_8,_o3(_3,"netChange")),_269,_o6(_8,_o3(_3,"docFields"),_o5(_7,[_10,_12,_538,_539])),_48]))]))])),_154,_62,_234,_230,_243,_771,_774,_541,_275,_777,_782]) as unknown as DocumentNode<getTagUpdatesQuery, getTagUpdatesQueryVariables>;
+export const updateTagFlagTagFlagEditAndNewFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagFlagTagFlagEditAndNewForm"),[_1213,_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateTagFlagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"updateTagFlag"),_1215,_1999)])),_830]) as unknown as DocumentNode<updateTagFlagTagFlagEditAndNewFormMutation, updateTagFlagTagFlagEditAndNewFormMutationVariables>;
+export const createTagFlagTagFlagEditAndNewFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createTagFlagTagFlagEditAndNewForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateTagFlagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createTagFlag"),_1182,_1999)])),_830]) as unknown as DocumentNode<createTagFlagTagFlagEditAndNewFormMutation, createTagFlagTagFlagEditAndNewFormMutationVariables>;
+export const multiTagTagFlagItemQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagTagFlagItemQuery"),_1517,_1984),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<multiTagTagFlagItemQueryQuery, multiTagTagFlagItemQueryQueryVariables>;
+export const TagFlagItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagFlagItem"),_1292,_o5(_7,[_o7(_8,_2000,_1072,_o5(_7,[_o6(_8,_1073,_846)]))])),_830]) as unknown as DocumentNode<TagFlagItemQuery, TagFlagItemQueryVariables>;
+export const updateTagTagFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateTagTagForm"),_1333,_1337),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<updateTagTagFormMutation, updateTagTagFormMutationVariables>;
+export const createTagTagFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createTagTagForm"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateTagDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createTag"),_1182,_1336)])),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<createTagTagFormMutation, createTagTagFormMutationVariables>;
+export const multiChapterTagIntroSequenceQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiChapterTagIntroSequenceQuery"),_1883,_1884),_230,_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_282]) as unknown as DocumentNode<multiChapterTagIntroSequenceQueryQuery, multiChapterTagIntroSequenceQueryQueryVariables>;
+export const TagMergePageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagMergePage"),_1292,_o5(_7,[_o7(_8,_161,_1072,_o5(_7,[_1331]))])),_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<TagMergePageQuery, TagMergePageQueryVariables>;
+export const mergeTagsDocument = _o1(_1,[_o11(_1052,_1053,_2001,[_o12(_1054,_2003,_1058),_o12(_1054,_2005,_1058),_o12(_1054,_2007,_1084),_o12(_1054,_2009,_1084)],_o5(_7,[_o10(_8,_2001,[_o8(_636,_2002,_2003),_o8(_636,_2004,_2005),_o8(_636,_2006,_2007),_o8(_636,_2008,_2009)])]))]) as unknown as DocumentNode<mergeTagsMutation, mergeTagsMutationVariables>;
+export const promoteLensToMainDocument = _o1(_1,[_o11(_1052,_1053,_2010,[_o12(_1054,_2012,_1058)],_o5(_7,[_o10(_8,_2010,[_o8(_636,_2011,_2012)])]))]) as unknown as DocumentNode<promoteLensToMainMutation, promoteLensToMainMutationVariables>;
+export const multiPostTagPreviewQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostTagPreviewQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostTagPreviewQueryQuery, multiPostTagPreviewQueryQueryVariables>;
+export const TagSearchHitDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagSearchHit"),_1292,_1983),_154,_433]) as unknown as DocumentNode<TagSearchHitQuery, TagSearchHitQueryVariables>;
+export const multiVoteTagVoteActivityQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiVoteTagVoteActivityQuery"),_1305,_o5(_7,[_o7(_8,_1306,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_1028)])),_859]))])),_634,_1025,_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027,_1030]) as unknown as DocumentNode<multiVoteTagVoteActivityQueryQuery, multiVoteTagVoteActivityQueryQueryVariables>;
+export const multiTagFlagTaggingDashboardQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagFlagTaggingDashboardQuery"),[_o12(_1054,_1123,_o4(_5,_o3(_3,"TagFlagSelector"))),_1118,_1191],_o5(_7,[_o7(_8,_845,_1193,_o5(_7,[_o6(_8,_1090,_846),_859]))])),_830]) as unknown as DocumentNode<multiTagFlagTaggingDashboardQueryQuery, multiTagFlagTaggingDashboardQueryQueryVariables>;
+export const multiTagTaggingDashboardQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagTaggingDashboardQuery"),_1517,_1984),_154,_62,_234,_230,_243,_771,_774,_830,_848]) as unknown as DocumentNode<multiTagTaggingDashboardQueryQuery, multiTagTaggingDashboardQueryQueryVariables>;
+export const TaggingDashboardDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TaggingDashboard"),_1292,_o5(_7,[_o7(_8,_2000,_1072,_o5(_7,[_o6(_8,_1073,_o5(_7,[_o4(_25,_831)]))]))])),_830,_230,_275,_833]) as unknown as DocumentNode<TaggingDashboardQuery, TaggingDashboardQueryVariables>;
+export const multiTagRelTagsDetailsItemQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagRelTagsDetailsItemQuery"),_1927,_1929),_423,_154,_433,_23,_135,_62,_144,_180,_188,_194,_1027]) as unknown as DocumentNode<multiTagRelTagsDetailsItemQueryQuery, multiTagRelTagsDetailsItemQueryQueryVariables>;
+export const TagsDetailsItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagsDetailsItem"),_1292,_1985),_154,_62,_234,_230,_243,_771,_275,_889]) as unknown as DocumentNode<TagsDetailsItemQuery, TagsDetailsItemQueryVariables>;
+export const GetTagsByCoreTagIdDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"GetTagsByCoreTagId"),[_o12(_1054,_2013,_1057),_1118,_o12(_1054,_2015,_1493)],_o5(_7,[_o7(_8,_o3(_3,"TagsByCoreTagId"),[_o8(_636,_895,_2013),_1121,_o8(_636,_2014,_2015)],_o5(_7,[_o6(_8,_187,_1981),_859]))])),_896]) as unknown as DocumentNode<GetTagsByCoreTagIdQuery, GetTagsByCoreTagIdQueryVariables>;
+export const updateMultiDocumentLensFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateMultiDocumentLensForm"),_1992,_o5(_7,[_o7(_8,_1993,_1215,_2016)])),_541,_230,_275,_777,_785,_789]) as unknown as DocumentNode<updateMultiDocumentLensFormMutation, updateMultiDocumentLensFormMutationVariables>;
+export const createMultiDocumentLensFormDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createMultiDocumentLensForm"),_1995,_o5(_7,[_o7(_8,_1996,_1182,_2016)])),_541,_230,_275,_777,_785,_789]) as unknown as DocumentNode<createMultiDocumentLensFormMutation, createMultiDocumentLensFormMutationVariables>;
+export const tagBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagFragmentBySlug"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_2018]))])),_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<tagBySlugQuery, tagBySlugQueryVariables>;
+export const tagBasicInfoBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagBasicInfoBySlug"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_1518]))])),_154]) as unknown as DocumentNode<tagBasicInfoBySlugQuery, tagBasicInfoBySlugQueryVariables>;
+export const allTagsPageBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"allTagsPageFragmentBySlug"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_874)]))]))])),_154,_62,_234,_230,_243,_771,_774,_830,_848,_875]) as unknown as DocumentNode<allTagsPageBySlugQuery, allTagsPageBySlugQueryVariables>;
+export const tagPageBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagPageFragmentBySlug"),_2019,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_1479)]))])),_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_864]) as unknown as DocumentNode<tagPageBySlugQuery, tagPageBySlugQueryVariables>;
+export const tagPageWithRevisionBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagPageWithRevisionFragmentBySlug"),_2020,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_o5(_7,[_884]))]))])),_154,_62,_234,_230,_243,_771,_877,_830,_879,_23,_135,_144,_180,_188,_194,_199,_203,_882]) as unknown as DocumentNode<tagPageWithRevisionBySlugQuery, tagPageWithRevisionBySlugQueryVariables>;
+export const tagEditBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagEditFragmentBySlug"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_1341)]))])),_154,_62,_234,_230,_243,_771,_275,_889]) as unknown as DocumentNode<tagEditBySlugQuery, tagEditBySlugQueryVariables>;
+export const tagHistoryBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagHistoryFragmentBySlug"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_792)]))])),_154,_62,_234,_230,_243,_771,_774,_541,_275,_777,_782]) as unknown as DocumentNode<tagHistoryBySlugQuery, tagHistoryBySlugQueryVariables>;
+export const tagPageWithArbitalContentBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagPageWithArbitalContentFragmentBySlug"),_2019,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_870)]))]))])),_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_864,_541,_275,_777,_785,_789,_866,_869,_873]) as unknown as DocumentNode<tagPageWithArbitalContentBySlugQuery, tagPageWithArbitalContentBySlugQueryVariables>;
+export const tagPageRevisionWithArbitalContentBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagPageRevisionWithArbitalContentFragmentBySlug"),_2020,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_883)]))]))])),_154,_62,_234,_230,_243,_771,_877,_830,_879,_23,_135,_144,_180,_188,_194,_199,_203,_882,_541,_275,_777,_785,_789,_866,_869,_885]) as unknown as DocumentNode<tagPageRevisionWithArbitalContentBySlugQuery, tagPageRevisionWithArbitalContentBySlugQueryVariables>;
+export const tagPageWithArbitalContentAndLensRevisionBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"tagPageWithArbitalContentAndLensRevisionFragmentBySlug"),[_1516,_1118,_1338,_1478,_o12(_1054,_903,_1057)],_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_901)]))]))])),_154,_62,_234,_230,_243,_771,_774,_830,_848,_23,_135,_144,_180,_188,_194,_199,_203,_864,_785,_541,_275,_898,_900,_904]) as unknown as DocumentNode<tagPageWithArbitalContentAndLensRevisionBySlugQuery, tagPageWithArbitalContentAndLensRevisionBySlugQueryVariables>;
+export const multiTagCoreTagsChecklistQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiTagCoreTagsChecklistQuery"),_1517,_o5(_7,[_o7(_8,_187,_1193,_o5(_7,[_2018,_859]))])),_154,_62,_234,_230,_243,_771,_774]) as unknown as DocumentNode<multiTagCoreTagsChecklistQueryQuery, multiTagCoreTagsChecklistQueryQueryVariables>;
+export const getTagOrLensPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getTagOrLensPreview"),_2021,_o5(_7,[_o7(_8,_2022,_2023,_o5(_7,[_437,_2024,_788]))])),_154,_541,_230,_275,_433,_777]) as unknown as DocumentNode<getTagOrLensPreviewQuery, getTagOrLensPreviewQueryVariables>;
+export const getTagOrLensSectionPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getTagOrLensSectionPreview"),_2021,_o5(_7,[_o7(_8,_2022,_2023,_o5(_7,[_o6(_8,_161,_2025),_2024,_788]))])),_154,_541,_230,_275,_842,_777]) as unknown as DocumentNode<getTagOrLensSectionPreviewQuery, getTagOrLensSectionPreviewQueryVariables>;
+export const getTagPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getTagPreview"),_2017,_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_1978]))])),_154,_433]) as unknown as DocumentNode<getTagPreviewQuery, getTagPreviewQueryVariables>;
+export const getTagSectionPreviewDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getTagSectionPreview"),[_1516,_1118,_1373],_o5(_7,[_o7(_8,_187,_1128,_o5(_7,[_o6(_8,_1090,_2025)]))])),_154,_842]) as unknown as DocumentNode<getTagSectionPreviewQuery, getTagSectionPreviewQueryVariables>;
+export const SequencesPageTitleDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequencesPageTitle"),_1292,_o5(_7,[_o7(_8,_660,_1601,_2026)])),_234]) as unknown as DocumentNode<SequencesPageTitleQuery, SequencesPageTitleQueryVariables>;
+export const multiUserUserPageTitleQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserUserPageTitleQuery"),_1192,_1291),_62]) as unknown as DocumentNode<multiUserUserPageTitleQueryQuery, multiUserUserPageTitleQueryQueryVariables>;
+export const SingleCommentForFeedbackDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SingleCommentForFeedback"),_1063,_o5(_7,[_o7(_8,_215,_2027,_o5(_7,[_o6(_8,_1073,_226)]))])),_154,_62,_180,_23,_135,_144,_188,_194,_199,_203,_222]) as unknown as DocumentNode<SingleCommentForFeedbackQuery, SingleCommentForFeedbackQueryVariables>;
+export const multiCommentUltraFeedPostDialogQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentUltraFeedPostDialogQuery"),_1198,_1350),_154,_62,_180]) as unknown as DocumentNode<multiCommentUltraFeedPostDialogQueryQuery, multiCommentUltraFeedPostDialogQueryQueryVariables>;
+export const UltraFeedPostDialogDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UltraFeedPostDialog"),_1292,_o5(_7,[_o7(_8,_206,_1072,_2028)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_614]) as unknown as DocumentNode<UltraFeedPostDialogQuery, UltraFeedPostDialogQueryVariables>;
+export const UltraFeedTargetCommentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UltraFeedTargetComment"),_1292,_1321),_154,_62,_180,_23,_135,_320]) as unknown as DocumentNode<UltraFeedTargetCommentQuery, UltraFeedTargetCommentQueryVariables>;
+export const LocalPostQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"LocalPostQuery"),_1063,_o5(_7,[_o7(_8,_206,_1323,_2028)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_614]) as unknown as DocumentNode<LocalPostQueryQuery, LocalPostQueryQueryVariables>;
+export const UserRecentPostsForCompactCardDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserRecentPostsForCompactCard"),_1196,_o5(_7,[_o7(_8,_254,_1193,_1866)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<UserRecentPostsForCompactCardQuery, UserRecentPostsForCompactCardQueryVariables>;
+export const UltraFeedThreadItemDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UltraFeedThreadItem"),_1292,_o5(_7,[_o7(_8,_206,_1323,_1432)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<UltraFeedThreadItemQuery, UltraFeedThreadItemQueryVariables>;
+export const createUltraFeedEventDocument = _o1(_1,[_o11(_1052,_1053,_2029,[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateUltraFeedEventDataInput"))))],_o5(_7,[_o7(_8,_2029,_1182,_1887)]))]) as unknown as DocumentNode<createUltraFeedEventMutation, createUltraFeedEventMutationVariables>;
+export const updateUltraFeedEventDocument = _o1(_1,[_o11(_1052,_1053,_2030,[_o12(_1054,_1123,_1058),_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"UpdateUltraFeedEventDataInput"))))],_o5(_7,[_o7(_8,_2030,_1215,_1887)]))]) as unknown as DocumentNode<updateUltraFeedEventMutation, updateUltraFeedEventMutationVariables>;
+export const connectCrossposterDocument = _o1(_1,[_o11(_1052,_1053,_2031,_2033,_o5(_7,[_o10(_8,_2031,_1793)]))]) as unknown as DocumentNode<connectCrossposterMutation, connectCrossposterMutationVariables>;
+export const useEmailTokenDocument = _o1(_1,[_o11(_1052,_1053,_2034,_2033,_o5(_7,[_o10(_8,_2034,_1793)]))]) as unknown as DocumentNode<useEmailTokenMutation, useEmailTokenMutationVariables>;
+export const sendEventTriggeredDMDocument = _o1(_1,[_o11(_1052,_1053,_2035,_1861,_o5(_7,[_o10(_8,_2035,_1862)]))]) as unknown as DocumentNode<sendEventTriggeredDMMutation, sendEventTriggeredDMMutationVariables>;
+export const multiPostLWUserTooltipContentQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostLWUserTooltipContentQuery"),_1196,_1599),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<multiPostLWUserTooltipContentQueryQuery, multiPostLWUserTooltipContentQueryQueryVariables>;
+export const userTooltipProfileQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"userTooltipProfileQuery"),_1292,_1491),_62,_230,_970]) as unknown as DocumentNode<userTooltipProfileQueryQuery, userTooltipProfileQueryQueryVariables>;
+export const TopKarmaUsersDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TopKarmaUsers"),_1192,_1291),_62]) as unknown as DocumentNode<TopKarmaUsersQuery, TopKarmaUsersQueryVariables>;
+export const AirtableLeaderboardsDocument = _o1(_1,[_o18(_1052,_498,_2036,_o5(_7,[_o6(_8,_2036,_o5(_7,[_131,_o4(_8,_o3(_3,"leaderboardAmount"))]))]))]) as unknown as DocumentNode<AirtableLeaderboardsQuery, AirtableLeaderboardsQueryVariables>;
+export const getNetKarmaChangesForAuthorsOverPeriodDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"getNetKarmaChangesForAuthorsOverPeriod"),[_1273,_1184],_o5(_7,[_o7(_8,_o3(_3,"NetKarmaChangesForAuthorsOverPeriod"),[_1275,_1121],_o5(_7,[_20,_o4(_8,_o3(_3,"netKarma"))]))]))]) as unknown as DocumentNode<getNetKarmaChangesForAuthorsOverPeriodQuery, getNetKarmaChangesForAuthorsOverPeriodQueryVariables>;
+export const loginDocument = _o1(_1,[_o11(_1052,_1053,_2037,[_2039,_2042],_o5(_7,[_o7(_8,_2037,[_2043,_2044],_1164)]))]) as unknown as DocumentNode<loginMutation, loginMutationVariables>;
+export const signupDocument = _o1(_1,[_o11(_1052,_1053,_2045,[_1708,_2039,_2042,_o12(_1054,_2047,_1083),_o12(_1054,_2049,_1057),_o12(_1054,_2050,_1057)],_o5(_7,[_o7(_8,_2045,[_1713,_2043,_2044,_o8(_636,_2046,_2047),_o8(_636,_2048,_2049),_o8(_636,_997,_2050)],_1164)]))]) as unknown as DocumentNode<signupMutation, signupMutationVariables>;
+export const resetPasswordDocument = _o1(_1,[_o11(_1052,_1053,_2051,[_1708],_o5(_7,[_o10(_8,_2051,[_1713])]))]) as unknown as DocumentNode<resetPasswordMutation, resetPasswordMutationVariables>;
+export const usePasswordResetEmailTokenDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"usePasswordResetEmailToken"),[_2032,_o12(_1054,_2053,_1394)],_o5(_7,[_o10(_8,_2034,[_1792,_o8(_636,_2052,_2053)])]))]) as unknown as DocumentNode<usePasswordResetEmailTokenMutation, usePasswordResetEmailTokenMutationVariables>;
+export const multiSubscriptionSubscriptionsListQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiSubscriptionSubscriptionsListQuery"),_1530,_1533),_825]) as unknown as DocumentNode<multiSubscriptionSubscriptionsListQueryQuery, multiSubscriptionSubscriptionsListQueryQueryVariables>;
+export const UserContentFeedPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserContentFeedPosts"),[_1144,_1184,_o12(_1054,_2054,_1058)],_o5(_7,[_o7(_8,_254,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1146,_o14(_1066,[_1147,_o8(_1067,_1148,_2054),_1720]))])),_1121,_1934],_1567)])),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203]) as unknown as DocumentNode<UserContentFeedPostsQuery, UserContentFeedPostsQueryVariables>;
+export const UserContentFeedCommentsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserContentFeedComments"),[_1144,_1184,_o12(_1054,_1416,_1058)],_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1154,_o14(_1066,[_1147,_o8(_1067,_1155,_1416)]))])),_1121,_1934],_o5(_7,[_o6(_8,_1090,_o5(_7,[_185,_209,_o6(_8,_721,_724)])),_859]))])),_154,_62,_23,_135,_144,_180,_188,_194,_199,_203,_722]) as unknown as DocumentNode<UserContentFeedCommentsQuery, UserContentFeedCommentsQueryVariables>;
+export const UserContentFeedWikiEditsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserContentFeedWikiEdits"),_1185,_o5(_7,[_o7(_8,_655,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"revisionsByUser"),_o14(_1066,[_1147]))])),_1121,_1934],_1206)])),_650,_62,_766,_154,_234,_230,_243,_771,_774,_541,_275,_777,_782,_785,_789,_793,_798]) as unknown as DocumentNode<UserContentFeedWikiEditsQuery, UserContentFeedWikiEditsQueryVariables>;
+export const UserContentFeedThreadDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserContentFeedThread"),[_o12(_1054,_2055,_1058),_1118],_o5(_7,[_o7(_8,_934,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_o3(_3,"repliesToCommentThreadIncludingRoot"),_o14(_1066,[_o8(_1067,_169,_2055)]))])),_1121],_o5(_7,[_o6(_8,_1090,_226)]))])),_154,_62,_180,_23,_135,_144,_188,_194,_199,_203,_222]) as unknown as DocumentNode<UserContentFeedThreadQuery, UserContentFeedThreadQueryVariables>;
+export const UsersNameWrapperDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UsersNameWrapper"),_1292,_1475),_62]) as unknown as DocumentNode<UsersNameWrapperQuery, UsersNameWrapperQueryVariables>;
+export const multiUserUsersProfileQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiUserUsersProfileQuery"),_1192,_1195),_62,_230,_970]) as unknown as DocumentNode<multiUserUsersProfileQueryQuery, multiUserUsersProfileQueryQueryVariables>;
+export const CommentNotificationFilterSettingsHistoryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentNotificationFilterSettingsHistory"),_1719,_o5(_7,[_o7(_8,_o3(_3,"commentNotificationFilterHistory"),_1973,_o5(_7,[_o4(_8,_o3(_3,"commentKarma")),_o4(_8,_o3(_3,"commenterKarma")),_o4(_8,_o3(_3,"commenterIsFollowed")),_o4(_8,_o3(_3,"topLevelOnMyPost")),_o4(_8,_o3(_3,"downthreadOnMyPost")),_o4(_8,_o3(_3,"replyToMyComment"))]))]))]) as unknown as DocumentNode<CommentNotificationFilterSettingsHistoryQuery, CommentNotificationFilterSettingsHistoryQueryVariables>;
+export const updateUserDeactivateAccountSectionDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserDeactivateAccountSection"),_1265,_1662),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<updateUserDeactivateAccountSectionMutation, updateUserDeactivateAccountSectionMutationVariables>;
+export const updateUserDeleteAccountSectionDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserDeleteAccountSection"),_1265,_1662),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<updateUserDeleteAccountSectionMutation, updateUserDeleteAccountSectionMutationVariables>;
+export const UsersSearchForMergeDocument = _o1(_1,[_o11(_1052,_498,_2056,[_1310],_o5(_7,[_o7(_8,_2056,[_1314],_o5(_7,[_o4(_25,_1016)]))])),_62,_1017]) as unknown as DocumentNode<UsersSearchForMergeQuery, UsersSearchForMergeQueryVariables>;
+export const MergeAccountsDocument = _o1(_1,[_o11(_1052,_1053,_2057,[_o12(_1054,_2058,_1058),_o12(_1054,_2060,_1058),_o12(_1054,_2062,_1084)],_o5(_7,[_o7(_8,_2057,[_o8(_636,_380,_2058),_o8(_636,_2059,_2060),_o8(_636,_2061,_2062)],_o5(_7,[_o4(_8,_o3(_3,"completed")),_1778,_o6(_8,_o3(_3,"failures"),_o5(_7,[_o4(_8,_o3(_3,"stage")),_560,_225,_287]))]))]))]) as unknown as DocumentNode<MergeAccountsMutation, MergeAccountsMutationVariables>;
+export const SoftDeleteUserDocument = _o1(_1,[_o11(_1052,_1053,_2063,_1719,_o5(_7,[_o10(_8,_2063,_1973)]))]) as unknown as DocumentNode<SoftDeleteUserMutation, SoftDeleteUserMutationVariables>;
+export const UserTopPostsForManagerDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserTopPostsForManager"),_1126,_o5(_7,[_o7(_8,_254,_1128,_1866)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<UserTopPostsForManagerQuery, UserTopPostsForManagerQueryVariables>;
+export const UsersAccountTargetUserDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UsersAccountTargetUser"),_1136,_1617),_62]) as unknown as DocumentNode<UsersAccountTargetUserQuery, UsersAccountTargetUserQueryVariables>;
+export const UsersAccountManagementGetUserBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UsersAccountManagementGetUserBySlug"),_1136,_2064),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<UsersAccountManagementGetUserBySlugQuery, UsersAccountManagementGetUserBySlugQueryVariables>;
+export const UsersEditFormGetUserBySlugDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UsersEditFormGetUserBySlug"),_1136,_2064),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<UsersEditFormGetUserBySlugQuery, UsersEditFormGetUserBySlugQueryVariables>;
+export const updateUserAutoSavedSettingsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserAutoSavedSettings"),_1265,_1662),_62,_230,_970,_1001,_275,_1010]) as unknown as DocumentNode<updateUserAutoSavedSettingsMutation, updateUserAutoSavedSettingsMutationVariables>;
+export const KarmaChangeNotifierDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"KarmaChangeNotifier"),_1292,_1653),_941]) as unknown as DocumentNode<KarmaChangeNotifierQuery, KarmaChangeNotifierQueryVariables>;
+export const karmaChangesCheckedKarmaChangeNotifierDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"karmaChangesCheckedKarmaChangeNotifier"),[_1502,_1504],_o5(_7,[_o10(_8,_o3(_3,"karmaChangesChecked"),[_1505,_1506])]))]) as unknown as DocumentNode<karmaChangesCheckedKarmaChangeNotifierMutation, karmaChangesCheckedKarmaChangeNotifierMutationVariables>;
+export const KarmaChangePostBodiesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"KarmaChangePostBodies"),_1126,_o5(_7,[_o7(_8,_254,_1868,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_o6(_8,_36,_430)]))]))]))]) as unknown as DocumentNode<KarmaChangePostBodiesQuery, KarmaChangePostBodiesQueryVariables>;
+export const KarmaChangeCommentBodiesDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"KarmaChangeCommentBodies"),_1924,_o5(_7,[_o7(_8,_934,_1868,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_1448]))]))]))]) as unknown as DocumentNode<KarmaChangeCommentBodiesQuery, KarmaChangeCommentBodiesQueryVariables>;
+export const SubscribedUserDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedUser"),_1063,_o5(_7,[_o7(_8,_30,_2027,_1474)])),_62]) as unknown as DocumentNode<SubscribedUserQuery, SubscribedUserQueryVariables>;
+export const SubscribedPostDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedPost"),_1063,_o5(_7,[_o7(_8,_206,_2027,_1537)])),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<SubscribedPostQuery, SubscribedPostQueryVariables>;
+export const SubscribedCommentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedComment"),_1063,_o5(_7,[_o7(_8,_215,_2027,_1343)])),_154,_62,_180,_23,_213]) as unknown as DocumentNode<SubscribedCommentQuery, SubscribedCommentQueryVariables>;
+export const SubscribedLocalgroupDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedLocalgroup"),_1063,_o5(_7,[_o7(_8,_1167,_2027,_o5(_7,[_o6(_8,_1073,_1011)]))])),_62,_510]) as unknown as DocumentNode<SubscribedLocalgroupQuery, SubscribedLocalgroupQueryVariables>;
+export const SubscribedTagDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedTag"),_1063,_o5(_7,[_o7(_8,_161,_2027,_1982)])),_154,_433]) as unknown as DocumentNode<SubscribedTagQuery, SubscribedTagQueryVariables>;
+export const SubscribedSequenceDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SubscribedSequence"),_1063,_o5(_7,[_o7(_8,_660,_2027,_2026)])),_234]) as unknown as DocumentNode<SubscribedSequenceQuery, SubscribedSequenceQueryVariables>;
+export const updateUserReactionsPaletteDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"updateUserReactionsPalette"),_1265,_1308),_62,_230,_1001]) as unknown as DocumentNode<updateUserReactionsPaletteMutation, updateUserReactionsPaletteMutationVariables>;
+export const performVoteCommentDocument = _o1(_1,[_o11(_1052,_1053,_1371,_1959,_o5(_7,[_o7(_8,_1371,_1961,_1372)])),_328]) as unknown as DocumentNode<performVoteCommentMutation, performVoteCommentMutationVariables>;
+export const performVotePostDocument = _o1(_1,[_o11(_1052,_1053,_1364,_1959,_o5(_7,[_o7(_8,_1364,_1961,_1370)])),_727]) as unknown as DocumentNode<performVotePostMutation, performVotePostMutationVariables>;
+export const performVoteTagRelDocument = _o1(_1,[_o11(_1052,_1053,_1960,_1959,_o5(_7,[_o7(_8,_1960,_1961,_o5(_7,[_1962,_1369]))])),_634]) as unknown as DocumentNode<performVoteTagRelMutation, performVoteTagRelMutationVariables>;
+export const performVoteRevisionDocument = _o1(_1,[_o11(_1052,_1053,_2065,_1959,_o5(_7,[_o7(_8,_2065,_1961,_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_806)])),_1369]))])),_807]) as unknown as DocumentNode<performVoteRevisionMutation, performVoteRevisionMutationVariables>;
+export const performVoteTagDocument = _o1(_1,[_o11(_1052,_1053,_2066,_1959,_o5(_7,[_o7(_8,_2066,_1961,_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_905)])),_1369]))])),_154,_906]) as unknown as DocumentNode<performVoteTagMutation, performVoteTagMutationVariables>;
+export const performVoteMultiDocumentDocument = _o1(_1,[_o11(_1052,_1053,_2067,_1959,_o5(_7,[_o7(_8,_2067,_1961,_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_542)])),_1369]))])),_541,_545]) as unknown as DocumentNode<performVoteMultiDocumentMutation, performVoteMultiDocumentMutationVariables>;
+export const performVoteMessageDocument = _o1(_1,[_o11(_1052,_1053,_2068,_1959,_o5(_7,[_o7(_8,_2068,_1961,_o5(_7,[_o6(_8,_1368,_o5(_7,[_o4(_25,_528)])),_1369]))])),_530]) as unknown as DocumentNode<performVoteMessageMutation, performVoteMessageMutationVariables>;
+export const emailstestsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"emailstests"),_1693,_2069),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_658]) as unknown as DocumentNode<emailstestsQuery, emailstestsQueryVariables>;
+export const getCurrentUserDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"getCurrentUser"),_o5(_7,[_o6(_8,_o3(_3,"currentUser"),_1307)])),_62,_230,_1001]) as unknown as DocumentNode<getCurrentUserQuery, getCurrentUserQueryVariables>;
+export const createLWEventwithNewEventsDocument = _o1(_1,[_o11(_1052,_1053,_o3(_3,"createLWEventwithNewEvents"),[_o12(_1054,_1180,_o13(_1056,_o4(_5,_o3(_3,"CreateLWEventDataInput"))))],_o5(_7,[_o7(_8,_o3(_3,"createLWEvent"),_1182,_o5(_7,[_o6(_8,_270,_o5(_7,[_o4(_25,_518)]))]))])),_523]) as unknown as DocumentNode<createLWEventwithNewEventsMutation, createLWEventwithNewEventsMutationVariables>;
+export const Lightcone2024FundraiserStripeAmountsDocument = _o1(_1,[_o18(_1052,_498,_2070,_o5(_7,[_o4(_8,_2070)]))]) as unknown as DocumentNode<Lightcone2024FundraiserStripeAmountsQuery, Lightcone2024FundraiserStripeAmountsQueryVariables>;
+export const Lightcone2025FundraiserAirtableAmountsDocument = _o1(_1,[_o18(_1052,_498,_2071,_o5(_7,[_o4(_8,_2071)]))]) as unknown as DocumentNode<Lightcone2025FundraiserAirtableAmountsQuery, Lightcone2025FundraiserAirtableAmountsQueryVariables>;
+export const multiPostsForAutocompleteQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostsForAutocompleteQuery"),_2072,_o5(_7,[_o7(_8,_254,_1227,_o5(_7,[_o6(_8,_1090,_333)]))])),_62,_331]) as unknown as DocumentNode<multiPostsForAutocompleteQueryQuery, multiPostsForAutocompleteQueryQueryVariables>;
+export const multiCommentsForAutocompleteQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentsForAutocompleteQuery"),_2073,_o5(_7,[_o7(_8,_934,_1227,_o5(_7,[_o6(_8,_1090,_337)]))])),_62,_331,_334]) as unknown as DocumentNode<multiCommentsForAutocompleteQueryQuery, multiCommentsForAutocompleteQueryQueryVariables>;
+export const multiCommentsForAutocompleteWithParentsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiCommentsForAutocompleteWithParentsQuery"),_2073,_o5(_7,[_o7(_8,_934,_1227,_o5(_7,[_o6(_8,_1090,_o5(_7,[_o4(_25,_335)]))]))])),_62,_331,_334,_338]) as unknown as DocumentNode<multiCommentsForAutocompleteWithParentsQueryQuery, multiCommentsForAutocompleteWithParentsQueryQueryVariables>;
+export const AiDigestEmailPostsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AiDigestEmailPosts"),_1356,_o5(_7,[_1254])),_743]) as unknown as DocumentNode<AiDigestEmailPostsQuery, AiDigestEmailPostsQueryVariables>;
+export const AiDigestEmailCommentsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"AiDigestEmailComments"),_1360,_o5(_7,[_o7(_8,_934,[_1174,_1252,_1253],_1255)])),_349]) as unknown as DocumentNode<AiDigestEmailCommentsQuery, AiDigestEmailCommentsQueryVariables>;
+export const EmailComment2Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailComment2"),_1292,_1344),_154,_62,_180,_23,_213]) as unknown as DocumentNode<EmailComment2Query, EmailComment2QueryVariables>;
+export const EmailComment1Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailComment1"),_1292,_1983),_154,_433]) as unknown as DocumentNode<EmailComment1Query, EmailComment1QueryVariables>;
+export const EmailCommentDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailComment"),_1292,_1538),_23,_135,_62,_144,_154,_180,_188,_194]) as unknown as DocumentNode<EmailCommentQuery, EmailCommentQueryVariables>;
+export const EmailFooterRecommendationsQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailFooterRecommendationsQuery"),_1727,_1728),_23,_135,_62,_144,_154,_180,_188,_194,_199,_203,_234,_230,_243,_597]) as unknown as DocumentNode<EmailFooterRecommendationsQueryQuery, EmailFooterRecommendationsQueryQueryVariables>;
+export const EmailUsernameByIDDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"EmailUsernameByID"),_1292,_1475),_62]) as unknown as DocumentNode<EmailUsernameByIDQuery, EmailUsernameByIDQueryVariables>;
+export const EventUpdatedEmailDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"EventUpdatedEmail"),_1292,_o5(_7,[_o7(_8,_206,_1072,_o5(_7,[_o6(_8,_1073,_319)]))])),_23,_135]) as unknown as DocumentNode<EventUpdatedEmailQuery, EventUpdatedEmailQueryVariables>;
+export const NewDialogueMessagesEmail1Document = _o1(_1,[_o11(_1052,_498,_o3(_3,"NewDialogueMessagesEmail1"),_1292,_1475),_62]) as unknown as DocumentNode<NewDialogueMessagesEmail1Query, NewDialogueMessagesEmail1QueryVariables>;
+export const NewDialogueMessagesEmailDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"NewDialogueMessagesEmail"),_1693,_2069),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_658]) as unknown as DocumentNode<NewDialogueMessagesEmailQuery, NewDialogueMessagesEmailQueryVariables>;
+export const PostNominatedEmailDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostNominatedEmail"),_1693,_2069),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_658]) as unknown as DocumentNode<PostNominatedEmailQuery, PostNominatedEmailQueryVariables>;
+export const multiPostPostsEmailQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostPostsEmailQuery"),_1565,_o5(_7,[_o7(_8,_254,_1193,_o5(_7,[_o6(_8,_1090,_o5(_7,[_682,_202])),_859]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_650,_658]) as unknown as DocumentNode<multiPostPostsEmailQueryQuery, multiPostPostsEmailQueryQueryVariables>;
+export const PostMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"PostMetadata"),_1541,_o5(_7,[_o7(_8,_206,_1447,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_12,_113,_117,_606,_o6(_8,_42,_o5(_7,[_10,_43,_415])),_o6(_8,_183,_38),_39,_33,_35,_21,_16,_607,_22,_27,_48]))]))]))]) as unknown as DocumentNode<PostMetadataQuery, PostMetadataQueryVariables>;
+export const SequenceMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"SequenceMetadata"),[_1683],_o5(_7,[_o7(_8,_660,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_9,_661)]))],_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_14,_241,_240,_150,_39]))]))]))]) as unknown as DocumentNode<SequenceMetadataQuery, SequenceMetadataQueryVariables>;
+export const CommentPermalinkMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentPermalinkMetadata"),[_1177],_o5(_7,[_o7(_8,_215,_1111,_o5(_7,[_o6(_8,_1073,_o5(_7,[_10,_158,_o6(_8,_30,_o5(_7,[_31])),_347,_55]))]))]))]) as unknown as DocumentNode<CommentPermalinkMetadataQuery, CommentPermalinkMetadataQueryVariables>;
+export const TagMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"TagMetadata"),[_o12(_1054,_2074,_1057)],_o5(_7,[_o7(_8,_187,[_o8(_636,_1068,_o14(_1066,[_o8(_1067,_1137,_o14(_1066,[_o8(_1067,_11,_2074)]))]))],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_131,_12,_150,_o6(_8,_429,_647)]))]))]))]) as unknown as DocumentNode<TagMetadataQuery, TagMetadataQueryVariables>;
+export const UserMetadataDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"UserMetadata"),[_o12(_1054,_1134,_1057)],_o5(_7,[_o7(_8,_293,[_1142],_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_31,_50,_12,_51,_57,_58,_52,_150]))]))]))]) as unknown as DocumentNode<UserMetadataQuery, UserMetadataQueryVariables>;
+export const singleDraftPostForLLMQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"singleDraftPostForLLMQuery"),[_2075,_1338],_o5(_7,[_o7(_8,_206,_1227,_1340)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_275,_700,_704]) as unknown as DocumentNode<singleDraftPostForLLMQueryQuery, singleDraftPostForLLMQueryQueryVariables>;
+export const singlePublishedPostForLLMQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"singlePublishedPostForLLMQuery"),_2076,_o5(_7,[_o7(_8,_206,_1227,_1294)])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<singlePublishedPostForLLMQueryQuery, singlePublishedPostForLLMQueryQueryVariables>;
+export const multiPostsForLLMQueryDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"multiPostsForLLMQuery"),_2072,_o5(_7,[_o7(_8,_254,_1227,_o5(_7,[_o6(_8,_1090,_1293)]))])),_23,_135,_62,_144,_154,_180,_188,_433,_604,_194,_199,_203,_611,_230,_691]) as unknown as DocumentNode<multiPostsForLLMQueryQuery, multiPostsForLLMQueryQueryVariables>;
+export const GetReviewWinnersDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"GetReviewWinners"),_1814),_23,_576,_579,_589,_593]) as unknown as DocumentNode<GetReviewWinnersQuery, GetReviewWinnersQueryVariables>;
+export const postWithMarkdownForCoverImageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"postWithMarkdownForCoverImage"),_2076,_o5(_7,[_o7(_8,_206,_1227,_o5(_7,[_o6(_8,_1073,_2077)]))]))]) as unknown as DocumentNode<postWithMarkdownForCoverImageQuery, postWithMarkdownForCoverImageQueryVariables>;
+export const postsWithMarkdownForCoverImageDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"postsWithMarkdownForCoverImage"),_2072,_o5(_7,[_o7(_8,_254,_1227,_o5(_7,[_o6(_8,_1090,_2077)]))]))]) as unknown as DocumentNode<postsWithMarkdownForCoverImageQuery, postsWithMarkdownForCoverImageQueryVariables>;
+export const DisplaySpotlightQueryDocument = _o1(_1,[_o18(_1052,_498,_o3(_3,"DisplaySpotlightQuery"),_o5(_7,[_o6(_8,_1100,_1045)])),_818,_62,_1042]) as unknown as DocumentNode<DisplaySpotlightQueryQuery, DisplaySpotlightQueryQueryVariables>;
+export const CommentsForEmbeddingsDocument = _o1(_1,[_o11(_1052,_498,_o3(_3,"CommentsForEmbeddings"),[_1197],_o5(_7,[_o7(_8,_934,_1450,_o5(_7,[_o6(_8,_1090,_o5(_7,[_10,_28,_1448,_o6(_8,_30,_o5(_7,[_10,_31,_50,_950])),_o6(_8,_206,_232)]))]))]))]) as unknown as DocumentNode<CommentsForEmbeddingsQuery, CommentsForEmbeddingsQueryVariables>;

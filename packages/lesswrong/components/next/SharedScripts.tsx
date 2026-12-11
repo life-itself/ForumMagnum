@@ -9,6 +9,7 @@ import { getInstanceSettings } from "@/lib/getInstanceSettings";
 import { getGlobalExternalStylesheets } from "@/themes/globalStyles/externalStyles";
 import { brandThemeSetting, umamiDomainsSetting, umamiScriptUrlSetting, umamiWebsiteIdSetting } from "@/lib/instanceSettings";
 import { forumTypeSetting } from "@/lib/forumTypeUtils";
+import { disableSuspenseRevealThrottleScript } from "./suspenseRevealThrottle";
 
 // These exist as a client component to avoid the RSC rehydration protocol
 // putting them into the initial streamed response chunk twice.
@@ -27,6 +28,7 @@ const SharedScriptsInner = () => {
       <script dangerouslySetInnerHTML={{__html: `window.publicInstanceSettings = ${toEmbeddableJson(publicInstanceSettings)}`}}/>
       <script dangerouslySetInnerHTML={{__html: getEmbeddedStyleLoaderScript()}}/>
       <script dangerouslySetInnerHTML={{__html: getSsrInjectedGraphqlLoaderScript()}}/>
+      <script dangerouslySetInnerHTML={{__html: disableSuspenseRevealThrottleScript}}/>
       {umamiScriptUrl && umamiWebsiteId && <script defer src={umamiScriptUrl} data-website-id={umamiWebsiteId} data-domains={umamiDomains}/>}
       
       <meta httpEquiv='delegate-ch' content='sec-ch-dpr https://res.cloudinary.com;' />
