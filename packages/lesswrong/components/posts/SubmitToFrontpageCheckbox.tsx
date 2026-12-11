@@ -6,10 +6,11 @@ import { TypedFieldApi } from '@/components/tanstack-form-components/BaseAppForm
 import { defineStyles, useStyles } from '../hooks/useStyles';
 import { useForumType } from '../hooks/useForumType';
 import { autoFrontpageAllPostsSetting } from '@/lib/instanceSettings';
+import { breakpoints } from '@/lib/breakpoints';
 
 const styles = defineStyles('SubmitToFrontpageCheckbox', (theme: ThemeType) => ({
   submitToFrontpageWrapper: {
-    [theme.breakpoints.down('sm')]: {
+    [breakpoints.down('sm')]: {
       width: "100%",
       order:1
     }
@@ -17,7 +18,7 @@ const styles = defineStyles('SubmitToFrontpageCheckbox', (theme: ThemeType) => (
   submitToFrontpage: {
     display: "flex",
     alignItems: "center",
-    [theme.breakpoints.down('sm')]: {
+    [breakpoints.down('sm')]: {
       width: "100%",
       maxWidth: "none",
       justifyContent: "flex-end",

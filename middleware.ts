@@ -5,6 +5,7 @@ import { STATUS_CODE_LOOPBACK_HEADER, findStatusCodeInStream, fixLoopbackUrl } f
 import { buildCachedPostPath, getCacheablePostPagePath } from './packages/lesswrong/lib/postPageCache/cachedPostRoute';
 import { postPageCacheConfig } from './packages/lesswrong/lib/postPageCache/config';
 import { LEGACY_SERVICE_WORKER_PATH, getLegacyForumRedirectUrl, isLegacyHostname, parseLegacyHostnames } from './packages/lesswrong/lib/legacyForumRedirect';
+import { getLegacyWikiRedirectUrl } from './packages/lesswrong/lib/routeChecks/legacyWikiRedirects';
 
 // These need to be defined here instead of imported from @/lib/cookies/cookies
 // because that import chain contains a transitive import of lodash, which
@@ -33,6 +34,11 @@ function urlIsAbsolute(url: string): boolean {
  * possible amount of loading).
  */
 export async function middleware(request: NextRequest) {
+  const legacyWikiRedirectUrl = getLegacyWikiRedirectUrl(request);
+  if (legacyWikiRedirectUrl) {
+    return NextResponse.redirect(legacyWikiRedirectUrl, 301);
+  }
+
   const clientIdCookie = request.cookies.get(CLIENT_ID_COOKIE);
   const addedClientId = clientIdCookie ? null : randomId();
   const requestPathHasMarkdownVersion = !!getMarkdownPathname(request.nextUrl.pathname);
@@ -360,20 +366,31 @@ export const config: MiddlewareConfig = {
      * Match all request paths except for the ones starting with:
      * - api (a subset of API routes)
      * - auth (auth routes)
-     * - graphql, analyticsEvent, ckeditor-token, feed.xml (high-volume API routes)
+     * - graphql, analyticsEvent, ckeditor-token, feed.xml, podcast (high-volume API routes;
+     *   podcast is the podcast feeds, and also their cover art in podcast-cover-art/)
      * - public, reactionImages, excalidraw-assets/, icons/, profile-placeholder-
      *   (static files, which would otherwise be fetched twice by the loopback)
      * The rest of these were copied from their docs:
      * - _next/static (static files)
      * - _next/image (image optimization files)
      * - favicon.ico, sitemap.xml, robots.txt (metadata files)
+     * - llms.txt, llms-full.txt, SKILL.md (agent documentation, which would
+     *   otherwise get a 406 when requested with Accept: text/markdown)
      */
     {
-      source: "/((?!api|$|auth|graphql|graphql2|hocuspocusWebhook|analyticsEvent|public|ckeditor-token|ckeditor-webhook|feed.xml|reactionImages|excalidraw-assets/|icons/|profile-placeholder-|cache/posts|_next/static|_next/image|favicon.ico|sitemap.xml|.well-known|oauth|logout|admin/debugHeaders|robots.txt).*)",
+      source: "/((?!api|$|auth|graphql|graphql2|hocuspocusWebhook|analyticsEvent|public|ckeditor-token|ckeditor-webhook|feed.xml|podcast|reactionImages|excalidraw-assets/|icons/|profile-placeholder-|cache/posts|_next/static|_next/image|favicon.ico|sitemap.xml|.well-known|oauth|logout|admin/debugHeaders|robots.txt|llms.txt|llms-full.txt|SKILL.md).*)",
       missing: [
         { type: 'header', key: 'next-router-state-tree' },
         { type: 'header', key: 'rsc' },
       ],
-    }
+    },
+    // Every path on the legacy wiki's domain, including the ones excluded
+    // above, so that none of this site is served there (see
+    // getLegacyWikiRedirectUrl). The hostname is LEGACY_WIKI_HOSTNAME, written
+    // out because Next reads the matcher without evaluating the file.
+    {
+      source: "/:path*",
+      has: [{ type: 'host', value: 'wiki.lesswrong.com' }],
+    },
   ]
 }

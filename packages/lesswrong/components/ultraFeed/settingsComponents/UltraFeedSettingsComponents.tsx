@@ -23,6 +23,7 @@ import TagFilterSettings from '@/components/tagging/TagFilterSettings';
 import { useFilterSettings } from '@/components/hooks/useFilterSettings';
 import { useForumType } from '@/components/hooks/useForumType';
 import { recombeeEnabledSetting, siteNameWithArticleSetting } from '@/lib/instanceSettings';
+import { breakpoints } from '@/lib/breakpoints';
 
 const styles = defineStyles('UltraFeedSettingsComponents', (theme: ThemeType) => ({
   settingGroup: {
@@ -35,7 +36,7 @@ const styles = defineStyles('UltraFeedSettingsComponents', (theme: ThemeType) =>
     paddingRight: 32,
     paddingTop: 24,
     paddingBottom: 24,
-    [theme.breakpoints.down('sm')]: {
+    [breakpoints.down('sm')]: {
       paddingLeft: 16,
       paddingRight: 16,
       paddingTop: 16,

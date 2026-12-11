@@ -1,10 +1,6 @@
-import { useForumType } from '@/components/hooks/useForumType';
 import React from 'react';
-
-// -- See here for all the tab content --
-import { getVisibleMenuTabs } from './menuTabs'
-import TabNavigationCompressedItem from "./TabNavigationCompressedItem";
-import SimpleDivider from "../../widgets/SimpleDivider";
+import TabNavigationMenuItems from './TabNavigationMenuItems';
+import { TabNavigationMenuContext } from './TabNavigationMenuContext';
 import { defineStyles } from '@/components/hooks/defineStyles';
 import { useStyles } from '@/components/hooks/useStyles';
 
@@ -18,28 +14,17 @@ const styles = defineStyles("TabNavigationMenuCompressed", (theme: ThemeType) =>
     height:"100%",
     color: theme.palette.grey[600],
   },
-  divider: {
-    marginTop:8,
-    marginBottom:8
-  }
 }))
 
 const TabNavigationMenuCompressed = ({onClickSection}: {
-  onClickSection: (e?: React.BaseSyntheticEvent) => void,
+  onClickSection: () => void,
 }) => {
-  const { forumType } = useForumType();
   const classes = useStyles(styles);
   return (
     <div className={classes.root}>
-      {getVisibleMenuTabs(forumType).map(tab => {
-        if (!('showOnCompressed' in tab) || !tab.showOnCompressed) {
-          return
-        }
-        if ('divider' in tab) {
-          return <SimpleDivider key={tab.id} className={classes.divider} />
-        }
-        return <TabNavigationCompressedItem key={tab.id} tab={tab} onClick={onClickSection} />
-      })}
+      <TabNavigationMenuContext.Provider value={{variant: 'compressed', onClickItem: onClickSection}}>
+        <TabNavigationMenuItems />
+      </TabNavigationMenuContext.Provider>
     </div>
   )
 };

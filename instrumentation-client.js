@@ -17,9 +17,18 @@ Sentry?.init({
   dsn: sentryEnabled ? dsn : undefined,
   environment: process.env.NODE_ENV ?? "development",
 
-  integrations: [
-    Sentry.dedupeIntegration(),
+  // Dedupe drops an error that is identical to the previous one, which is what
+  // keeps a page stuck in an error loop from sending one report per error. It
+  // has to run after NextjsClientStackFrameNormalization, which is the last of
+  // the SDK's default integrations. That integration rewrites each stack
+  // frame's filename in place (https://origin/... -> app:///...), including on
+  // the previous event that Dedupe holds on to. In the default position Dedupe
+  // compares the new event's raw filenames against the previous event's
+  // rewritten ones, so it never matches and every repeat gets sent.
+  integrations: (defaultIntegrations) => [
+    ...defaultIntegrations.filter((integration) => integration.name !== 'Dedupe'),
     Sentry.extraErrorDataIntegration(),
+    Sentry.dedupeIntegration(),
   ],
 
   beforeSend: (event, hint) => {
