@@ -88,7 +88,7 @@
 import { grey, greyAlpha, inverseGreyAlpha, primaryAlpha, boxShadowColor, greyBorder, invertIfDarkModePreservingHue } from "./colorUtil";
 import { isBlackBarTitle } from '../components/seasonal/petrovDay/petrov-day-story/petrovConsts';
 
-export const sansSerifStack = [
+const sansSerifStack = [
   'GreekFallback', // Ensures that greek letters render consistently
   'Calibri',
   'gill-sans-nova',
@@ -137,8 +137,15 @@ const serifStackBody = [
   'serif'
 ]
 
-export const serifStack = serifStackBody.join(',')
-export const headerStack = ["ETBookRoman", ...serifStackBody].join(',')
+const serifStack = serifStackBody.join(',')
+const headerStack = ["ETBookRoman", ...serifStackBody].join(',')
+
+const monoStack = [
+  '"Liberation Mono"',
+  'Menlo',
+  'Courier',
+  'monospace'
+].join(',')
 
 export const defaultComponentPalette = (dark: boolean, isAF: boolean) => ({
   type: dark ? "dark" : "light",
@@ -148,10 +155,22 @@ export const defaultComponentPalette = (dark: boolean, isAF: boolean) => ({
   primaryAlpha,
   boxShadowColor,
   greyBorder,
+  // References to the CSS variables that getTailwindPaletteVariables defines from
+  // `fontStacks`. Styles should use these, so that the lists of fonts aren't
+  // repeated in every stylesheet.
   fonts: {
-    sansSerifStack: isAF ? afSansSerifStack : sansSerifStack,
-    serifStack: isAF ? afSansSerifStack : serifStack,
-    headerStack: isAF ? afSansSerifStack : headerStack,
+    sansSerifStack: "var(--lw-font-sans)",
+    serifStack: "var(--lw-font-serif)",
+    headerStack: "var(--lw-font-header)",
+    monoStack: "var(--lw-font-mono)",
+  },
+  // The lists of fonts themselves, for places that the page's CSS variables don't
+  // reach, like the inside of an iframe.
+  fontStacks: {
+    sans: isAF ? afSansSerifStack : sansSerifStack,
+    serif: isAF ? afSansSerifStack : serifStack,
+    header: headerStack,
+    mono: monoStack,
   },
   typography: {
     postStyle: {
@@ -436,7 +455,6 @@ export const defaultComponentPalette = (dark: boolean, isAF: boolean) => ({
     sunshineSendMessage: `0 0 10px ${boxShadowColor(.5)}`,
     lwCard: `0 0 10px ${boxShadowColor(.2)}`,
     eaCard: `0 4px 8px ${boxShadowColor(0.12)}`,
-    searchResults: `0 0 20px ${boxShadowColor(.2)}`,
     recentDiscussionMeetupsPoke: `5px 5px 5px ${boxShadowColor(.2)}`,
     graphTooltip: dark ? "none" : `0 4px 8px ${boxShadowColor(0.12)}`,
     lwTagHoverOver: `0 1px 3px 0 ${boxShadowColor(0.2)},0 1px 1px 0 ${boxShadowColor(0.14)},0 2px 1px -1px ${boxShadowColor(0.12)}`,

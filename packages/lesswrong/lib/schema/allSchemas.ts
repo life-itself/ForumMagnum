@@ -55,6 +55,7 @@ import { default as Migrations } from '../collections/migrations/newSchema';
 import { default as ModerationTemplates } from '../collections/moderationTemplates/newSchema';
 import { default as ModeratorActions } from '../collections/moderatorActions/newSchema';
 import { default as MultiDocuments } from '../collections/multiDocuments/newSchema';
+import { default as NarrationEpisodeChapters } from '../collections/narrationEpisodeChapters/newSchema';
 import { default as NarrationEpisodeLegacyGuids } from '../collections/narrationEpisodeLegacyGuids/newSchema';
 import { default as NarrationEpisodes } from '../collections/narrationEpisodes/newSchema';
 import { default as NarrationImageDescriptions } from '../collections/narrationImageDescriptions/newSchema';
@@ -92,6 +93,7 @@ import { default as Reports } from '../collections/reports/newSchema';
 import { default as ReviewVotes } from '../collections/reviewVotes/newSchema';
 import { default as ReviewWinnerArts } from '../collections/reviewWinnerArts/newSchema';
 import { default as ReviewWinners } from '../collections/reviewWinners/newSchema';
+import { default as RevisionHtmlHeads } from '../collections/revisionHtmlHeads/newSchema';
 import { default as RevisionOriginalContents } from '../collections/revisionOriginalContents/newSchema';
 import { default as Revisions } from '../collections/revisions/newSchema';
 import { default as RSSFeeds } from '../collections/rssfeeds/newSchema';
@@ -132,12 +134,12 @@ export const allSchemas = {
   CurationNotices, DatabaseMetadata, DebouncerEvents, DialogueChecks, DialogueMatchPreferences, ElicitQuestionPredictions, ElicitQuestions, EmailTokens, FieldChanges, GoogleServiceAccountSessions,
   HomePageDesigns, IframeWidgetSrcdocs, Images, JargonTerms, LWEvents, LegacyData, LinkPreviewCaches, LlmConversations, LlmMessages, LlmRunTranscriptEntries,
   LlmRuns, Localgroups, LoginTokens, MailgunValidations, ManifoldProbabilitiesCaches, Messages, Migrations, ModerationTemplates, ModeratorActions, MultiDocuments,
-  NarrationEpisodeLegacyGuids, NarrationEpisodes, NarrationImageDescriptions, NarrationRecordingAlignments, NarrationRecordings, NarrationScripts, NarrationSegmentAudios, NarrationSegments, Notifications, OAuthAccessTokens,
-  OAuthAuthorizationCodes, OAuthClients, PetrovDayActions, PetrovDayLaunchs, PodcastEpisodes, Podcasts, PostEmbeddings, PostPreviews, PostRecommendations, PostRelations,
-  PostSummaries, PostViewTimes, PostViews, Posts, RSSFeeds, ReadStatuses, RecommendationsCaches, RejectionAppeals, Reports, ResearchConversationEvents,
-  ResearchConversations, ResearchDocuments, ResearchEnvironments, ResearchProjects, ResearchSandboxSessions, ReviewVotes, ReviewWinnerArts, ReviewWinners, RevisionOriginalContents, Revisions,
-  SandboxBaselineSnapshots, Sequences, Sessions, SideCommentCaches, SplashArtCoordinates, Spotlights, Subscriptions, TagFlags, TagRels, Tags,
-  Tweets, TypingIndicators, TypoSuggestions, UltraFeedEvents, UserActivities,
+  NarrationEpisodeChapters, NarrationEpisodeLegacyGuids, NarrationEpisodes, NarrationImageDescriptions, NarrationRecordingAlignments, NarrationRecordings, NarrationScripts, NarrationSegmentAudios, NarrationSegments, Notifications,
+  OAuthAccessTokens, OAuthAuthorizationCodes, OAuthClients, PetrovDayActions, PetrovDayLaunchs, PodcastEpisodes, Podcasts, PostEmbeddings, PostPreviews, PostRecommendations,
+  PostRelations, PostSummaries, PostViewTimes, PostViews, Posts, RSSFeeds, ReadStatuses, RecommendationsCaches, RejectionAppeals, Reports,
+  ResearchConversationEvents, ResearchConversations, ResearchDocuments, ResearchEnvironments, ResearchProjects, ResearchSandboxSessions, ReviewVotes, ReviewWinnerArts, ReviewWinners, RevisionHtmlHeads, RevisionOriginalContents,
+  Revisions, SandboxBaselineSnapshots, Sequences, Sessions, SideCommentCaches, SplashArtCoordinates, Spotlights, Subscriptions, TagFlags, TagRels,
+  Tags, Tweets, TypingIndicators, TypoSuggestions, UltraFeedEvents, UserActivities,
   UserMostValuablePosts, UserRateLimits, UserTagRels, Users, Votes, YjsDocuments, ...testSchemas,
 } satisfies Record<CollectionNameString, Record<string, CollectionFieldSpecification<CollectionNameString>>>;
 

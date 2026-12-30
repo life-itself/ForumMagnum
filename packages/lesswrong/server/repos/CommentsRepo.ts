@@ -7,7 +7,7 @@ import orderBy from 'lodash/orderBy';
 import { filterWhereFieldsNotNull } from "../../lib/utils/typeGuardUtils";
 import { recordPerfMetrics } from "./perfMetricWrapper";
 import type { ForumTypeString } from "../../lib/instanceSettings";
-import { getTagFilterMultiplierSql, getTagFilterSelector, getViewableCommentsSelector, getViewablePostsSelector } from "./helpers";
+import { getCreditedAuthorSelector, getTagFilterMultiplierSql, getTagFilterSelector, getViewableCommentsSelector, getViewablePostsSelector } from "./helpers";
 import type { ClassifiedTagFilters } from "@/lib/filterSettings";
 import { joinReaderUpvote, readerFollowedAuthorIds, readerSeesLessOf } from "./aiDigestSqlHelpers";
 import { FeedCommentFromDb, ThreadEngagementStats } from "../../components/ultraFeed/ultraFeedTypes";
@@ -57,6 +57,8 @@ export interface AiDigestThreadCommentRow {
   anchorIneligible: "readerAuthored" | "onReaderPost" | "replyToReader" | null;
 }
 
+export type CommentedPostFilter = { frontpagePostsSince: Date } | { postIds: readonly string[] };
+
 interface CommentInUsersDiscussionRow {
   _id: string;
   userId: string;
@@ -80,6 +82,46 @@ const aiDigestVisibleCommentConditions = (alias: string) => `
 class CommentsRepo extends AbstractRepo<"Comments"> {
   constructor() {
     super(Comments);
+  }
+
+  async getCommentedPostIds(userId: string, filter: CommentedPostFilter): Promise<string[]> {
+    const candidatePostIds = "postIds" in filter ? '$(postIds)::TEXT[]' : `ARRAY(
+      SELECT p._id FROM "Posts" p
+      WHERE p."postedAt" >= $(frontpagePostsSince) AND ${getViewablePostsSelector("p")}
+      INTERSECT
+      SELECT "postId" FROM "Comments" WHERE "userId" = $(userId)
+    )`;
+    const rows = await this.getRawDb().any<{ postId: string }>(`
+      -- CommentsRepo.getCommentedPostIds
+      SELECT DISTINCT c."postId"
+      FROM "Comments" c
+      WHERE c."userId" = $(userId)
+        AND c."postId" = ANY(${candidatePostIds})
+        AND c.deleted IS NOT TRUE
+        AND ${getViewableCommentsSelector("c")}
+    `, { userId, ...filter });
+    return rows.map(row => row.postId);
+  }
+
+  /**
+   * The IDs of the given comments and of every comment above them in their
+   * threads. This doesn't check whether the comments are visible.
+   */
+  async getCommentIdsWithAncestors(commentIds: string[]): Promise<string[]> {
+    const rows = await this.getRawDb().any<{ _id: string }>(`
+      -- CommentsRepo.getCommentIdsWithAncestors
+      WITH RECURSIVE threads AS (
+        SELECT c."_id", c."parentCommentId"
+        FROM "Comments" c
+        WHERE c."_id" = ANY($(commentIds)::TEXT[])
+        UNION
+        SELECT parent."_id", parent."parentCommentId"
+        FROM "Comments" parent
+        INNER JOIN threads ON parent."_id" = threads."parentCommentId"
+      )
+      SELECT "_id" FROM threads
+    `, { commentIds });
+    return rows.map(row => row._id);
   }
 
   async getPromotedCommentsOnPosts(postIds: string[]): Promise<(DbComment|null)[]> {
@@ -225,7 +267,7 @@ class CommentsRepo extends AbstractRepo<"Comments"> {
       SELECT
         c."_id",
         c."_id" AS "objectID",
-        c."userId",
+        author."_id" AS "userId",
         COALESCE(c."baseScore", 0) AS "baseScore",
         COALESCE(c."deleted", FALSE) AS "deleted",
         COALESCE(c."draft", FALSE) AS "draft",
@@ -238,18 +280,9 @@ class CommentsRepo extends AbstractRepo<"Comments"> {
         c."postedAt",
         EXTRACT(EPOCH FROM c."postedAt") * 1000 AS "publicDateMs",
         COALESCE(c."af", FALSE) AS "af",
-        CASE
-          WHEN author."deleted" THEN NULL
-          ELSE author."slug"
-        END AS "authorSlug",
-        CASE
-          WHEN author."deleted" THEN NULL
-          ELSE author."displayName"
-        END AS "authorDisplayName",
-        CASE
-          WHEN author."deleted" THEN NULL
-          ELSE author."username"
-        END AS "authorUserName",
+        author."slug" AS "authorSlug",
+        author."displayName" AS "authorDisplayName",
+        author."username" AS "authorUserName",
         c."postId",
         post."title" AS "postTitle",
         post."slug" AS "postSlug",
@@ -268,27 +301,28 @@ class CommentsRepo extends AbstractRepo<"Comments"> {
         NOW() AS "exportedAt"
       FROM "Comments" c
       LEFT JOIN "Users" author ON c."userId" = author."_id"
+        AND ${getCreditedAuthorSelector("author", "c")}
       LEFT JOIN "Posts" post on c."postId" = post."_id"
       LEFT JOIN "Tags" tag on c."tagId" = tag."_id"
     `;
   }
 
-  getSearchDocumentById(id: string): Promise<SearchComment> {
-    return this.getRawDb().one(`
+  getSearchDocumentById(id: string): Promise<SearchComment | null> {
+    return this.getRawDb().oneOrNone(`
       -- CommentsRepo.getSearchDocumentById
       ${this.getSearchDocumentQuery()}
       WHERE c."_id" = $1
     `, [id]);
   }
 
-  getSearchDocuments(limit: number, offset: number): Promise<SearchComment[]> {
+  getSearchDocuments(limit: number, afterId: string | null): Promise<SearchComment[]> {
     return this.getRawDb().any(`
       -- CommentsRepo.getSearchDocuments
       ${this.getSearchDocumentQuery()}
-      ORDER BY c."createdAt" DESC
+      WHERE ($2::TEXT IS NULL OR c."_id" > $2)
+      ORDER BY c."_id"
       LIMIT $1
-      OFFSET $2
-    `, [limit, offset]);
+    `, [limit, afterId]);
   }
 
   async countSearchDocuments(): Promise<number> {
@@ -571,10 +605,15 @@ class CommentsRepo extends AbstractRepo<"Comments"> {
   ): Promise<FeedCommentFromDb[]> {
     const initialCandidateLimit = 500;
 
+    const getAllowedOnFrontpageClause = (alias: string) => `
+      (${alias}.shortform IS NOT TRUE OR ${alias}."shortformFrontpage" IS NOT FALSE)
+    `;
+
     const getUniversalCommentFilterClause = (alias: string) => `
       ${alias}.deleted IS NOT TRUE
       AND ${alias}.retracted IS NOT TRUE
       AND ${alias}."postId" IS NOT NULL
+      AND ${getAllowedOnFrontpageClause(alias)}
       AND ${getViewableCommentsSelector(alias)}
     `;
 
@@ -602,8 +641,10 @@ class CommentsRepo extends AbstractRepo<"Comments"> {
               ${getTagFilterMultiplierSql(tagFilters, 'p')}::FLOAT8 AS "postTagFilterMultiplier"
           FROM "Comments" c
           INNER JOIN "Posts" p ON c."postId" = p._id
+          LEFT JOIN "Comments" "topLevel" ON "topLevel"._id = c."topLevelCommentId"
           WHERE
               ${getUniversalCommentFilterClause('c')}
+              AND ${getAllowedOnFrontpageClause('"topLevel"')}
               AND c."userId" != $(userIdOrClientId)
               AND c."postedAt" > (NOW() - INTERVAL '1 day' * $(initialCandidateLookbackDaysParam))
               AND p.draft IS NOT TRUE

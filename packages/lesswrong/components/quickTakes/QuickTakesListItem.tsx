@@ -1,19 +1,16 @@
-import React, { useCallback, useLayoutEffect, useRef, useState } from "react";
+import React, { useCallback, useState } from "react";
 import { useTracking } from "../../lib/analyticsEvents";
 import { isFriendlyUI } from "../../themes/forumTheme";
 import classNames from "classnames";
-import DeferRender from "../common/DeferRender";
-import CommentsNode from "../comments/CommentsNode";
+import CommentPool from "../comments/CommentPool/CommentPool";
+import { standardInitialStates } from "../comments/CommentPool/standardInitialStates";
 import LWQuickTakesCollapsedListItem from "./LWQuickTakesCollapsedListItem";
 import { defineStyles } from '@/components/hooks/defineStyles';
 import { useStyles } from '@/components/hooks/useStyles';
 import { NoSideItems } from '../contents/SideItems';
+import AnimatedExpansion from '../common/AnimatedExpansion';
 
 const styles = defineStyles("QuickTakesListItem", (theme: ThemeType) => ({
-  root: {
-    // Include the expanded comment's margins in the animated height.
-    display: "flow-root",
-  },
   expandedRoot: {
     position: "relative",
     "& .comments-node-root": {
@@ -36,57 +33,25 @@ const QuickTakesListItem = ({quickTake, linesToDisplay=2}: {
   const classes = useStyles(styles);
   const {captureEvent} = useTracking();
   const [expanded, setExpanded] = useState(false);
-  const rootRef = useRef<HTMLDivElement>(null);
-  const heightBeforeExpansionRef = useRef<number|null>(null);
-
-  useLayoutEffect(() => {
-    const element = rootRef.current;
-    const previousHeight = heightBeforeExpansionRef.current;
-    heightBeforeExpansionRef.current = null;
-    if (!expanded || !element || previousHeight === null || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      return;
-    }
-
-    const expandedHeight = element.getBoundingClientRect().height;
-    if (expandedHeight <= previousHeight) {
-      return;
-    }
-
-    const animation = element.animate([
-      { height: `${previousHeight}px`, overflow: 'clip' },
-      { height: `${expandedHeight}px`, overflow: 'clip' },
-    ], { duration: 200, easing: 'ease-out' });
-
-    return () => animation.cancel();
-  }, [expanded]);
 
   const wrappedSetExpanded = useCallback((value: boolean) => {
-    if (value && !expanded) {
-      heightBeforeExpansionRef.current = rootRef.current?.getBoundingClientRect().height ?? null;
-    }
     setExpanded(value);
     captureEvent(value ? "shortformItemExpanded" : "shortformItemCollapsed");
-  }, [captureEvent, expanded]);
+  }, [captureEvent]);
 
-  // We're doing both a NoSSR + conditional `display: 'none'` to toggle between the collapsed & expanded quick take
-  // This is to eliminate a loading spinner (for the child comments) when someone expands a quick take,
-  // while avoiding the impact to the home page SSR speed for the large % of users who won't interact with quick takes at all
-  const expandedComment = (
-    <DeferRender ssr={false}>
-      <div className={classNames(classes.expandedRoot, { [classes.hidden]: !expanded })}>
-        <CommentsNode
-          treeOptions={{
-            post: quickTake.post ?? undefined,
-            showCollapseButtons: isFriendlyUI(),
-            onToggleCollapsed: () => wrappedSetExpanded(!expanded),
-          }}
-          comment={quickTake}
-          loadChildrenSeparately
-          forceUnTruncated
-          forceUnCollapsed
-        />
-      </div>
-    </DeferRender>
+  const expandedComment = expanded && (
+    <div className={classes.expandedRoot}>
+      <CommentPool
+        treeOptions={{
+          post: quickTake.post ?? undefined,
+          showCollapseButtons: isFriendlyUI(),
+          onToggleCollapsed: () => wrappedSetExpanded(!expanded),
+        }}
+        comments={[quickTake]}
+        loadReplies="all"
+        getInitialStates={standardInitialStates({ forceUnCollapsed: true })}
+      />
+    </div>
   );
 
   const collapsedComment = (
@@ -95,14 +60,12 @@ const QuickTakesListItem = ({quickTake, linesToDisplay=2}: {
     </div>
   );
 
-  return <div ref={rootRef} className={classes.root}>
-    <NoSideItems when={!expanded}>
-      {expandedComment}
-    </NoSideItems>
+  return <AnimatedExpansion expanded={expanded}>
+    {expandedComment}
     <NoSideItems>
       {collapsedComment}
     </NoSideItems>
-  </div>;
+  </AnimatedExpansion>;
 }
 
 export default QuickTakesListItem;

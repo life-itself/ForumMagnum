@@ -5,7 +5,7 @@ import { defineStyles, useStyles } from "@/components/hooks/useStyles";
 import HoverPreviewLink from "@/components/linkPreview/HoverPreviewLink";
 import { routePreviewComponentMapping } from "@/lib/routeChecks/hoverPreviewRoutes";
 import { pathnameMatchesRoutePath } from "@/lib/routeChecks";
-import { classifyLink } from "@/lib/routeUtil";
+import { classifyLink } from "@/lib/classifyLink";
 import SingleColumnSection from "@/components/common/SingleColumnSection";
 import ContentStyles from "@/components/common/ContentStyles";
 import { breakpoints } from "@/lib/breakpoints";
@@ -53,6 +53,7 @@ const sampleOffsiteUrls: string[] = [
   "https://github.com/ForumMagnum/ForumMagnum/pull/12085",
   "https://news.ycombinator.com",
   "https://news.ycombinator.com/item?id=47556290",
+  "https://manifold.markets/post/in-defense-of-sbf",
 ];
 
 const styles = defineStyles("LinkPreviewTester", (theme: ThemeType) => ({

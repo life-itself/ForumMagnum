@@ -421,6 +421,9 @@ export const routeTrie = {
           },
           "hasRoute": true
         },
+        "latestNotification": {
+          "hasRoute": true
+        },
         "llmRuns": {
           "staticChildren": {
             "run": {
@@ -441,6 +444,9 @@ export const routeTrie = {
           "hasRoute": true
         },
         "notificationEvents": {
+          "hasRoute": true
+        },
+        "refreshLoginCookie": {
           "hasRoute": true
         },
         "registerClientId": {
@@ -589,11 +595,15 @@ export const routeTrie = {
         },
         "search": {
           "staticChildren": {
+            "empty": {
+              "hasRoute": true
+            },
             "userFacets": {
               "hasRoute": true
             }
           },
           "lowerCase": {
+            "empty": "empty",
             "userfacets": "userFacets"
           },
           "hasRoute": true
@@ -675,11 +685,13 @@ export const routeTrie = {
         "health": "health",
         "homedesignchat": "homeDesignChat",
         "homedesigns": "homeDesigns",
+        "latestnotification": "latestNotification",
         "llmruns": "llmRuns",
         "mathimage": "mathImage",
         "mcp": "mcp",
         "notificationcount": "notificationCount",
         "notificationevents": "notificationEvents",
+        "refreshlogincookie": "refreshLoginCookie",
         "registerclientid": "registerClientId",
         "research": "research",
         "search": "search",

@@ -14,10 +14,12 @@ import { getReviewPhase, reviewResultsPostPath } from '@/lib/reviewUtils';
 import { useCurrentTime } from '@/lib/utils/timeUtil';
 import { Link } from '@/lib/reactRouterWrapper';
 import { usePrerenderablePathname } from '../next/usePrerenderablePathname';
-import PetrovDayStory from '../seasonal/petrovDay/petrov-day-story/PetrovDayStory';
 import { backgroundImageDarkUrlSetting, backgroundImageUrlSetting } from '@/lib/instanceSettings';
 import { useIsPetrovDayRitualActive } from '../seasonal/petrovDay/petrov-day-story/useIsPetrovDayRitualActive';
 import { breakpoints } from '@/lib/breakpoints';
+import dynamic from 'next/dynamic';
+
+const PetrovDayStory = dynamic(() => import('../seasonal/petrovDay/petrov-day-story/PetrovDayStory'), { loading: () => null });
 
 function useIsInkhaven2026Active(): boolean {
   const now = useCurrentTime();
@@ -37,6 +39,10 @@ function useIsLessOnline2026Active(): { active: boolean; earlyBirdEndDate: Date 
   };
 }
 
+const backgroundImageWidth = '57vw';
+const backgroundImageMaxWidth = '1000px';
+const backgroundImageResponsive = { widths: [1000, 1600], sizes: `min(${backgroundImageWidth}, ${backgroundImageMaxWidth})` };
+
 const styles = defineStyles("LWBackgroundImage", (theme: ThemeType) => ({
   root: {
     position: 'absolute',
@@ -45,8 +51,8 @@ const styles = defineStyles("LWBackgroundImage", (theme: ThemeType) => ({
   },
   backgroundImage: {
     position: 'absolute',
-    width: '57vw',
-    maxWidth: '1000px',
+    width: backgroundImageWidth,
+    maxWidth: backgroundImageMaxWidth,
     top: '-70px',
     right: '-334px',
     '-webkit-mask-image': `radial-gradient(ellipse at center top, ${theme.palette.text.alwaysBlack} 55%, transparent 70%)`,
@@ -183,6 +189,7 @@ export const LWBackgroundImage = () => {
     * breakpoint. */}
     <CloudinaryImage2
       loading="lazy"
+      responsive={backgroundImageResponsive}
       className={classes.backgroundImage}
       publicId="ohabryka_Topographic_aquarelle_book_cover_by_Thomas_W._Schaller_f9c9dbbe-4880-4f12-8ebb-b8f0b900abc1_m4k6dy_734413"
       darkPublicId={"ohabryka_Topographic_aquarelle_book_cover_by_Thomas_W._Schaller_f9c9dbbe-4880-4f12-8ebb-b8f0b900abc1_m4k6dy_734413_copy_lnopmw"}
@@ -232,6 +239,7 @@ export const LWBackgroundImage = () => {
     </Link>
     <CloudinaryImage2
       loading="lazy"
+      responsive={backgroundImageResponsive}
       className={classes.backgroundImage}
       publicId="happyWizard_mmmnjx"
       darkPublicId={"happyWizard_mmmnjx"}

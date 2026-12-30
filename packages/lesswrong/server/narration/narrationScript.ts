@@ -7,6 +7,7 @@ import {
   extractNarrationBlocks,
   footnoteItemSelector,
   footnoteReferenceSelector,
+  getBlockElement,
   getPieceNode,
   getPieceSourceEnd,
   isElementNode,
@@ -157,10 +158,6 @@ function isTableRowBlock(block: NarrationDomBlock): block is NarrationTableRowBl
 
 function isImageBlock(block: NarrationDomBlock): block is NarrationImageBlock {
   return block.type === "image";
-}
-
-function getBlockElement(block: NarrationDomBlock): Element {
-  return block.type === "text" ? block.container : block.element;
 }
 
 function getOutermostBlockquote(element: Element): Element|null {

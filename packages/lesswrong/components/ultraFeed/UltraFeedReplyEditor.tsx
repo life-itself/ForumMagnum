@@ -54,7 +54,7 @@ interface UltraFeedReplyEditorBaseProps {
 }
 
 type UltraFeedReplyEditorPostProps = UltraFeedReplyEditorBaseProps & {
-  document: PostsListWithVotes;
+  document: UltraFeedPost;
   collectionName: "Posts";
 };
 

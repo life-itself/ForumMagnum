@@ -2,53 +2,38 @@ import type { Client, Index } from "algoliasearch/lite";
 import type { MultiResponse, SearchForFacetValues } from "algoliasearch";
 import stringify from "json-stringify-deterministic";
 import LRU from "lru-cache";
-import { z } from "zod";
+import type { SearchClientOptions, SearchQuery, UnifiedSearchQuery } from "./searchRequestSchemas";
+import { cachedPromise } from "../utils/asyncUtils";
 
-/**
- * The is the schema of the request sent from the InstantSearch frontend to
- * Algolia, and we implement this same interface in Elasticsearch.
- */
-export const querySchema = z.object({
-  indexName: z.string(),
-  params: z.object({
-    query: z.optional(z.string()),
-    highlightPreTag: z.optional(z.string()),
-    highlightPostTag: z.optional(z.string()),
-    hitsPerPage: z.optional(z.number().int().nonnegative()),
-    page: z.optional(z.number().int().nonnegative()),
-    facetFilters: z.optional(z.array(z.array(z.string()))),
-    numericFilters: z.optional(z.array(z.string())),
-    existsFilters: z.optional(z.array(z.string())),
-    aroundLatLng: z.optional(z.string()),
-  }),
-});
+type EmptySearchParams = Pick<UnifiedSearchQuery["params"], "query" | "publishedAfter" | "publishedBefore">;
 
-const searchOptionsSchema = z.object({
-  emptyStringSearchResults: z.union([z.literal("default"), z.literal("empty")]),
-});
-export type SearchOptions = z.infer<typeof searchOptionsSchema>;
+export const isEmptyUnifiedQuery = ({query, publishedAfter, publishedBefore}: EmptySearchParams) =>
+  !query?.trim() && publishedAfter === undefined && publishedBefore === undefined;
 
-export const queryRequestSchema = z.union([
-  z.array(querySchema),
-  z.object({
-    options: searchOptionsSchema,
-    queries: z.array(querySchema),
-  }),
-]);
+export const isEmptySearch = (queries: {params: EmptySearchParams}[]) =>
+  queries.every(({params}) => isEmptyUnifiedQuery(params));
 
-export type SearchQuery = z.infer<typeof querySchema>;
+const getEmptySearch = (body: string, headers: Record<string, string>) =>
+  fetch(`/api/search/empty?request=${encodeURIComponent(body)}`, {headers});
+
+const postSearch = (body: string, headers: Record<string, string>) =>
+  fetch("/api/search", {
+    method: "POST",
+    headers: {...headers, "Content-Type": "application/json"},
+    body,
+  });
 
 // Papering over an incorrect type annotation upstream in a library somewhere. The query is inside of `params`, not outside, but the `Client` interface things it's outside.
-type NativeSearchClientSearchQuery = SearchQuery & {
+type NativeSearchClientSearchQuery = (SearchQuery | UnifiedSearchQuery) & {
   query: string
 }
 
 class NativeSearchClient implements Client {
   private headers: Record<string, string> = {};
-  private cache = new LRU<string, Promise<MultiResponse<unknown>>>();
-  private options: SearchOptions
+  private cache = new LRU<string, Promise<string>>();
+  private options: SearchClientOptions
   
-  constructor(options: SearchOptions) {
+  constructor(options: SearchClientOptions) {
     this.options = options;
   }
 
@@ -69,25 +54,13 @@ class NativeSearchClient implements Client {
       options: this.options,
       queries
     });
-    const cached = this.cache.get(body);
-    if (cached) {
-      return Promise.resolve(cached) as Promise<MultiResponse<T>>;
-    }
-    const promise = new Promise<MultiResponse<T>>((resolve, reject) => {
-      fetch("/api/search", {
-        method: "POST",
-        headers: {
-          ...this.headers,
-          "Content-Type": "application/json",
-        },
-        body,
-      }).then((response) => {
-        response.json().then((results) => {
-          resolve({results});
-        }).catch(reject);
-      }).catch(reject);
+    const sendSearch = "mode" in this.options && isEmptySearch(queries) ? getEmptySearch : postSearch;
+    const responseText = cachedPromise(this.cache, body, async () => {
+      const response = await sendSearch(body, this.headers);
+      if (!response.ok) throw new Error(`Search failed: ${response.status}`);
+      return response.text();
     });
-    this.cache.set(body, promise);
+    const promise = responseText.then((text): MultiResponse<T> => ({results: JSON.parse(text)}));
     if (cb) {
       promise.then((result) => cb(null, result)).catch((err) => cb(err, null));
     } else {

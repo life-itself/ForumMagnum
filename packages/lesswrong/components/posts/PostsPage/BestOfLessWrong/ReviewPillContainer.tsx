@@ -9,18 +9,8 @@ import SmallSideVote from "../../../votes/SmallSideVote";
 import LWTooltip from "../../../common/LWTooltip";
 import UsersNameDisplay from "../../../users/UsersNameDisplay";
 import { useQuery } from "@/lib/crud/useQuery";
-import { gql } from "@/lib/generated/gql-codegen";
-
-const CommentWithRepliesFragmentMultiQuery = gql(`
-  query multiCommentReviewPillContainerQuery($selector: CommentSelector, $limit: Int, $enableTotal: Boolean) {
-    comments(selector: $selector, limit: $limit, enableTotal: $enableTotal) {
-      results {
-        ...CommentWithRepliesFragment
-      }
-      totalCount
-    }
-  }
-`);
+import { lowPriorityContext } from "@/lib/apollo/batchContexts";
+import { ReviewPillCommentsQuery } from "../../queries";
 
 const styles = defineStyles("ReviewPillContainer", (theme: ThemeType) => ({ 
   root: {
@@ -100,13 +90,14 @@ const ReviewPreview = ({review}: {review: CommentsList}) => {
 const ReviewPillContainer = ({postId}: {postId: string}) => {
   const classes = useStyles(styles);
 
-  const { data } = useQuery(CommentWithRepliesFragmentMultiQuery, {
+  const { data } = useQuery(ReviewPillCommentsQuery, {
     variables: {
       selector: { reviews: { postId: postId, minimumKarma: 5 } },
       limit: 5,
       enableTotal: false,
     },
     fetchPolicy: 'cache-and-network',
+    context: lowPriorityContext,
     notifyOnNetworkStatusChange: true,
   });
 

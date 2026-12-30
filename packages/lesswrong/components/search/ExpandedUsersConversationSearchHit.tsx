@@ -1,12 +1,12 @@
 import React from 'react';
 import type { Hit } from 'react-instantsearch-core';
 import { Snippet } from 'react-instantsearch-dom';
-import LocationIcon from '@/lib/vendor/@material-ui/icons/src/LocationOn'
 import classNames from 'classnames';
 import {isFriendlyUI} from '../../themes/forumTheme.ts'
 import FormatDate from "../common/FormatDate";
 import UsersProfileImage from "../users/UsersProfileImage";
 import ForumIcon from "../common/ForumIcon";
+import SearchHighlight from "./SearchHighlight";
 import { defineStyles } from '@/components/hooks/defineStyles';
 import { useStyles } from '@/components/hooks/useStyles';
 
@@ -91,16 +91,11 @@ const ExpandedUsersConversationSearchHit = ({hit, currentUser, onClose, onSelect
         )}
         <div>
           <div className={classes.displayNameRow}>
-            <span className={classes.displayName}>{user.displayName}</span>
+            <span className={classes.displayName}><SearchHighlight hit={hit} attribute="displayName">{user.displayName}</SearchHighlight></span>
             <FormatDate date={user.createdAt} />
             <span className={classes.metaInfo}>
               <ForumIcon icon="Star" className={classes.metaInfoIcon} /> {user.karma}
             </span>
-            {user.mapLocationAddress && (
-              <span className={classes.metaInfo}>
-                <LocationIcon className={classes.metaInfoIcon} /> {user.mapLocationAddress}
-              </span>
-            )}
           </div>
           {(user.jobTitle || user.organization) && (
             <div className={classes.role}>
