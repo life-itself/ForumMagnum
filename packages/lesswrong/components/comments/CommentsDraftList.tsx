@@ -2,11 +2,14 @@ import React from 'react';
 import { Typography } from '../common/Typography';
 import Loading from '../vulcan-core/Loading';
 import LoadMore from '../common/LoadMore';
-import CommentsNode, { COMMENT_DRAFT_TREE_OPTIONS } from './CommentsNode';
+import CommentPool from './CommentPool/CommentPool';
+import { singleLineInitialStates } from './CommentPool/standardInitialStates';
+import { COMMENT_DRAFT_TREE_OPTIONS } from './commentTree';
 import { AnalyticsContext } from '@/lib/analyticsEvents';
 import { useCommentLinkState } from './CommentsItem/useCommentLink';
 import { gql } from '@/lib/generated/gql-codegen';
-import { useQuery } from "@/lib/crud/useQuery";
+import { lowPriorityContext } from '@/lib/apollo/batchContexts';
+import { useBackgroundQuery, useQuery } from "@/lib/crud/useQuery";
 import { useQueryWithLoadMore } from '../hooks/useQueryWithLoadMore';
 import SectionTitle from '../common/SectionTitle';
 import { DraftCommentsQuery } from './queries';
@@ -41,6 +44,44 @@ const styles = defineStyles('CommentsDraftList', (theme: ThemeType) => ({
   }
 }), { stylePriority: 1 });
 
+function getDraftCommentsVariables({ userId, postId, quickTakesOnly, limit }: {
+  userId: string | null,
+  postId?: string,
+  quickTakesOnly?: boolean,
+  limit?: number,
+}) {
+  return {
+    selector: {
+      draftComments: {
+        userId,
+        postId,
+        shortform: quickTakesOnly ? true : undefined,
+        drafts: "drafts-only",
+      },
+    },
+    limit,
+    enableTotal: true,
+  };
+}
+
+export const POST_PAGE_DRAFTS_LIMIT = 1;
+
+/**
+ * Load what the list of drafts on a post page starts out showing, to have it in
+ * the cache when that's rendered.
+ */
+export function usePreloadPostPageDrafts({ userId, postId, skip }: {
+  userId: string | null,
+  postId: string,
+  skip: boolean,
+}) {
+  useBackgroundQuery(DraftCommentsQuery, {
+    variables: getDraftCommentsVariables({ userId, postId, limit: POST_PAGE_DRAFTS_LIMIT }),
+    skip: skip || !userId,
+    context: lowPriorityContext,
+  });
+}
+
 const CommentsDraftList = ({userId, postId, initialLimit, itemsPerPage, showTotal, silentIfEmpty, sectionTitleStyle, title, quickTakesOnly}: {
   userId: string,
   postId?: string,
@@ -69,18 +110,7 @@ const CommentsDraftList = ({userId, postId, initialLimit, itemsPerPage, showTota
   const linkedComment = linkedCommentData?.comment?.result;
 
   const { data: draftCommentsData, loading: draftCommentsLoading, loadMoreProps } = useQueryWithLoadMore(DraftCommentsQuery, {
-    variables: {
-      selector: {
-        draftComments: {
-          userId,
-          postId,
-          shortform: quickTakesOnly ? true : undefined,
-          drafts: "drafts-only",  
-        },
-      },
-      limit: initialLimit,
-      enableTotal: true,
-    },
+    variables: getDraftCommentsVariables({ userId, postId, quickTakesOnly, limit: initialLimit }),
     itemsPerPage,
   });
 
@@ -118,11 +148,9 @@ const CommentsDraftList = ({userId, postId, initialLimit, itemsPerPage, showTota
       </Typography>
     )}
     {!!results && results.map((comment) => (
-      <CommentsNode
-        comment={comment}
+      <CommentPool
+        comments={[comment]}
         key={comment._id}
-        // Don't auto-scroll to this comment if it probably appears as a reply elsewhere in the page, prefer showing it properly in context
-        noAutoScroll={!!(postId && comment.parentCommentId)}
         treeOptions={{
           ...COMMENT_DRAFT_TREE_OPTIONS,
           singleLinePostTitle: !postId && !quickTakesOnly,
@@ -130,10 +158,10 @@ const CommentsDraftList = ({userId, postId, initialLimit, itemsPerPage, showTota
           post: comment.post || undefined,
           showEditInContext: !postId && !quickTakesOnly,
           redirectAfterEditSubmit: !!quickTakesOnly,
-          // noAutoScroll isn't sufficient to prevent scrolling by itself, probably because there's multiple things that can cause scrolls
-          // and clicking on a link with a hash in it might be sufficient by itself.
+          // If this is a reply, it's probably also elsewhere on the page, where links to it should go to see it in context
           noDOMId: true,
         }}
+        getInitialStates={singleLineInitialStates}
       />
     ))}
     {loading && <Loading/>}

@@ -7,6 +7,8 @@ import { createPortal } from 'react-dom';
 import ClickAwayListener from '@/lib/vendor/react-click-away-listener';
 import { useGlobalKeydown } from './withGlobalKeydown';
 import { breakpoints } from '@/lib/breakpoints';
+import { useCountAsOpenDialog } from './withDialog';
+import { useMatchSSR } from './DeferRender';
 
 const styles = defineStyles("LWDialog", theme => ({
   dialogWrapper: {
@@ -59,7 +61,7 @@ const styles = defineStyles("LWDialog", theme => ({
 // providing that breaks the toolbar in CkEditor and DraftJS. Also provides a
 // centralized place to fix it if we discover other issues with MUI Dialog, or
 // want to write it ourselves.
-const LWDialog = ({open, fullScreen, title, maxWidth='sm', fullWidth, disableBackdropClick, disableEscapeKeyDown, className, paperClassName, onClose, keepMounted, backdrop="darken", children}: {
+const LWDialog = ({open, fullScreen, title, maxWidth='sm', fullWidth, disableBackdropClick, disableEscapeKeyDown, className, paperClassName, onClose, keepMounted, backdrop="darken", backdropFadeDurationMs, children}: {
   open: boolean,
   fullScreen?: boolean,
   title?: string,
@@ -71,12 +73,15 @@ const LWDialog = ({open, fullScreen, title, maxWidth='sm', fullWidth, disableBac
   paperClassName?: string,
   onClose?: () => void,
   keepMounted?: boolean,
-  backdrop?: "none"|"darken"|"blur",
+  backdrop?: "none"|"darken"|"blur"|"dim",
+  backdropFadeDurationMs?: number,
   children: React.ReactNode,
 }) => {
   const classes = useStyles(styles);
-  const [everOpened, setEverOpened] = useState(false);
+  const matchSSR = useMatchSSR();
+  const [everOpened, setEverOpened] = useState(open && !matchSSR);
   const openRecently = useDelayedHide(open, 0.5);
+  useCountAsOpenDialog(open);
 
   useEffect(() => {
     if (open) {
@@ -85,13 +90,13 @@ const LWDialog = ({open, fullScreen, title, maxWidth='sm', fullWidth, disableBac
   }, [open]);
   
   useGlobalKeydown(ev => {
-    if (ev.key === 'Escape' && !disableEscapeKeyDown) {
+    if (ev.key === 'Escape' && !ev.isComposing && !disableEscapeKeyDown) {
       onClose?.();
     }
   });
   
   return <>
-    {backdrop!=="none" && openRecently && <Backdrop visible={open} style={backdrop}/>}
+    {backdrop!=="none" && openRecently && <Backdrop visible={open} style={backdrop} fadeDurationMs={backdropFadeDurationMs}/>}
     {everOpened && (open || keepMounted) && createPortal(
       <div>
         <ClickAwayListener

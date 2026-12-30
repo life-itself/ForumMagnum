@@ -12,14 +12,8 @@ import { getClientIP } from "@/server/utils/getClientIP";
 import { fmCrosspostBaseUrlSetting, performanceMetricLoggingEnabled } from "@/lib/instanceSettings";
 import { crosspostOptionsHandler, setCorsHeaders } from "@/server/crossposting/cors";
 import { createGraphqlDeduplicatedObjectStore, extractToObjectStoreAndSubstitute } from "@/lib/apollo/graphqlDeduplicatedObjectStore";
+import { restoreRepeatedQuery, type BatchedGraphqlHttpRequestBody, type GraphqlHttpRequestBody } from "@/lib/apollo/repeatedQueries";
 import { NOISY_GRAPHQL_ERROR_MESSAGES, captureGraphQLErrorInSentry, type InvalidGraphQLOperation } from "@/server/utils/graphqlErrorUtil";
-
-type GraphqlHttpRequestBody = {
-  operationName?: string | null;
-  query: string;
-  variables?: Record<string, unknown> | null;
-  extensions?: Record<string, unknown> | null;
-};
 
 function isCrossSiteRequest(request: NextRequest) {
   const forumType = getForumTypeForRequest(request);
@@ -110,12 +104,25 @@ async function executeGraphqlOperation({ op, context }: {
   return result;
 }
 
+function isJsonRequest(request: NextRequest): boolean {
+  const mimeType = request.headers.get("content-type")?.split(";")[0].trim().toLowerCase();
+  return mimeType === "application/json";
+}
+
 async function graphqlStreamingHandler(request: NextRequest, { onComplete }: { onComplete?: (error?: unknown) => void } = {}) {
   const context = await getContextFromReqAndRes({ req: request, isSSR: false });
   const Sentry = getSentry();
   if (Sentry) {
     const isolationScope = Sentry.getIsolationScope();
     configureSentryScope(context, isolationScope);
+  }
+
+  // CSRF protection: browsers let any site send us a POST with a form content
+  // type (including text/plain, which can contain valid JSON), but sending
+  // application/json cross-site requires a CORS preflight.
+  if (context.currentUser && !isJsonRequest(request)) {
+    onComplete?.();
+    return new Response("Logged-in requests must have Content-Type: application/json", { status: 415 });
   }
 
   const encoder = new TextEncoder();
@@ -162,15 +169,15 @@ async function graphqlStreamingHandler(request: NextRequest, { onComplete }: { o
       // eslint-disable-next-line @typescript-eslint/no-floating-promises
       void (async () => {
         try {
-          const requestQueries = await request.json();
-          for (const query of requestQueries) {
+          const batch: BatchedGraphqlHttpRequestBody[] = await request.json();
+          for (const operation of batch) {
             if (cancelled) break;
 
             const index = nextIndex++;
             inFlight += 1;
             (async () => {
               try {
-                const result = await executeGraphqlOperation({ op: query, context });
+                const result = await executeGraphqlOperation({ op: restoreRepeatedQuery(operation, batch), context });
                 const { substituted, delta } = extractToObjectStoreAndSubstitute(result, objectStore);
                 enqueueLine(
                   Object.keys(delta).length

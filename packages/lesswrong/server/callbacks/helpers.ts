@@ -1,4 +1,4 @@
-import { randomSecret } from "@/lib/random";
+import { randomSecret } from "@/server/utils/randomSecret";
 import { getRejectionIntroHtml, rejectionReasonsLeadHtml } from "@/lib/collections/moderationTemplates/rejectionIntro";
 
 export function getRejectionMessage(rejectedContentLink: string, rejectedReason: string|null, context: ResolverContext) {

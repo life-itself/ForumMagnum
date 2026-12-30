@@ -75,7 +75,7 @@ const FeedPostHighlightBody = ({
 }) => {
   const { forumType } = useForumType();
   const classes = useStyles(styles);
-  const { htmlHighlight = "", wordCount = 0 } = post.contents ?? {};
+  const { htmlHighlight = "", wordCount = 0 } = post.contentsExcerpt ?? {};
 
   const { recordPostView } = useRecordPostView(post); 
   const { captureEvent } = useTracking();
@@ -83,7 +83,7 @@ const FeedPostHighlightBody = ({
   const clickExpand = useCallback((ev: MouseEvent) => {
     setExpanded(true);
     ev.preventDefault();
-    void recordPostView({post, extraEventProperties: {type: 'expandPostCard'}});
+    recordPostView({post, extraEventProperties: {type: 'expandPostCard'}});
     captureEvent('readMoreClicked', {postId: post._id});
   }, [setExpanded, recordPostView, post, captureEvent]);
 
@@ -132,7 +132,7 @@ const FeedPostsHighlight = ({post, ...rest}: {
 
   const { loading: expandedLoading, data } = useQuery(PostsExpandedHighlightQuery, {
     variables: { documentId: post._id },
-    skip: !expanded && !!post.contents,
+    skip: !expanded && !!post.contentsExcerpt,
     fetchPolicy: "cache-first",
   });
   const expandedDocument = data?.post?.result ?? undefined;

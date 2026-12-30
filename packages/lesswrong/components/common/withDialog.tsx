@@ -1,6 +1,7 @@
-import React, { useMemo, useCallback, useState } from 'react';
+import React, { useMemo, useCallback, useEffect, useState } from 'react';
 import { useTracking } from '../../lib/analyticsEvents';
 import { useOnNavigate } from '../hooks/useOnNavigate';
+import { useStabilizedCallback } from '../hooks/useDebouncedCallback';
 import { useMessages } from './withMessages';
 import ErrorBoundary from './ErrorBoundary';
 
@@ -13,9 +14,11 @@ export interface OpenDialogContextType {
     closeOnNavigate?: boolean,
   }) => void,
   closeDialog: () => void,
-  isDialogOpen: boolean,
+  /** Counts a dialog not opened with openDialog as open until the returned function is called. */
+  registerOpenDialog: () => () => void,
 }
 export const OpenDialogContext = React.createContext<OpenDialogContextType|null>(null);
+const IsDialogOpenContext = React.createContext<boolean|null>(null);
 
 
 export const DialogManager = ({children}: {
@@ -24,14 +27,20 @@ export const DialogManager = ({children}: {
   const [dialogName, setDialogName] = useState<string|null>(null);
   const [dialogContents, setDialogContents] = useState<DialogContentsFn|null>(null);
   const [closeOnNavigate, setCloseOnNavigate] = useState<boolean>(false);
+  const [otherOpenDialogs, setOtherOpenDialogs] = useState(0);
   const {captureEvent} = useTracking();
   const {flash} = useMessages();
   
-  const closeDialog = useCallback(() => {
+  const closeDialog = useStabilizedCallback<void, void>(() => {
     captureEvent("dialogBox", {open: false, dialogName})
     setDialogName(null);
     setDialogContents(null);
-  }, [captureEvent, dialogName]);
+  });
+
+  const registerOpenDialog = useCallback(() => {
+    setOtherOpenDialogs(count => count + 1);
+    return () => setOtherOpenDialogs(count => count - 1);
+  }, []);
   
   const providedContext = useMemo((): OpenDialogContextType => ({
     openDialog: ({name, contents, closeOnNavigate}) => {
@@ -41,8 +50,8 @@ export const DialogManager = ({children}: {
       setCloseOnNavigate(closeOnNavigate || false)
     },
     closeDialog: closeDialog,
-    isDialogOpen: dialogName !== null,
-  }), [captureEvent, closeDialog, dialogName]);
+    registerOpenDialog,
+  }), [captureEvent, closeDialog, registerOpenDialog]);
   
   useOnNavigate(() => {
     if (closeOnNavigate) closeDialog()
@@ -55,12 +64,14 @@ export const DialogManager = ({children}: {
 
   return (
     <OpenDialogContext.Provider value={providedContext}>
-      {children}
-      {dialogContents && <ErrorBoundary hideMessage onError={onDialogError}>
-        <span>
-          {dialogContents({onClose: closeDialog})}
-        </span>
-      </ErrorBoundary>}
+      <IsDialogOpenContext.Provider value={dialogName !== null || otherOpenDialogs > 0}>
+        {children}
+        {dialogContents && <ErrorBoundary hideMessage onError={onDialogError}>
+          <span>
+            {dialogContents({onClose: closeDialog})}
+          </span>
+        </ErrorBoundary>}
+      </IsDialogOpenContext.Provider>
     </OpenDialogContext.Provider>
   );
 }
@@ -69,4 +80,17 @@ export const useDialog = (): OpenDialogContextType => {
   const result = React.useContext(OpenDialogContext);
   if (!result) throw new Error("useDialog called but not a descendent of DialogManagerComponent");
   return result;
+}
+
+export const useIsDialogOpen = (): boolean => {
+  const result = React.useContext(IsDialogOpenContext);
+  if (result === null) throw new Error("useIsDialogOpen called but not a descendent of DialogManager");
+  return result;
+}
+
+export const useCountAsOpenDialog = (open: boolean) => {
+  const { registerOpenDialog } = useDialog();
+  useEffect(() => {
+    if (open) return registerOpenDialog();
+  }, [open, registerOpenDialog]);
 }

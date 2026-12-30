@@ -8,22 +8,13 @@ import Error404 from "../../common/Error404";
 import Loading from "../../vulcan-core/Loading";
 import { StatusCodeSetter } from '@/components/next/StatusCodeSetter';
 import { usePostPreload } from './usePostPreload';
+import { PostsWithNavigationQuery } from '../queries';
 
 const PostsWithNavigationAndRevisionQuery = gql(`
   query PostsPageWrapper1($documentId: String, $sequenceId: String, $version: String) {
     post(input: { selector: { documentId: $documentId } }, allowNull: true) {
       result {
         ...PostsWithNavigationAndRevision
-      }
-    }
-  }
-`);
-
-const PostsWithNavigationQuery = gql(`
-  query PostsPageWrapper($documentId: String, $sequenceId: String) {
-    post(input: { selector: { documentId: $documentId } }, allowNull: true) {
-      result {
-        ...PostsWithNavigation
       }
     }
   }
@@ -41,14 +32,12 @@ const PostsPageWrapper = ({ sequenceId, version, documentId, embedded, recordVie
   const { loading: postWithoutRevisionLoading, error: postWithoutRevisionError, refetch: refetchPostWithoutRevision, data: postWithoutRevisionData } = useQuery(PostsWithNavigationQuery, {
     variables: { documentId: documentId, sequenceId },
     skip: !!version,
-    context: { batchKey: "singlePost" },
   });
   const postWithoutRevision = postWithoutRevisionData?.post?.result ?? undefined;
 
   const { loading: postWithRevisionLoading, error: postWithRevisionError, refetch: refetchPostWithRevision, data: postWithRevisionData } = useQuery(PostsWithNavigationAndRevisionQuery, {
     variables: { documentId: documentId, sequenceId, version },
     skip: !version,
-    context: { batchKey: "singlePost" },
   });
   const postWithRevision = postWithRevisionData?.post?.result ?? undefined;
 

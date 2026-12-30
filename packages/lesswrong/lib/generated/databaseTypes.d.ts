@@ -815,6 +815,16 @@ interface DbMultiDocument extends DbObject {
   voteCount: number
 }
 
+type NarrationEpisodeChaptersCollection = PgCollection<"NarrationEpisodeChapters">;
+
+interface DbNarrationEpisodeChapter extends DbObject {
+  __collectionName?: "NarrationEpisodeChapters"
+  createdAt: Date
+  narrationEpisodeId: string
+  startMs: number
+  title: string
+}
+
 type NarrationEpisodeLegacyGuidsCollection = PgCollection<"NarrationEpisodeLegacyGuids">;
 
 interface DbNarrationEpisodeLegacyGuid extends DbObject {
@@ -1503,6 +1513,15 @@ interface DbReviewWinner extends DbObject {
   reviewYear: number
 }
 
+type RevisionHtmlHeadsCollection = PgCollection<"RevisionHtmlHeads">;
+
+interface DbRevisionHtmlHead extends DbObject {
+  __collectionName?: "RevisionHtmlHeads"
+  createdAt: Date
+  html: string
+  revisionId: string
+}
+
 type RevisionOriginalContentsCollection = PgCollection<"RevisionOriginalContents">;
 
 interface DbRevisionOriginalContent extends DbObject {
@@ -1532,11 +1551,6 @@ interface DbRevision extends DbObject {
   googleDocMetadata: any | null
   html: string | null
   legacyData: any | null
-  originalContents: {
-    type: string,
-    data: string,
-    yjsState: string | null,
-  } | null
   originalContentsId: string | null
   score: number
   skipAttributions: boolean
@@ -2606,6 +2620,7 @@ interface CollectionsByName {
   ModerationTemplates: ModerationTemplatesCollection
   ModeratorActions: ModeratorActionsCollection
   MultiDocuments: MultiDocumentsCollection
+  NarrationEpisodeChapters: NarrationEpisodeChaptersCollection
   NarrationEpisodeLegacyGuids: NarrationEpisodeLegacyGuidsCollection
   NarrationEpisodes: NarrationEpisodesCollection
   NarrationImageDescriptions: NarrationImageDescriptionsCollection
@@ -2644,6 +2659,7 @@ interface CollectionsByName {
   ReviewVotes: ReviewVotesCollection
   ReviewWinnerArts: ReviewWinnerArtsCollection
   ReviewWinners: ReviewWinnersCollection
+  RevisionHtmlHeads: RevisionHtmlHeadsCollection
   RevisionOriginalContents: RevisionOriginalContentsCollection
   Revisions: RevisionsCollection
   SandboxBaselineSnapshots: SandboxBaselineSnapshotsCollection
@@ -2720,6 +2736,7 @@ interface ObjectsByCollectionName {
   ModerationTemplates: DbModerationTemplate
   ModeratorActions: DbModeratorAction
   MultiDocuments: DbMultiDocument
+  NarrationEpisodeChapters: DbNarrationEpisodeChapter
   NarrationEpisodeLegacyGuids: DbNarrationEpisodeLegacyGuid
   NarrationEpisodes: DbNarrationEpisode
   NarrationImageDescriptions: DbNarrationImageDescription
@@ -2758,6 +2775,7 @@ interface ObjectsByCollectionName {
   ReviewVotes: DbReviewVote
   ReviewWinnerArts: DbReviewWinnerArt
   ReviewWinners: DbReviewWinner
+  RevisionHtmlHeads: DbRevisionHtmlHead
   RevisionOriginalContents: DbRevisionOriginalContent
   Revisions: DbRevision
   SandboxBaselineSnapshots: DbSandboxBaselineSnapshot
@@ -2834,6 +2852,7 @@ interface ObjectsByTypeName {
   ModerationTemplate: DbModerationTemplate
   ModeratorAction: DbModeratorAction
   MultiDocument: DbMultiDocument
+  NarrationEpisodeChapter: DbNarrationEpisodeChapter
   NarrationEpisodeLegacyGuid: DbNarrationEpisodeLegacyGuid
   NarrationEpisode: DbNarrationEpisode
   NarrationImageDescription: DbNarrationImageDescription
@@ -2872,6 +2891,7 @@ interface ObjectsByTypeName {
   ReviewVote: DbReviewVote
   ReviewWinnerArt: DbReviewWinnerArt
   ReviewWinner: DbReviewWinner
+  RevisionHtmlHead: DbRevisionHtmlHead
   RevisionOriginalContent: DbRevisionOriginalContent
   Revision: DbRevision
   SandboxBaselineSnapshot: DbSandboxBaselineSnapshot

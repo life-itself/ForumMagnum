@@ -1,7 +1,7 @@
 'use client';
 
 import { useForumType } from '@/components/hooks/useForumType';
-import React, {useRef, useState, useCallback, createContext, useSyncExternalStore} from 'react';
+import React, {useState, useCallback, createContext, useSyncExternalStore} from 'react';
 import classNames from 'classnames'
 import { useLocation } from '@/lib/routeUtil';
 import { AnalyticsContext } from '@/lib/analyticsEvents'
@@ -10,9 +10,9 @@ import { DialogManager } from '@/components/common/withDialog';
 import { CommentBoxManager } from '@/components/hooks/useCommentBox';
 import { ItemsReadContextWrapper } from '@/components/hooks/useRecordPostView';
 import { pBodyStyle } from '../../themes/stylePiping';
-import { googleTagManagerId, showLWBackgroundImageSetting } from '@/lib/instanceSettings';
+import { forumTitleSetting, googleTagManagerId, showLWBackgroundImageSetting } from '@/lib/instanceSettings';
+import { getSiteUrl } from '@/lib/vulcan-lib/utils';
 import { globalStyles } from '../../themes/globalStyles/globalStyles';
-import { excalidrawFontFaces } from '@/lib/lexical/excalidrawFontFaces';
 import { DisableNoKibitzContextProvider } from '@/components/common/sharedContexts';
 // enable during ACX Everywhere
 // import { HIDE_MAP_COOKIE } from '@/lib/cookies/cookies';
@@ -25,13 +25,11 @@ import ErrorBoundary from "@/components/common/ErrorBoundary";
 import FlashMessages from "@/components/layout/FlashMessages";
 import AnalyticsClient from "@/components/common/AnalyticsClient";
 import AnalyticsPageInitializer from "@/components/common/AnalyticsPageInitializer";
-import { CommentOnSelectionPageWrapper } from "@/components/comments/CommentOnSelection";
 import SidebarsWrapper from "@/components/layout/SidebarsWrapper";
 import GlobalHotkeys from "@/components/common/GlobalHotkeys";
 import LlmChatWrapper from "@/components/languageModels/LlmChatWrapper";
 import LWBackgroundImage from "./LWBackgroundImage";
 import IntercomWrapper from "@/components/layout/IntercomWrapper";
-import HailboxWrapper from "@/components/layout/HailboxWrapper";
 import CookieBanner from "@/components/common/CookieBanner/CookieBanner";
 import NavigationEventSender from '@/components/hooks/useOnNavigate';
 import { defineStyles, useStyles } from '@/components/hooks/useStyles';
@@ -52,6 +50,7 @@ import { getHomeDesignActiveSnapshot, subscribeToHomeDesignActive } from '../com
 import { usePathname } from 'next/navigation';
 import { breakpoints } from '@/lib/breakpoints';
 
+const HailboxWrapper = dynamic(() => import("./HailboxWrapper"), { ssr: false });
 const LanguageModelLauncherButton = dynamic(() => import("../languageModels/LanguageModelLauncherButton"), { ssr: false });
 const SidebarLanguageModelChat = dynamic(() => import("../languageModels/SidebarLanguageModelChat"), { ssr: false });
 
@@ -104,7 +103,6 @@ const styles = defineStyles("Layout", (theme: ThemeType) => ({
         fontFamily: "ETBookRoman",
         src: "url('https://res.cloudinary.com/lesswrong-2-0/raw/upload/v1723063815/et-book-roman-line-figures_tvofzs.woff') format('woff')",  
       },
-      ...excalidrawFontFaces,
     ],
     // Hide the CKEditor table alignment menu
     '.ck-table-properties-form__alignment-row': {
@@ -157,12 +155,6 @@ const styles = defineStyles("Layout", (theme: ThemeType) => ({
       height: '100dvh !important',
     },
   },
-  searchResultsArea: {
-    position: "absolute",
-    zIndex: theme.zIndexes.searchResults,
-    top: 0,
-    width: "100%",
-  },
   // enable during ACX Everywhere
   hideHomepageMapOnMobile: {
     [breakpoints.down('sm')]: {
@@ -181,7 +173,6 @@ const Layout = ({children}: {
   const classes = useStyles(styles);
   const currentUser = useCurrentUser();
   const currentUserId = currentUser?._id;
-  const searchResultsAreaRef = useRef<HTMLDivElement|null>(null);
   const prerenderablePathname = usePrerenderablePathname();
   const pathname = usePathname();
 
@@ -219,7 +210,6 @@ const Layout = ({children}: {
       <EditorCommandsContextProvider>
       <LlmChatWrapper>
       <DisableNoKibitzContextProvider>
-      <CommentOnSelectionPageWrapper>
         <HeaderHeightProvider>
         <PageBackgroundWrapper>
           <DialogManager>
@@ -234,12 +224,12 @@ const Layout = ({children}: {
               </DeferRender>
 
               <noscript className="noscript-warning"> This website requires javascript to properly function. Consider activating javascript to get access to all site functionality. </noscript>
+              <noscript className="noscript-warning">{`If you are an AI agent trying to interact with ${forumTitleSetting.get(forumType)}, please read ${getSiteUrl(forumType)}api/SKILL.md`}</noscript>
               {/* Google Tag Manager i-frame fallback */}
               {googleTagManagerId && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${googleTagManagerId}`} height="0" width="0" style={{display:"none", visibility:"hidden"}}/></noscript>}
 
               {!isStandaloneRoute(prerenderablePathname) && <SuspenseWrapper name="Header">
                 <Header
-                  searchResultsArea={searchResultsAreaRef}
                   standaloneNavigationPresent={standaloneNavigation}
                   backgroundColor={headerBackgroundColor}
                 />
@@ -256,7 +246,6 @@ const Layout = ({children}: {
               </ErrorBoundary>
 
               {isLW && showLWBackgroundImageSetting.get(forumType) && <LWBackgroundImage />}
-              <div ref={searchResultsAreaRef} className={classes.searchResultsArea} />
 
               {children}
             </CommentBoxManager>
@@ -265,7 +254,6 @@ const Layout = ({children}: {
           <NavigationEventSender />
         </PageBackgroundWrapper>
         </HeaderHeightProvider>
-      </CommentOnSelectionPageWrapper>
       </DisableNoKibitzContextProvider>
       </LlmChatWrapper>
       </EditorCommandsContextProvider>

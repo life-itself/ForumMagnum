@@ -1,4 +1,6 @@
 import sanitizeHtml from 'sanitize-html';
+import { tailwindBlockedUtilities } from '@/themes/tailwindTheme';
+import { tailwindUtilityFirstWords } from '@/lib/generated/tailwindUtilityFirstWords';
 import {
   IFRAME_WIDGET_API_VERSION_ATTRIBUTE,
   IFRAME_WIDGET_CLEAR_CLASS,
@@ -215,6 +217,46 @@ const mathJaxAllowedClasses = Object.fromEntries(mathJaxTags.map((tag) => [tag, 
 const mathJaxAllowedStyles = Object.fromEntries(mathJaxTags.map((tag) => [tag, mathJaxStyles]));
 const mathJaxTransformTags = Object.fromEntries(mathJaxTags.map((tag) => [tag, sanitizeMathJaxTag]));
 
+const tailwindUtilityFirstWordSet = new Set(tailwindUtilityFirstWords);
+
+/**
+ * Whether a class name could be a Tailwind utility, going by its shape (the
+ * compiler that could say for certain is async and server-only). This errs
+ * towards yes: it matches anything with a variant or an arbitrary value, and
+ * anything that starts with the first word of a utility, like `text-anything`.
+ */
+function isTailwindClassName(className: string): boolean {
+  if (tailwindBlockedUtilities.includes(className)) {
+    return false;
+  }
+  if (/[:[\]]/.test(className)) {
+    return true;
+  }
+  const [firstWord] = className.replace(/^[!-]+/, "").split(/[-/!]/);
+  return tailwindUtilityFirstWordSet.has(firstWord);
+}
+
+/**
+ * Tailwind utilities are global and small enough to compose into arbitrary
+ * styling, so if user content could use them, a link could make itself cover
+ * the whole page. The tags with an entry in `allowedClasses` can't. These are
+ * the tags that accept any class, so on these, utilities get removed.
+ */
+const tagsThatAllowAnyClass = ['a', 'figure', 'section'];
+
+function stripTailwindClasses(tagName: string, attribs: Record<string, string>) {
+  const classNames = attribs.class?.split(/\s+/) ?? [];
+  if (!classNames.some(isTailwindClassName)) {
+    return { tagName, attribs };
+  }
+  const remainingClassNames = classNames.filter(className => !isTailwindClassName(className));
+  return { tagName, attribs: { ...attribs, class: remainingClassNames.join(" ") } };
+}
+
+const stripTailwindClassesTransformTags = Object.fromEntries(
+  tagsThatAllowAnyClass.map((tag) => [tag, stripTailwindClasses])
+);
+
 function sanitizeIframeTag(tagName: string, attribs: Record<string, string>) {
   const srcdoc = attribs.srcdoc;
   if (srcdoc !== undefined) {
@@ -332,6 +374,7 @@ export const sanitize = function(s: string): string {
       image: ['data'],
     },
     transformTags: {
+      ...stripTailwindClassesTransformTags,
       iframe: sanitizeIframeTag,
       ...svgTransformTags,
       ...mathJaxTransformTags,
@@ -475,9 +518,9 @@ export const sanitize = function(s: string): string {
       span: {
         // From: https://gist.github.com/olmokramer/82ccce673f86db7cda5e#gistcomment-3119899
         color: [/([a-z]+|#([\da-f]{3}){1,2}|(rgb|hsl)a\((\d{1,3}%?,\s?){3}(1|0?\.\d+)\)|(rgb|hsl)\(\d{1,3}%?(,\s?\d{1,3}%?){2}\))/],
-        // Lexical exports every text node as a span with white-space: pre-wrap,
-        // which is what makes typed double spaces visible in the editor.
-        // Keep it so published HTML renders the same whitespace.
+        // Our Lexical export puts white-space: pre-wrap on text with whitespace
+        // that would otherwise collapse, like typed double spaces. Keep it so
+        // published HTML renders the same whitespace as the editor.
         'white-space': [/^pre-wrap$/],
       },
     },

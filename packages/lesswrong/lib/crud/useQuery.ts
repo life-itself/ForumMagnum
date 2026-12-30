@@ -13,7 +13,8 @@ import jsonStringifyDeterministic from "json-stringify-deterministic";
 import { SsrQueryCache, useSsrQueryCache } from "./ssrQueryCache";
 import { useSSRResolverContext } from "./ssrResolverContext";
 import { addTypenameToDocument } from "@apollo/client/utilities";
-import { escapeInlineScriptJson, useInjectHTML } from "@/components/hooks/useInjectHTML";
+import { jsonToInlineScript, useInjectHTML } from "@/components/hooks/useInjectHTML";
+import { packSsrObjectStoreDelta, type SsrObjectTable } from "@/components/hooks/ssrInjectedGraphql";
 import { extractToObjectStoreAndSubstitute, substituteFromObjectStore, type JsonObject, type JsonValue } from "@/lib/apollo/graphqlDeduplicatedObjectStore";
 import { normalizeQueryResult } from "@/lib/utils/jsonUtils";
 
@@ -37,7 +38,7 @@ declare global {
       expect: (key: string) => void;
       isExpected: (key: string) => boolean;
       subscribe: (key: string, cb: () => void) => () => void;
-      inject: (key: string, payload: unknown, storeDelta?: Record<string, JsonObject>) => void;
+      inject: (key: string, payload: unknown, tables: SsrObjectTable[]) => void;
     };
   }
 }
@@ -279,7 +280,7 @@ function getOrCreateSsrQueryPromise(
   if (existingPromise) {
     return existingPromise;
   }
-  injectHTML(`window.__lwSsrGql.expect(${escapeInlineScriptJson(JSON.stringify(injectedKey))})`);
+  injectHTML(`window.__lwSsrGql.expect(${jsonToInlineScript(JSON.stringify(injectedKey))})`);
   const queryPromise = (async () => {
     const { runQueryNonThrowingWithAnonymousCache } = await import("@/server/postPageCache/anonymousQueryCache");
     const transformedQuery = getDocumentWithTypenames(query);
@@ -395,7 +396,9 @@ export const useQuery: typeof useQueryApollo = ((query: any, options?: UseQueryO
     }
     const injectedError = injectedErrorRef.current?.key === injectedKey ? injectedErrorRef.current.error : undefined;
 
-    const shouldUseInjected = !!injected && !injectedErrors?.length && firstRender.current;
+    // If the server skipped this query, it rendered this component without the
+    // result, even if another component put the same query's result in the page.
+    const shouldUseInjected = !isSkipped && !!injected && !injectedErrors?.length && firstRender.current;
     firstRender.current = false;
 
     const hydratedInjectedData = shouldUseInjected
@@ -534,11 +537,9 @@ type LwClientBackgroundQueryRef = {
 function injectQueryResult(injectHTML: (html: string) => void, injectedKey: string, payloadData: JsonValue, ssrCache: SsrQueryCache, serializedErrors?: GraphQLFormattedError[]) {
   const { substituted, delta } = extractToObjectStoreAndSubstitute(payloadData, ssrCache.deduplicatedObjectStore);
   const payload = serializedErrors?.length ? { data: substituted, errors: serializedErrors } : { data: substituted };
-  const keyJson = escapeInlineScriptJson(JSON.stringify(injectedKey));
-  const payloadJson = escapeInlineScriptJson(JSON.stringify(payload));
-  const deltaJson = Object.keys(delta).length
-    ? escapeInlineScriptJson(JSON.stringify(delta))
-    : "undefined";
+  const keyJson = jsonToInlineScript(JSON.stringify(injectedKey));
+  const payloadJson = jsonToInlineScript(JSON.stringify(payload));
+  const deltaJson = jsonToInlineScript(JSON.stringify(packSsrObjectStoreDelta(delta)));
   injectHTML(`window.__lwSsrGql.inject(${keyJson},${payloadJson},${deltaJson})`);
 }
 

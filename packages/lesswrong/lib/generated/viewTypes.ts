@@ -48,6 +48,7 @@ type MigrationsViewName = never
 type ModerationTemplatesViewName = "moderationTemplatesList"|"moderationTemplatesPage";
 type ModeratorActionsViewName = "restrictionModerationActions"|"userModeratorActions";
 type MultiDocumentsViewName = "lensBySlug"|"pingbackLensPages"|"summariesByParentId";
+type NarrationEpisodeChaptersViewName = never
 type NarrationEpisodeLegacyGuidsViewName = never
 type NarrationEpisodesViewName = never
 type NarrationImageDescriptionsViewName = never
@@ -86,6 +87,7 @@ type ResearchSandboxSessionsViewName = never
 type ReviewVotesViewName = "reviewVotesAdminDashboard"|"reviewVotesForPost"|"reviewVotesForPostAndUser"|"reviewVotesFromUser";
 type ReviewWinnerArtsViewName = "allForYear"|"postArt";
 type ReviewWinnersViewName = "bestOfLessWrongAnnouncement"|"reviewWinnerSingle";
+type RevisionHtmlHeadsViewName = never
 type RevisionOriginalContentsViewName = never
 type RevisionsViewName = "revisionByVersionNumber"|"revisionsByUser"|"revisionsOnDocument";
 type SandboxBaselineSnapshotsViewName = never
@@ -161,6 +163,7 @@ interface ViewTermsByCollectionName {
   ModerationTemplates: ModerationTemplatesViewTerms
   ModeratorActions: ModeratorActionsViewTerms
   MultiDocuments: MultiDocumentsViewTerms
+  NarrationEpisodeChapters: ViewTermsBase
   NarrationEpisodeLegacyGuids: ViewTermsBase
   NarrationEpisodes: ViewTermsBase
   NarrationImageDescriptions: ViewTermsBase
@@ -199,6 +202,7 @@ interface ViewTermsByCollectionName {
   ReviewVotes: ReviewVotesViewTerms
   ReviewWinnerArts: ReviewWinnerArtsViewTerms
   ReviewWinners: ReviewWinnersViewTerms
+  RevisionHtmlHeads: ViewTermsBase
   RevisionOriginalContents: ViewTermsBase
   Revisions: RevisionsViewTerms
   SandboxBaselineSnapshots: ViewTermsBase

@@ -15,6 +15,12 @@ export type PostCategory = UnionOf<typeof postCategories>;
 export const postDefaultCategory = 'post';
 export const isPostCategory = (tab: string): tab is PostCategory => postCategories.has(tab)
 
+export const removeLineBreaksFromPostTitle = (title: string): string => title
+  .split(/[\r\n\u2028\u2029]/)
+  .map(line => line.trim())
+  .filter(line => line.length > 0)
+  .join(' ');
+
 //////////////////
 // Link Helpers //
 //////////////////
@@ -166,23 +172,50 @@ ${postGetAbsoluteLink(post, forumType)}
 
 const cloudinaryUploadUrlPrefix = `https://res.cloudinary.com/${cloudinaryCloudName}/image/upload/`;
 
-// Select the social preview image for the post.
-// For events, we use their event image if that is set.
-// For other posts, we use the manually-set cloudinary image if available,
-// or the auto-set from the post contents. If neither of those are available,
-// it will return null.
-export const getSocialPreviewImage = (post: DbPost, forumType: ForumTypeString): string => {
+/**
+ * Selects the image that stands for a post. For events, we use their event
+ * image if that is set. For other posts, we use the manually-set cloudinary
+ * image if available, or the one auto-set from the post contents. If neither
+ * of those are available, this returns an empty string.
+ *
+ * The transformations say how Cloudinary should size the image: one for a
+ * manually-set image, and one for an auto-set image, which only applies if
+ * it's on Cloudinary. An auto-set image that's somewhere else comes as it is.
+ */
+const getPostPreviewImage = (post: DbPost, manualImageTransformation: string, autoImageTransformation: string): string => {
   // Note: in case of bugs due to failed migration of socialPreviewImageId -> socialPreview.imageId,
   // edit this to support the old field "socialPreviewImageId", which still has the old data
   const manualId = (post.isEvent && post.eventImageId) ? post.eventImageId : post.socialPreview?.imageId
   if (manualId) {
-    return `${cloudinaryUploadUrlPrefix}c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/${manualId}`;
+    return `${cloudinaryUploadUrlPrefix}${manualImageTransformation}/${manualId}`;
   }
   const autoUrl = post.socialPreviewImageAutoUrl
   if (autoUrl?.startsWith(cloudinaryUploadUrlPrefix)) {
-    return autoUrl.replace(cloudinaryUploadUrlPrefix, `${cloudinaryUploadUrlPrefix}c_limit,w_1200,q_auto,f_jpg/`);
+    return autoUrl.replace(cloudinaryUploadUrlPrefix, `${cloudinaryUploadUrlPrefix}${autoImageTransformation}/`);
   }
   return autoUrl || ''
+}
+
+// Select the social preview image for the post.
+export const getSocialPreviewImage = (post: DbPost, forumType: ForumTypeString): string => {
+  return getPostPreviewImage(post, "c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg", "c_limit,w_1200,q_auto,f_jpg");
+}
+
+/**
+ * Podcast apps take an episode's image to be square, and at least 1400 pixels
+ * a side. The whole image is kept, with bars above and below it or beside it,
+ * in a colour that's taken from the image.
+ */
+const podcastEpisodeImageTransformation = "c_pad,ar_1,w_1400,h_1400,b_auto,q_auto,f_jpg";
+
+/**
+ * The image for a post's podcast episode: the one that's its social preview
+ * image, made square. Null if the post has none, or has one that Cloudinary
+ * can't make square for us because it's somewhere else.
+ */
+export const getPodcastEpisodeImage = (post: DbPost): string|null => {
+  const imageUrl = getPostPreviewImage(post, podcastEpisodeImageTransformation, podcastEpisodeImageTransformation);
+  return imageUrl.startsWith(cloudinaryUploadUrlPrefix) ? imageUrl : null;
 }
 
 // The set of fields required for calling postGetPageUrl. Could be supplied by
@@ -381,16 +414,6 @@ export const postCanDelete = (currentUser: UsersCurrent|null, post: PostsBase): 
 export const postGetKarma = (post: PostsBase|DbPost, forumType: ForumTypeString): number => {
   const baseScore = forumType === 'AlignmentForum' ? post.afBaseScore : post.baseScore
   return baseScore || 0
-}
-
-// User can add/edit the hideCommentKarma setting if:
-//  1) The user is logged in and has the requisite setting enabled
-//  And
-//  2) The post does not exist yet
-//  Or if the post does exist
-//  3) The post doesn't have any comments yet
-export const postCanEditHideCommentKarma = (user: UsersCurrent|DbUser|null, forumType: ForumTypeString, post?: PostWithCommentCounts|null): boolean => {
-  return !!(user?.showHideKarmaOption && (!post || !postGetCommentCount(post, forumType)))
 }
 
 export type CoauthoredPost = NullablePartial<Pick<DbPost, "coauthorUserIds">>
@@ -605,6 +628,11 @@ export const userPassesCrosspostingKarmaThreshold = (user: DbUser | UsersMinimum
     userOverNKarmaFunc(currentKarmaThreshold - 1)(user);
 };
 
+/**
+ * Whether a post is shared for collaborative editing. This doesn't mean its
+ * editor has a collaboration channel: a shared Markdown or HTML post is still
+ * only saved by submitting the form. See `editorTypeHasCollaboration`.
+ */
 export function isCollaborative(post: Pick<DbPost | PostsBase, '_id' | 'shareWithUsers' | 'sharingSettings' | 'collabEditorDialogue'>, fieldName: string): boolean {
   if (!post) return false;
   if (!post._id) return false;
@@ -614,6 +642,10 @@ export function isCollaborative(post: Pick<DbPost | PostsBase, '_id' | 'shareWit
     return true;
   if (post.collabEditorDialogue) return true;
   return false;
+}
+
+export function editorTypeHasCollaboration(editorType: string): boolean {
+  return editorType === 'ckEditorMarkup' || editorType === 'lexical';
 }
 
 export const defaultVotingSystem = "namesAttachedReactions";

@@ -24,7 +24,6 @@ import HeaderSubtitle from "@/components/common/HeaderSubtitle";
 import { Typography } from "@/components/common/Typography";
 import ForumIcon from "@/components/common/ForumIcon";
 import { isHomeRoute } from '@/lib/routeChecks';
-import NotificationsMenu from "../notifications/NotificationsMenu";
 import { IsLlmChatSidebarOpenContext } from './Layout';
 import { LLM_CHAT_SIDEBAR_WIDTH } from '../languageModels/llmChatSidebarWidth';
 import { useIsOnGrayBackground } from '../hooks/useIsOnGrayBackground';
@@ -37,6 +36,10 @@ import { HideNavigationSidebarContext } from './HideNavigationSidebarContextProv
 import { useMutationNoCache } from '@/lib/crud/useMutationNoCache';
 import { gql } from '@/lib/generated/gql-codegen';
 import { breakpoints } from '@/lib/breakpoints';
+import { headerIconButtonStyles } from './headerButtonStyles';
+import dynamic from 'next/dynamic';
+
+const NotificationsMenu = dynamic(() => import("../notifications/NotificationsMenu"), { ssr: false });
 
 /** Height of the fundraiser banner */
 export const FUNDRAISER_BANNER_HEIGHT = 34;
@@ -195,6 +198,10 @@ export const styles = defineStyles("Header", (theme: ThemeType) => ({
     position: "relative",
     top: 3,
     color: theme.palette.text.secondary,
+    [breakpoints.down('xs')]: {
+      flexShrink: 0,
+      marginRight: 8,
+    },
   },
   titleLink: {
     color: theme.palette.text.bannerAdOverlay,
@@ -230,6 +237,7 @@ export const styles = defineStyles("Header", (theme: ThemeType) => ({
     display: theme.dark ? 'block' : 'none',
   },
   menuButton: {
+    ...headerIconButtonStyles(theme),
     marginLeft: -8,
     marginRight: 8,
   },
@@ -271,6 +279,8 @@ export const styles = defineStyles("Header", (theme: ThemeType) => ({
     marginRight: -8,
     marginLeft: "auto",
     display: "flex",
+    alignItems: "center",
+    minWidth: 0,
   },
   // Prevent rearranging of mobile header when search loads after SSR
   searchSSRStandin: {
@@ -302,17 +312,6 @@ export const styles = defineStyles("Header", (theme: ThemeType) => ({
     "& .headroom--pinned": {
       position: "fixed",
       transform: "translateY(0%)",
-    },
-  },
-  headroomPinnedOpen: {
-    "body:has(& .headroom--unpinned)": {
-      [HEADER_PINNED_PROPERTY]: "1",
-    },
-    "& .headroom--unpinned": {
-      transform: "none !important",
-    },
-    "& .headroom--unfixed": {
-      position: "fixed !important",
     },
   },
   reserveSpaceForLlmChatSidebar: {
@@ -368,12 +367,10 @@ function useGetToC() {
 const Header = ({
   standaloneNavigationPresent,
   stayAtTop=false,
-  searchResultsArea,
   backgroundColor,
 }: {
   standaloneNavigationPresent: boolean,
   stayAtTop?: boolean,
-  searchResultsArea: React.RefObject<HTMLDivElement|null>,
   // CSS var corresponding to the background color you want to apply (see also appBarDarkBackground above)
   backgroundColor?: string,
 }) => {
@@ -384,7 +381,6 @@ const Header = ({
   const [navigationOpen, setNavigationOpenState] = useState(false);
   const [notificationOpen, setNotificationOpen] = useState(false);
   const [notificationHasOpened, setNotificationHasOpened] = useState(false);
-  const [searchOpen, setSearchOpenState] = useState(false);
   const [unFixed, setUnFixed] = useState(true);
   const { showFundraiserBanner } = useContext(HeaderHeightContext);
   const getCurrentUser = useGetCurrentUser();
@@ -450,14 +446,8 @@ const Header = ({
     void handleSetNotificationDrawerOpen(!notificationOpen);
   }
 
-  // We do two things when the search is open:
-  //  1) Pin the header open with the Headroom component
-  //  2) Hide the username on mobile so users with long usernames can still
-  //     enter search queries
-  // Called by SearchBar.
-  const setSearchOpen = useCallback((isOpen: boolean) => {
+  const captureSearchToggle = useCallback((isOpen: boolean) => {
     if (isOpen) { captureEvent("searchToggle", {"open": isOpen}) }
-    setSearchOpenState(isOpen);
   }, [captureEvent]);
 
   const navigationMenuButton = (
@@ -523,12 +513,12 @@ const Header = ({
 
   // the items on the right-hand side (search, notifications, user menu, login/sign up buttons)
   const rightHeaderItemsNode = <div className={classNames(classes.rightHeaderItems)}>
-    <SearchBar onSetIsActive={setSearchOpen} searchResultsArea={searchResultsArea} />
+    <SearchBar onSetIsActive={captureSearchToggle} />
 
     {!isLoggedIn && <LWUsersAccountMenu />}
 
     {isLoggedIn && <>
-      <div className={searchOpen ? classes.hideMdDown : undefined}>
+      <div>
         <AnalyticsContext pageSectionContext="usersMenu">
           <UsersMenu />
         </AnalyticsContext>
@@ -577,7 +567,6 @@ const Header = ({
           downTolerance={1} upTolerance={1}
           height={showFundraiserBanner ? getHeaderHeight() + FUNDRAISER_BANNER_HEIGHT : getHeaderHeight()}
           className={classNames(classes.headroom, {
-            [classes.headroomPinnedOpen]: searchOpen,
             [classes.reserveSpaceForLlmChatSidebar]: llmChatSidebarOpen && !unFixed,
           })}
           onUnfix={() => setUnFixed(true)}
